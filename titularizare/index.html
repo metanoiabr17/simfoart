@@ -177,6 +177,38 @@ details.works[open]>summary{border-bottom:1px solid var(--line)}
 .continue div{min-width:0}
 .continue small{display:block;color:var(--muted);font-size:12.5px}
 .lesson-end{border-top:1px solid var(--line);margin-top:34px;padding-top:6px}
+/* Simulări */
+nav{flex-wrap:wrap;max-width:100%}
+nav button{white-space:nowrap}
+.simgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin:14px 0 30px}
+.simcard{text-align:left;font:inherit;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;color:var(--ink);display:flex;flex-direction:column;gap:5px;min-width:0}
+.simcard:hover{border-color:var(--accent)}
+.simcard b{font-family:var(--f-display);font-size:15px;display:flex;justify-content:space-between;gap:8px}
+.simcard span{font-size:12.5px;color:var(--muted);line-height:1.35}
+.simcard .sc{font-family:var(--f-mono);font-size:12px;color:var(--accent);font-weight:500}
+.simtools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.timer{font-family:var(--f-mono);font-size:15px;background:var(--rosin-bg);color:var(--rosin);padding:8px 12px;border-radius:9px}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:26px max(16px,4%);font-family:var(--f-text);font-size:var(--read,16.5px);line-height:1.6;margin:12px 0 18px}
+.paper .ph{text-align:center;font-size:.86em;color:var(--muted);line-height:1.45;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:14px}
+.paper .ph strong{display:block;color:var(--ink);font-size:1.12em;font-family:var(--f-display);margin-top:6px;letter-spacing:.02em}
+.paper ul.rules{margin:0 0 6px;padding-left:1.2em;font-size:.95em}
+.paper h3{font-family:var(--f-display);font-size:1em;margin:24px 0 8px;letter-spacing:.03em}
+.paper ol{list-style:lower-alpha;padding-left:1.6em;margin:.4em 0 .8em}
+.paper ol li{margin-bottom:.3em}
+.paper .intro{font-style:italic}
+.paper .nota{font-size:.92em;color:var(--muted)}
+.bh{font-size:.88em;color:var(--muted);margin-bottom:10px}
+.bi{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
+.bi .bt{min-width:0}
+.bi .bt small{display:block;color:var(--muted);font-size:.86em;margin-top:2px}
+.bi details{grid-column:1/-1;font-size:.9em;background:var(--accent-soft);border-radius:8px;padding:6px 10px}
+.bi details summary{cursor:pointer;color:var(--accent);font-family:var(--f-display);font-size:.92em;font-weight:600}
+.bi details p{margin:.4em 0 .2em}
+.bp{display:flex;align-items:center;gap:4px;font-family:var(--f-mono);font-size:13px;white-space:nowrap}
+.bp input{width:3.2em;font:inherit;padding:4px 5px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);text-align:right}
+.stot{display:flex;justify-content:space-between;font-family:var(--f-display);font-weight:600;padding:10px 0 2px;border-top:2px solid var(--ink)}
+.final{background:var(--accent-soft);border-radius:12px;padding:14px 16px;margin:6px 0 26px;font-family:var(--f-display);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.final b{font-size:1.3em;color:var(--accent)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -191,6 +223,7 @@ details.works[open]>summary{border-bottom:1px solid var(--line)}
       <button data-go="cards">Flashcards</button>
       <button data-go="test">Test</button>
       <button data-go="comp">Compozitori</button>
+      <button data-go="sim">Simulări</button>
     </nav>
   </div>
 </header>
@@ -802,16 +835,97 @@ function testView(){
   <div class="actions" id="tnext" hidden><button class="btn primary" data-next-q>${ts.i+1<ts.qs.length?"Următoarea":"Vezi rezultatul"}</button></div>`;
 }
 
+/* ---------- Simulări de examen ---------- */
+let SIM=null,simLoading=null,simTick=null;
+function loadSim(){if(SIM)return Promise.resolve(SIM);if(!simLoading)simLoading=fetch("date/simulari.json").then(r=>r.ok?r.json():null).then(j=>{SIM=j;return j}).catch(()=>null);return simLoading}
+const ROM=["I","al II-lea","al III-lea"],SK=["I","II","III"];
+const esc=t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+function simSubj(n){const v=SIM.var[n];return SK.map((k,i)=>SIM[k][v[i]])}
+function simScore(n){const r=(S.sim||{})[n];if(!r)return null;let t=0;for(const k in r.p)t+=+r.p[k]||0;return t}
+function simListView(){
+  if(!SIM){loadSim().then(()=>{if(view.name==="sim")render()});return `<p class="loading">Se încarcă simulările…</p>`}
+  let h=`<div class="eyebrow">Proba scrisă · 4 ore</div><h1>Simulări de examen</h1><p class="muted notes">50 de variante în formatul probei scrise de titularizare: trei subiecte a câte 30 de puncte, 10 puncte din oficiu, 4 ore. Fiecare variantă are barem cu punctajul pe cerințe și repere de conținut; îți poți acorda singur punctele și vezi nota.</p><div class="simgrid">`;
+  SIM.var.forEach((v,n)=>{const sc=simScore(n);const sb=simSubj(n);
+    h+=`<button class="simcard" data-sim="${n}"><b>Varianta ${n+1}${sc!=null?`<span class="sc">${((sc+10)/10).toFixed(2)}</span>`:""}</b><span>I. ${esc(sb[0].t)}</span><span>II. ${esc(sb[1].t)}</span><span>III. ${esc(sb[2].t)}</span></button>`});
+  return h+`</div>`;
+}
+function simPaper(n){
+  const sb=simSubj(n);
+  let h=`<div class="paper"><div class="ph">Simulare · Concursul național de titularizare 2027<br>Probă scrisă<strong>EDUCAȚIE MUZICALĂ SPECIALIZATĂ</strong>Varianta ${n+1}</div>
+<ul class="rules"><li>Toate subiectele sunt obligatorii. Se acordă 10 puncte din oficiu.</li><li>Timpul de lucru efectiv este de 4 ore.</li></ul>`;
+  sb.forEach((x,i)=>{
+    h+=`<h3>SUBIECTUL ${ROM[i]} (30 de puncte)</h3>`;
+    if(x.intro)h+=`<p class="intro">${esc(x.intro)}</p>`;
+    h+=`<p>${esc(x.e)}</p><ol>${x.c.map((c,j)=>`<li>${esc(c[0])}${j<x.c.length-1?";":"."}</li>`).join("")}</ol>`;
+    h+=`<p class="nota">Notă: În elaborarea eseului se vor lua în considerare prezentarea logică a expunerii și utilizarea limbajului de specialitate.${i===2?" Temele vor fi tratate în funcție de specialitatea pentru care candidați și vor cuprinde exemple din practica personală.":""}</p>`;
+  });
+  return h+`</div>`;
+}
+function simBarem(n){
+  const sb=simSubj(n),r=((S.sim||{})[n]||{p:{}}).p;
+  const inp=(id,max)=>`<label class="bp"><input type="number" inputmode="numeric" min="0" max="${max}" step="1" data-bp="${id}" data-max="${max}" value="${r[id]??""}" aria-label="Punctaj acordat"> / ${max} p</label>`;
+  let h=`<div class="paper"><div class="ph">Simulare · Barem de evaluare și de notare<strong>EDUCAȚIE MUZICALĂ SPECIALIZATĂ</strong>Varianta ${n+1}</div>
+<p class="bh">Se punctează orice modalitate de rezolvare corectă a cerințelor. Nu se acordă punctaje intermediare, altele decât cele precizate explicit prin barem. Nu se acordă fracțiuni de punct. Se acordă 10 puncte din oficiu. Nota finală se calculează prin împărțirea punctajului total acordat pentru lucrare la 10. Reperele de conținut sunt orientative: se acceptă orice exemplu corect.</p>`;
+  sb.forEach((x,i)=>{
+    h+=`<h3>SUBIECTUL ${ROM[i]} (30 de puncte)</h3>`;
+    x.c.forEach((c,j)=>{h+=`<div class="bi"><div class="bt"><b>${"abcdefgh"[j]})</b> ${esc(c[0])}<small>${esc(c[2])}</small></div>${inp(`${i}-${j}`,c[1])}<details><summary>Repere de conținut</summary><p>${esc(c[3])}</p></details></div>`});
+    if(x.lg[0])h+=`<div class="bi"><div class="bt">organizarea logică a expunerii</div>${inp(`${i}-L`,x.lg[0])}</div>`;
+    if(x.lg[1])h+=`<div class="bi"><div class="bt">utilizarea limbajului de specialitate</div>${inp(`${i}-T`,x.lg[1])}</div>`;
+    h+=`<div class="stot"><span>Total subiectul ${ROM[i]}</span><span id="st${i}">–</span></div>`;
+  });
+  return h+`</div><div class="final"><span>Punctaj: <span id="sptot">–</span> + 10 din oficiu</span><span>Nota: <b id="snota">–</b></span></div>`;
+}
+function simView(){
+  if(!SIM){loadSim().then(()=>{if(view.name==="sim")render()});return `<p class="loading">Se încarcă…</p>`}
+  if(view.n==null)return simListView();
+  const n=view.n,tab=view.tab||"subiect";
+  const t0=(S.simT||{})[n];
+  return `<button class="back" data-go="sim">← Toate variantele</button>
+<div class="simtools"><button class="btn${t0?"":" primary"}" data-simtimer="${n}">${t0?"Oprește cronometrul":"Pornește cronometrul (4 ore)"}</button>${t0?`<span class="timer" id="stimer">4:00:00</span>`:""}
+${n>0?`<button class="btn" data-sim="${n-1}">← Varianta ${n}</button>`:""}${n<SIM.var.length-1?`<button class="btn" data-sim="${n+1}">Varianta ${n+2} →</button>`:""}</div>
+<div class="tabs" role="tablist"><button role="tab" aria-selected="${tab==="subiect"}" data-simtab="subiect">Subiectul</button><button role="tab" aria-selected="${tab==="barem"}" data-simtab="barem">Barem și autoevaluare</button></div>
+${tab==="subiect"?simPaper(n):simBarem(n)}`;
+}
+function simTotals(){
+  if(view.name!=="sim"||view.n==null||(view.tab||"subiect")!=="barem")return;
+  const st=[0,0,0];let any=false;
+  document.querySelectorAll("[data-bp]").forEach(i=>{const v=i.value===""?null:Math.max(0,Math.min(+i.dataset.max,Math.round(+i.value)));if(v!=null){any=true;st[+i.dataset.bp[0]]+=v}});
+  st.forEach((v,i)=>{const e=document.getElementById("st"+i);if(e)e.textContent=v+" / 30"});
+  const tot=st[0]+st[1]+st[2];
+  document.getElementById("sptot").textContent=any?tot:"–";
+  document.getElementById("snota").textContent=any?((tot+10)/10).toFixed(2):"–";
+}
+function simTimer(){
+  clearInterval(simTick);simTick=null;
+  if(view.name!=="sim"||view.n==null)return;
+  const t0=(S.simT||{})[view.n];if(!t0)return;
+  const upd=()=>{const e=document.getElementById("stimer");if(!e){clearInterval(simTick);return}
+    let left=Math.max(0,4*3600-Math.floor((Date.now()-t0)/1000));
+    e.textContent=left?`${Math.floor(left/3600)}:${String(Math.floor(left%3600/60)).padStart(2,"0")}:${String(left%60).padStart(2,"0")}`:"Timpul a expirat";};
+  upd();simTick=setInterval(upd,1000);
+}
+document.addEventListener("input",e=>{
+  const i=e.target.closest("[data-bp]");if(!i)return;
+  S.sim=S.sim||{};const n=view.n;S.sim[n]=S.sim[n]||{p:{}};
+  if(i.value==="")delete S.sim[n].p[i.dataset.bp];else S.sim[n].p[i.dataset.bp]=Math.max(0,Math.min(+i.dataset.max,Math.round(+i.value)));
+  if(!Object.keys(S.sim[n].p).length)delete S.sim[n];
+  save();simTotals();
+});
+
 /* ---------- randare & evenimente ---------- */
 function render(){
   document.querySelectorAll("#nav button").forEach(b=>b.setAttribute("aria-current",String(b.dataset.go===(view.name==="topic"?"home":view.name))));
-  app.innerHTML=view.name==="topic"?topicView(view.id):view.name==="cards"?cardsView():view.name==="test"?testView():view.name==="comp"?compView():homeView();
+  app.innerHTML=view.name==="topic"?topicView(view.id):view.name==="cards"?cardsView():view.name==="test"?testView():view.name==="comp"?compView():view.name==="sim"?simView():homeView();
+  simTotals();simTimer();
   if(view.name==="topic"&&(view.tab||"lectie")==="lectie")fillLesson(view.id);
 }
 document.addEventListener("click",e=>{
   const el=e.target.closest("button");if(!el)return;const d=el.dataset;
   if(d.go){if(d.go==="cards"&&view.name!=="cards")cs=null;if(d.go==="test"&&view.name!=="test")ts=null;go({name:d.go});return}
   if(d.topic){go({name:"topic",id:d.topic});return}
+  if(d.sim!=null){go({name:"sim",n:+d.sim,tab:view.name==="sim"?view.tab:undefined});return}
+  if(d.simtab){view.tab=d.simtab;render();return}
+  if(d.simtimer!=null){S.simT=S.simT||{};const n=+d.simtimer;if(S.simT[n])delete S.simT[n];else S.simT[n]=Date.now();save();render();return}
   if(d.mark){S.read[d.mark]=!S.read[d.mark];save();
     const b=document.querySelectorAll(`[data-mark="${d.mark}"]`);b.forEach(x=>{x.textContent=S.read[d.mark]?(view.tab&&view.tab!=="lectie"?"Marcată ca citită ✓":"Lecție parcursă ✓"):"Am parcurs lecția";x.classList.toggle("primary",!S.read[d.mark])});
     const p=document.querySelector(".lesson-tools .pill");if(p){p.textContent=S.read[d.mark]?"Lecție parcursă":"Necitită";p.classList.toggle("read",!!S.read[d.mark])}
