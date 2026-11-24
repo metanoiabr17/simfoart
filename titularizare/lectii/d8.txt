@@ -53,7 +53,7 @@ Se realizează la **sfârșitul** unei perioade (unitate de învățare, semestr
 
 Promovate în pedagogia actuală (A. Stoica, _Evaluarea curentă și examenele_, bibliografia programei):
 
-- **observarea sistematică** a activității și comportamentului elevului, pe baza unei **fișe de observare** sau a unei **liste de control** (de exemplu: poziția corectă, priza arcușului, drumul drept al arcușului);
+- **observarea sistematică** a activității și comportamentului elevului, pe baza unei **fișe de observare** sau a unei **liste de control** (de exemplu: postura corectă, poziția mâinilor, respirația, priza arcușului);
 - **portofoliul**: o colecție de lucrări și dovezi ale progresului elevului pe o perioadă lungă (înregistrări audio-video lunare ale aceleiași lucrări, fișa de repertoriu, jurnalul de studiu, diplome, programe de concert, fișe de audiție);
 - **autoevaluarea**: elevul își apreciază singur interpretarea, pe baza unor criterii (eventual cu ajutorul înregistrării); formează spiritul critic și autonomia;
 - **interevaluarea** (evaluarea între colegi): la audițiile de clasă, elevii își apreciază reciproc interpretarea, după criterii date;
@@ -63,28 +63,27 @@ Promovate în pedagogia actuală (A. Stoica, _Evaluarea curentă și examenele_,
 
 ### Instrumente de evaluare
 
-- **Grila (fișa) de evaluare** cu **criterii** și **descriptori de performanță**. Criteriile tipice pentru o probă de violoncel:
-- **intonația** (acuratețea înălțimii sunetelor);
+- **Grila (fișa) de evaluare** cu **criterii** și **descriptori de performanță**. Criteriile tipice pentru o probă practică de instrument sau de canto:
+- **intonația** (acuratețea înălțimii sunetelor, la instrumentele cu intonație liberă și la canto);
 - **ritmul și pulsația** (respectarea valorilor, stabilitatea tempoului);
 - **calitatea sunetului** (frumusețea, egalitatea, proiecția);
-- **tehnica arcușului** (lovituri, schimbări, distribuție);
-- **tehnica mâinii stângi** (schimbări de poziție, vibrato, agilitate);
+- **tehnica instrumentală sau vocală** (la coarde – arcușul și mâna stângă; la pian – egalitatea degetelor, pedala, polifonia; la suflători – respirația, emisia, articulația; la canto – respirația, emisia, dicția, omogenitatea registrelor);
 - **respectarea textului** (note, nuanțe, articulații);
 - **stilul și frazarea** (înțelegerea epocii, frazarea, agogica);
 - **memoria** (dacă se cere cântarea din memorie);
 - **prezența scenică** (siguranță, comunicare, ținută).
-- **Descriptorii de performanță** precizează, pentru fiecare criteriu, ce înseamnă nivelul foarte bine, bine, suficient (de exemplu, intonație: „foarte bine – intonație sigură în toate registrele, inclusiv în pasajele rapide și în schimbările de poziție”).
+- **Descriptorii de performanță** precizează, pentru fiecare criteriu, ce înseamnă nivelul foarte bine, bine, suficient (de exemplu, intonație: „foarte bine – intonație sigură în toate registrele, inclusiv în pasajele rapide”).
 - **Fișa de progres** a elevului (repertoriul parcurs, rezultatele la examene, observații).
 - **Lista de control** (bifarea elementelor prezente sau absente).
 - **Scala de apreciere** (de la 1 la 5 pentru fiecare criteriu).
 
-**Exemplu de grilă de examen semestrial** (cu ponderi): intonație 20%, sunet 15%, tehnica arcușului 15%, tehnica mâinii stângi 15%, ritm 10%, stil și frazare 15%, prezență scenică 10%. Nota finală este media ponderată, discutată în comisie.
+**Exemplu de grilă de examen semestrial** (cu ponderi): corectitudinea textului 15%, intonație sau acuratețe 15%, calitatea sunetului 15%, tehnică instrumentală/vocală 20%, ritm și puls 10%, stil și frazare 15%, prezență scenică 10%. Nota finală este media ponderată, discutată în comisie.
 
 ## Calitățile instrumentelor de evaluare
 
 Un instrument de evaluare bun este:
 
-- **valid** (măsoară ceea ce trebuie să măsoare: o probă de tehnica arcușului nu trebuie să fie de fapt un test de memorie);
+- **valid** (măsoară ceea ce trebuie să măsoare: o probă de tehnică instrumentală nu trebuie să fie de fapt un test de memorie);
 - **fidel** (dă rezultate constante la aplicări repetate și cu evaluatori diferiți);
 - **obiectiv** (reduce influența subiectivă a evaluatorului);
 - **aplicabil** (ușor de folosit în condițiile reale).
@@ -152,6 +151,6 @@ Evaluarea este eficientă atunci când **produce schimbări**: informațiile ob�
 > - Funcții: diagnostică, prognostică, de reglare, motivațională, de selecție și certificare, socială.
 > - Tipuri: inițială, continuă (formativă; formatoare), sumativă.
 > - Metode tradiționale: probe practice, orale, scrise. Metode complementare: observarea sistematică, portofoliul, autoevaluarea, interevaluarea, proiectul, investigația, înregistrarea.
-> - Instrumente: grila cu criterii și descriptori, fișa de progres, lista de control, scala de apreciere; criterii la violoncel: intonație, ritm, sunet, arcuș, mâna stângă, text, stil, memorie, prezență scenică.
+> - Instrumente: grila cu criterii și descriptori, fișa de progres, lista de control, scala de apreciere; criterii: text, intonație, ritm, sunet, tehnică instrumentală/vocală, stil, memorie, prezență scenică.
 > - Calități: validitate, fidelitate, obiectivitate, aplicabilitate. Erori: halo, contrast, ordine, generozitate/severitate, ecuație personală, Pygmalion.
 > - Eficiența: evaluare → decizie → ameliorare → rezultat.

@@ -1,89 +1,571 @@
 {
-"r1":{"fc":[
-["Care sunt cele trei surse ale muzicii românești culte din secolul XIX?","Folclorul, muzica bizantină (psaltică) și modelele apusene."],
-["Ce a tipărit ieromonahul Macarie la Viena în 1823?","Primele cărți de cântări bisericești în limba română (Anastasimatarul, Theoreticonul, Irmologhionul)."],
-["Ce culegere de cântece de lume a publicat Anton Pann?","Spitalul amorului sau Cântătorul dorului."],
-["Cine au fost primii directori ai conservatoarelor din Iași și București?","Iași (1860): Francisc Serafim Caudella; București (1864): Alexandru Flechtenmacher."],
-["Ce este considerată prima operetă românească?","Baba Hârca (Iași, 1848), cu muzica lui Alexandru Flechtenmacher pe libretul lui Matei Millo."],
-["Ce rol au avut reuniunile de cântări din Transilvania?","Au organizat viața muzicală și corală românească, cu rol de afirmare națională (Brașov, Sibiu, Blaj, Lugoj)."],
-["Când a fost inaugurat Ateneul Român?","În 1888."],
-["Ce a fondat Kiriac în 1901?","Societatea corală „Carmen”, la București."],
-["Cine este considerat întemeietor al școlii românești de violoncel?","Constantin Dimitrescu, violoncelist, compozitor și profesor la Conservatorul din București."],
-["Ce revistă a editat Iacob Mureșianu la Blaj?","Musa română, prima revistă muzicală românească din Transilvania."]
-],"qz":[
-["Prima operă românească importantă, Petru Rareș (1900), aparține lui:",["Stephănescu","Caudella","Musicescu","Flechtenmacher"],1,"Eduard Caudella, compozitor ieșean; premiera a avut loc la București în 1900."],
-["Hora Unirii, pe versuri de Alecsandri, are muzica de:",["Anton Pann","Flechtenmacher","Porumbescu","Wachmann"],1,"Alexandru Flechtenmacher."],
-["Melodia imnului Deșteaptă-te, române îi este atribuită lui:",["Ciprian Porumbescu","Anton Pann","Iacob Mureșianu","Gavriil Musicescu"],1,"Pe versurile lui Andrei Mureșanu, 1848."],
-["Cine a dirijat Corul Mitropolitan din Iași și a armonizat cântările bisericești?",["Musicescu","Dima","Kiriac","Caudella"],0,"Gavriil Musicescu."],
-["Primul director al Conservatorului din Cluj (1919):",["Gheorghe Dima","Iacob Mureșianu","Ciprian Porumbescu","Marțian Negrea"],0,"Conservatorul din Cluj îi poartă azi numele."],
-["Cu ce compozitor a studiat Porumbescu la Viena?",["Brahms","Bruckner","Hellmesberger","Fuchs"],1,"Anton Bruckner."],
-["Uvertura națională (1876) este de:",["Stephănescu","Flechtenmacher","Caudella","Wachmann"],0,"George Stephănescu."],
-["Societatea Filarmonică din București (1833) a fost inițiată de:",["Gheorghe Asachi","Ion Heliade Rădulescu și Ion Câmpineanu","Mihail Kogălniceanu","Matei Millo"],1,"Cu o școală de muzică vocală și declamație."],
-["Opereta Crai nou a avut premiera la:",["Iași","București","Brașov","Cernăuți"],2,"Brașov, 1882."]
-]},
-"r2":{"fc":[
-["Când și unde s-a născut Enescu?","La 19 august 1881, la Liveni (azi comuna George Enescu), județul Botoșani."],
-["Ce studii a făcut Enescu la Viena?","1888–1894: vioară cu Joseph Hellmesberger jr., compoziție cu Robert Fuchs."],
-["Ce studii a făcut Enescu la Paris?","1895–1899: vioară cu Marsick, compoziție cu Massenet și Fauré, contrapunct cu Gedalge; premiul I la vioară în 1899."],
-["Cine a scris libretul operei Oedip?","Edmond Fleg."],
-["Ce instrument neobișnuit apare în orchestra operei Oedip?","Ferăstrăul muzical."],
-["Ce este heterofonia în muzica lui Enescu?","Cântarea simultană a aceleiași melodii de mai multe voci, fiecare cu variante și ornamente proprii, ca în muzica lăutărească."],
-["Ce imită pianul în Sonata a III-a op. 25?","Țambalul, în timp ce vioara imită vioara lăutărească."],
-["Ce tablouri cuprinde suita Impresii din copilărie op. 28?","Lăutarul, Bătrânul cerșetor, Pârâiașul din fundul grădinii, Greierele, Vântul în horn, Furtuna de afară, Răsăritul de soare și altele."],
-["Ce a făcut Enescu la Iași în anii Primului Război Mondial?","A organizat concerte, a cântat pentru răniți și a înființat o orchestră simfonică."],
-["Ce lucrare monografică despre Enescu se află în bibliografie?","Pascal Bentoiu, Capodopere enesciene."]
-],"qz":[
-["Rapsodiile române au opusul:",["op. 1","op. 7","op. 11","op. 25"],2,"Op. 11 (1901)."],
-["Prima audiție a Poemei române a avut loc la:",["București, Ateneu","Paris, orchestra Colonne","Viena","Iași"],1,"6 februarie 1898."],
-["Elevul celebru al lui Enescu, început în 1927:",["Jascha Heifetz","Yehudi Menuhin","David Oistrah","Isaac Stern"],1,"Yehudi Menuhin."],
-["Octetul pentru coarde al lui Enescu are opusul:",["op. 5","op. 7","op. 13","op. 21"],1,"Op. 7 (1900)."],
-["Sonata a II-a pentru violoncel și pian op. 26 nr. 2 datează din:",["1898","1910","1935","1950"],2,"1935, capodoperă a maturității."],
-["Ultima lucrare terminată a lui Enescu este:",["Vox maris","Simfonia de cameră op. 33","Simfonia a III-a","Cvartetul nr. 2"],1,"Simfonia de cameră pentru 12 instrumente (1954)."],
-["Enescu a devenit în 1920 primul președinte al:",["Filarmonicii","Societății Compozitorilor Români","Operei Române","Conservatorului din București"],1,"Societatea Compozitorilor Români."],
-["Unde este înmormântat Enescu?",["Liveni","Ateneul Român","Cimitirul Père-Lachaise, Paris","Viena"],2,"A murit la Paris, la 4 mai 1955."],
-["Simfonia concertantă pentru violoncel și orchestră are opusul:",["op. 8","op. 9","op. 26","op. 28"],0,"Op. 8 (1901)."]
-]},
-"r3":{"fc":[
-["Ce a înființat Brăiloiu în 1928?","Arhiva de folclor a Societății Compozitorilor Români."],
-["Cine a condus Filarmonica din București între 1920 și 1944?","Dirijorul George Georgescu."],
-["Care sunt direcțiile componistice din prima jumătate a secolului XX?","Folclorică, influența franceză (impresionist-postromantică), neoclasică și bizantină."],
-["Cine este considerat părintele liedului românesc modern?","Mihail Jora."],
-["Ce oratorii bizantine a scris Paul Constantinescu?","Patimile și Învierea Domnului (1946) și Oratoriul de Crăciun (1947)."],
-["Ce a scris Dinu Lipatti ca și compozitor?","Suita Șătrarii, Concertino în stil clasic, Simfonia concertantă pentru două piane."],
-["Cine a organizat educația muzicală în școli în perioada interbelică?","George Breazul."],
-["Ce este Nunta în Carpați?","Balet de Paul Constantinescu (1938), pe elemente ale ceremonialului nunții populare."],
-["Câte simfonii a scris Dimitrie Cuclin?","20 de simfonii."],
-["Cu cine a studiat Cuclin la Paris?","Cu Vincent d'Indy, la Schola Cantorum."]
-],"qz":[
-["Opera O noapte furtunoasă (1935) aparține lui:",["Sabin Drăgoi","Paul Constantinescu","Mihail Jora","Marțian Negrea"],1,"După Caragiale."],
-["Primul balet românesc important, La piață, este de:",["Paul Constantinescu","Mihail Jora","Theodor Rogalski","Mihail Andricu"],1,"Mihail Jora."],
-["Radiodifuziunea Română a avut primul director muzical pe:",["George Georgescu","Mihail Jora","Theodor Rogalski","Ionel Perlea"],1,"Mihail Jora."],
-["Trei dansuri românești pentru orchestră aparține lui:",["Rogalski","Golestan","Negrea","Andricu"],0,"Theodor Rogalski."],
-["Pianista născută la București, stabilită în Elveția:",["Clara Haskil","Hariclea Darclée","Maria Tănase","Magda Tagliaferro"],0,"Clara Haskil (1895–1960)."],
-["Fondatorul etnomuzicologiei românești:",["George Breazul","Constantin Brăiloiu","Béla Bartók","Tiberiu Brediceanu"],1,"Constantin Brăiloiu."],
-["Poemul simfonic Acteon aparține lui:",["Alfred Alessandrescu","Ion Nonna Otescu","Stan Golestan","Filip Lazăr"],0,"Alfred Alessandrescu."],
-["Liceul de Arte din Galați poartă numele compozitorului:",["Mihail Jora","Dimitrie Cuclin","Paul Constantinescu","Sabin Drăgoi"],1,"Dimitrie Cuclin, născut la Galați."]
-]},
-"r4":{"fc":[
-["Ce a cerut realismul socialist (1948–1955) de la compozitori?","Muzică accesibilă maselor, optimistă, cu subiecte patriotice; limbajul modern era condamnat ca formalist."],
-["Ce s-a schimbat în anii '60 în muzica românească?","Contactul cu avangarda europeană (Darmstadt, Toamna varșoviană) și sincronizarea cu Europa, cu păstrarea specificului."],
-["Ce este direcția arhaică a muzicii românești?","Valorificarea straturilor vechi ale folclorului (bocet, colind, descântec, ritualuri) cu mijloace moderne."],
-["Ce a teoretizat Ștefan Niculescu?","Heterofonia ca principiu de organizare și sistemul sintaxelor muzicale."],
-["Ce este Cartea modurilor?","Teoria modurilor a lui Anatol Vieru, bazată pe teoria matematică a mulțimilor."],
-["Ce a adus Aurel Stroe?","Gândirea algoritmică și folosirea computerului în compoziție."],
-["Cine sunt compozitorii spectrali români?","Horațiu Rădulescu, Iancu Dumitrescu, Octavian Nemescu, Corneliu Cezar."],
-["Ce a fondat Cornel Țăranu la Cluj?","Ansamblul de muzică nouă Ars Nova."],
-["Ce lucrări de W. G. Berger se află în bibliografie?","Muzica simfonică (5 vol.), Estetica sonatei (clasice, romantice, contemporane), Ghid pentru muzica instrumentală de cameră, cvartetele de coarde."],
-["Ce caracterizează estetica postmodernă (Dediu)?","Citatul, colajul, polistilismul, ironia și revenirea la consonanță."]
-],"qz":[
-["Ciclul inspirat de Brâncuși aparține lui:",["Tiberiu Olah","Ștefan Niculescu","Anatol Vieru","Cornel Țăranu"],0,"Coloana fără sfârșit, Poarta sărutului, Masa tăcerii."],
-["Ritual pentru setea pământului, pe ritualul paparudei, este de:",["Felicia Donceanu","Miriam Marbe","Carmen Petra Basacopol","Doina Rotaru"],1,"Miriam Marbe."],
-["Opera Iona, după Marin Sorescu, este de:",["Vieru","Stroe","Bentoiu","Țăranu"],0,"Anatol Vieru."],
-["Fondatorul școlii de compoziție de la Cluj:",["Tudor Jarda","Sigismund Toduță","Cornel Țăranu","Marțian Negrea"],1,"Sigismund Toduță."],
-["Cine a scris Formele muzicale ale barocului în operele lui J. S. Bach?",["Toduță","Ciortea","Berger","Niculescu"],0,"Sigismund Toduță, 3 volume."],
-["Opera Hamlet și volumul Capodopere enesciene aparțin lui:",["Pascal Bentoiu","Anatol Vieru","Aurel Stroe","Doru Popovici"],0,"Pascal Bentoiu."],
-["Trilogia lirică Orestia este de:",["Aurel Stroe","Tiberiu Olah","Gheorghe Dumitrescu","Ion Dumitrescu"],0,"Aurel Stroe."],
-["Opere istorice ca Ion Vodă cel Cumplit și Decebal aparțin lui:",["Ion Dumitrescu","Gheorghe Dumitrescu","Tudor Jarda","Achim Stoia"],1,"Gheorghe Dumitrescu."],
-["Opera Neamul Șoimăreștilor este de:",["Tudor Jarda","Sigismund Toduță","Cornel Țăranu","Vasile Spătărelu"],0,"Tudor Jarda (Cluj)."]
-]}
+"r1": {
+"fc": [
+[
+"Care sunt cele trei surse ale muzicii românești culte din secolul XIX?",
+"Folclorul, muzica bizantină (psaltică) și modelele apusene."
+],
+[
+"Ce a tipărit ieromonahul Macarie la Viena în 1823?",
+"Primele cărți de cântări bisericești în limba română (Anastasimatarul, Theoreticonul, Irmologhionul)."
+],
+[
+"Ce culegere de cântece de lume a publicat Anton Pann?",
+"Spitalul amorului sau Cântătorul dorului."
+],
+[
+"Cine au fost primii directori ai conservatoarelor din Iași și București?",
+"Iași (1860): Francisc Serafim Caudella; București (1864): Alexandru Flechtenmacher."
+],
+[
+"Ce este considerată prima operetă românească?",
+"Baba Hârca (Iași, 1848), cu muzica lui Alexandru Flechtenmacher pe libretul lui Matei Millo."
+],
+[
+"Ce rol au avut reuniunile de cântări din Transilvania?",
+"Au organizat viața muzicală și corală românească, cu rol de afirmare națională (Brașov, Sibiu, Blaj, Lugoj)."
+],
+[
+"Când a fost inaugurat Ateneul Român?",
+"În 1888."
+],
+[
+"Ce a fondat Kiriac în 1901?",
+"Societatea corală „Carmen”, la București."
+],
+[
+"Cine este considerat întemeietor al școlii românești de violoncel?",
+"Constantin Dimitrescu, violoncelist, compozitor și profesor la Conservatorul din București."
+],
+[
+"Ce revistă a editat Iacob Mureșianu la Blaj?",
+"Musa română, prima revistă muzicală românească din Transilvania."
+]
+],
+"qz": [
+[
+"Prima operă românească importantă, Petru Rareș (1900), aparține lui:",
+[
+"Stephănescu",
+"Caudella",
+"Musicescu",
+"Flechtenmacher"
+],
+1,
+"Eduard Caudella, compozitor ieșean; premiera a avut loc la București în 1900."
+],
+[
+"Hora Unirii, pe versuri de Alecsandri, are muzica de:",
+[
+"Anton Pann",
+"Flechtenmacher",
+"Porumbescu",
+"Wachmann"
+],
+1,
+"Alexandru Flechtenmacher."
+],
+[
+"Melodia imnului Deșteaptă-te, române îi este atribuită lui:",
+[
+"Ciprian Porumbescu",
+"Anton Pann",
+"Iacob Mureșianu",
+"Gavriil Musicescu"
+],
+1,
+"Pe versurile lui Andrei Mureșanu, 1848."
+],
+[
+"Cine a dirijat Corul Mitropolitan din Iași și a armonizat cântările bisericești?",
+[
+"Musicescu",
+"Dima",
+"Kiriac",
+"Caudella"
+],
+0,
+"Gavriil Musicescu."
+],
+[
+"Primul director al Conservatorului din Cluj (1919):",
+[
+"Gheorghe Dima",
+"Iacob Mureșianu",
+"Ciprian Porumbescu",
+"Marțian Negrea"
+],
+0,
+"Conservatorul din Cluj îi poartă azi numele."
+],
+[
+"Cu ce compozitor a studiat Porumbescu la Viena?",
+[
+"Brahms",
+"Bruckner",
+"Hellmesberger",
+"Fuchs"
+],
+1,
+"Anton Bruckner."
+],
+[
+"Uvertura națională (1876) este de:",
+[
+"Stephănescu",
+"Flechtenmacher",
+"Caudella",
+"Wachmann"
+],
+0,
+"George Stephănescu."
+],
+[
+"Societatea Filarmonică din București (1833) a fost inițiată de:",
+[
+"Gheorghe Asachi",
+"Ion Heliade Rădulescu și Ion Câmpineanu",
+"Mihail Kogălniceanu",
+"Matei Millo"
+],
+1,
+"Cu o școală de muzică vocală și declamație."
+],
+[
+"Opereta Crai nou a avut premiera la:",
+[
+"Iași",
+"București",
+"Brașov",
+"Cernăuți"
+],
+2,
+"Brașov, 1882."
+]
+]
+},
+"r2": {
+"fc": [
+[
+"Când și unde s-a născut Enescu?",
+"La 19 august 1881, la Liveni (azi comuna George Enescu), județul Botoșani."
+],
+[
+"Ce studii a făcut Enescu la Viena?",
+"1888–1894: vioară cu Joseph Hellmesberger jr., compoziție cu Robert Fuchs."
+],
+[
+"Ce studii a făcut Enescu la Paris?",
+"1895–1899: vioară cu Marsick, compoziție cu Massenet și Fauré, contrapunct cu Gedalge; premiul I la vioară în 1899."
+],
+[
+"Cine a scris libretul operei Oedip?",
+"Edmond Fleg."
+],
+[
+"Ce instrument neobișnuit apare în orchestra operei Oedip?",
+"Ferăstrăul muzical."
+],
+[
+"Ce este heterofonia în muzica lui Enescu?",
+"Cântarea simultană a aceleiași melodii de mai multe voci, fiecare cu variante și ornamente proprii, ca în muzica lăutărească."
+],
+[
+"Ce imită pianul în Sonata a III-a op. 25?",
+"Țambalul, în timp ce vioara imită vioara lăutărească."
+],
+[
+"Ce tablouri cuprinde suita Impresii din copilărie op. 28?",
+"Lăutarul, Bătrânul cerșetor, Pârâiașul din fundul grădinii, Greierele, Vântul în horn, Furtuna de afară, Răsăritul de soare și altele."
+],
+[
+"Ce a făcut Enescu la Iași în anii Primului Război Mondial?",
+"A organizat concerte, a cântat pentru răniți și a înființat o orchestră simfonică."
+],
+[
+"Ce lucrare monografică despre Enescu se află în bibliografie?",
+"Pascal Bentoiu, Capodopere enesciene."
+]
+],
+"qz": [
+[
+"Rapsodiile române au opusul:",
+[
+"op. 1",
+"op. 7",
+"op. 11",
+"op. 25"
+],
+2,
+"Op. 11 (1901)."
+],
+[
+"Prima audiție a Poemei române a avut loc la:",
+[
+"București, Ateneu",
+"Paris, orchestra Colonne",
+"Viena",
+"Iași"
+],
+1,
+"6 februarie 1898."
+],
+[
+"Elevul celebru al lui Enescu, început în 1927:",
+[
+"Jascha Heifetz",
+"Yehudi Menuhin",
+"David Oistrah",
+"Isaac Stern"
+],
+1,
+"Yehudi Menuhin."
+],
+[
+"Octetul pentru coarde al lui Enescu are opusul:",
+[
+"op. 5",
+"op. 7",
+"op. 13",
+"op. 21"
+],
+1,
+"Op. 7 (1900)."
+],
+[
+"Sonata a III-a pentru pian și vioară „în caracter popular românesc” op. 25 datează din:",
+[
+"1898",
+"1910",
+"1926",
+"1950"
+],
+2,
+"1926."
+],
+[
+"Ultima lucrare terminată a lui Enescu este:",
+[
+"Vox maris",
+"Simfonia de cameră op. 33",
+"Simfonia a III-a",
+"Cvartetul nr. 2"
+],
+1,
+"Simfonia de cameră pentru 12 instrumente (1954)."
+],
+[
+"Enescu a devenit în 1920 primul președinte al:",
+[
+"Filarmonicii",
+"Societății Compozitorilor Români",
+"Operei Române",
+"Conservatorului din București"
+],
+1,
+"Societatea Compozitorilor Români."
+],
+[
+"Unde este înmormântat Enescu?",
+[
+"Liveni",
+"Ateneul Român",
+"Cimitirul Père-Lachaise, Paris",
+"Viena"
+],
+2,
+"A murit la Paris, la 4 mai 1955."
+],
+[
+"Dixtuorul op. 14 al lui Enescu este scris pentru:",
+[
+"Coarde",
+"Suflători",
+"Pian și coarde",
+"Voci"
+],
+1,
+"Zece instrumente de suflat (1906)."
+]
+]
+},
+"r3": {
+"fc": [
+[
+"Ce a înființat Brăiloiu în 1928?",
+"Arhiva de folclor a Societății Compozitorilor Români."
+],
+[
+"Cine a condus Filarmonica din București între 1920 și 1944?",
+"Dirijorul George Georgescu."
+],
+[
+"Care sunt direcțiile componistice din prima jumătate a secolului XX?",
+"Folclorică, influența franceză (impresionist-postromantică), neoclasică și bizantină."
+],
+[
+"Cine este considerat părintele liedului românesc modern?",
+"Mihail Jora."
+],
+[
+"Ce oratorii bizantine a scris Paul Constantinescu?",
+"Patimile și Învierea Domnului (1946) și Oratoriul de Crăciun (1947)."
+],
+[
+"Ce a scris Dinu Lipatti ca și compozitor?",
+"Suita Șătrarii, Concertino în stil clasic, Simfonia concertantă pentru două piane."
+],
+[
+"Cine a organizat educația muzicală în școli în perioada interbelică?",
+"George Breazul."
+],
+[
+"Ce este Nunta în Carpați?",
+"Balet de Paul Constantinescu (1938), pe elemente ale ceremonialului nunții populare."
+],
+[
+"Câte simfonii a scris Dimitrie Cuclin?",
+"20 de simfonii."
+],
+[
+"Cu cine a studiat Cuclin la Paris?",
+"Cu Vincent d'Indy, la Schola Cantorum."
+]
+],
+"qz": [
+[
+"Opera O noapte furtunoasă (1935) aparține lui:",
+[
+"Sabin Drăgoi",
+"Paul Constantinescu",
+"Mihail Jora",
+"Marțian Negrea"
+],
+1,
+"După Caragiale."
+],
+[
+"Primul balet românesc important, La piață, este de:",
+[
+"Paul Constantinescu",
+"Mihail Jora",
+"Theodor Rogalski",
+"Mihail Andricu"
+],
+1,
+"Mihail Jora."
+],
+[
+"Radiodifuziunea Română a avut primul director muzical pe:",
+[
+"George Georgescu",
+"Mihail Jora",
+"Theodor Rogalski",
+"Ionel Perlea"
+],
+1,
+"Mihail Jora."
+],
+[
+"Trei dansuri românești pentru orchestră aparține lui:",
+[
+"Rogalski",
+"Golestan",
+"Negrea",
+"Andricu"
+],
+0,
+"Theodor Rogalski."
+],
+[
+"Pianista născută la București, stabilită în Elveția:",
+[
+"Clara Haskil",
+"Hariclea Darclée",
+"Maria Tănase",
+"Magda Tagliaferro"
+],
+0,
+"Clara Haskil (1895–1960)."
+],
+[
+"Fondatorul etnomuzicologiei românești:",
+[
+"George Breazul",
+"Constantin Brăiloiu",
+"Béla Bartók",
+"Tiberiu Brediceanu"
+],
+1,
+"Constantin Brăiloiu."
+],
+[
+"Poemul simfonic Acteon aparține lui:",
+[
+"Alfred Alessandrescu",
+"Ion Nonna Otescu",
+"Stan Golestan",
+"Filip Lazăr"
+],
+0,
+"Alfred Alessandrescu."
+],
+[
+"Liceul de Arte din Galați poartă numele compozitorului:",
+[
+"Mihail Jora",
+"Dimitrie Cuclin",
+"Paul Constantinescu",
+"Sabin Drăgoi"
+],
+1,
+"Dimitrie Cuclin, născut la Galați."
+]
+]
+},
+"r4": {
+"fc": [
+[
+"Ce a cerut realismul socialist (1948–1955) de la compozitori?",
+"Muzică accesibilă maselor, optimistă, cu subiecte patriotice; limbajul modern era condamnat ca formalist."
+],
+[
+"Ce s-a schimbat în anii '60 în muzica românească?",
+"Contactul cu avangarda europeană (Darmstadt, Toamna varșoviană) și sincronizarea cu Europa, cu păstrarea specificului."
+],
+[
+"Ce este direcția arhaică a muzicii românești?",
+"Valorificarea straturilor vechi ale folclorului (bocet, colind, descântec, ritualuri) cu mijloace moderne."
+],
+[
+"Ce a teoretizat Ștefan Niculescu?",
+"Heterofonia ca principiu de organizare și sistemul sintaxelor muzicale."
+],
+[
+"Ce este Cartea modurilor?",
+"Teoria modurilor a lui Anatol Vieru, bazată pe teoria matematică a mulțimilor."
+],
+[
+"Ce a adus Aurel Stroe?",
+"Gândirea algoritmică și folosirea computerului în compoziție."
+],
+[
+"Cine sunt compozitorii spectrali români?",
+"Horațiu Rădulescu, Iancu Dumitrescu, Octavian Nemescu, Corneliu Cezar."
+],
+[
+"Ce a fondat Cornel Țăranu la Cluj?",
+"Ansamblul de muzică nouă Ars Nova."
+],
+[
+"Ce lucrări de W. G. Berger se află în bibliografie?",
+"Muzica simfonică (5 vol.), Estetica sonatei (clasice, romantice, contemporane), Ghid pentru muzica instrumentală de cameră, cvartetele de coarde."
+],
+[
+"Ce caracterizează estetica postmodernă (Dediu)?",
+"Citatul, colajul, polistilismul, ironia și revenirea la consonanță."
+]
+],
+"qz": [
+[
+"Ciclul inspirat de Brâncuși aparține lui:",
+[
+"Tiberiu Olah",
+"Ștefan Niculescu",
+"Anatol Vieru",
+"Cornel Țăranu"
+],
+0,
+"Coloana fără sfârșit, Poarta sărutului, Masa tăcerii."
+],
+[
+"Ritual pentru setea pământului, pe ritualul paparudei, este de:",
+[
+"Felicia Donceanu",
+"Miriam Marbe",
+"Carmen Petra Basacopol",
+"Doina Rotaru"
+],
+1,
+"Miriam Marbe."
+],
+[
+"Opera Iona, după Marin Sorescu, este de:",
+[
+"Vieru",
+"Stroe",
+"Bentoiu",
+"Țăranu"
+],
+0,
+"Anatol Vieru."
+],
+[
+"Fondatorul școlii de compoziție de la Cluj:",
+[
+"Tudor Jarda",
+"Sigismund Toduță",
+"Cornel Țăranu",
+"Marțian Negrea"
+],
+1,
+"Sigismund Toduță."
+],
+[
+"Cine a scris Formele muzicale ale barocului în operele lui J. S. Bach?",
+[
+"Toduță",
+"Ciortea",
+"Berger",
+"Niculescu"
+],
+0,
+"Sigismund Toduță, 3 volume."
+],
+[
+"Opera Hamlet și volumul Capodopere enesciene aparțin lui:",
+[
+"Pascal Bentoiu",
+"Anatol Vieru",
+"Aurel Stroe",
+"Doru Popovici"
+],
+0,
+"Pascal Bentoiu."
+],
+[
+"Trilogia lirică Orestia este de:",
+[
+"Aurel Stroe",
+"Tiberiu Olah",
+"Gheorghe Dumitrescu",
+"Ion Dumitrescu"
+],
+0,
+"Aurel Stroe."
+],
+[
+"Opere istorice ca Ion Vodă cel Cumplit și Decebal aparțin lui:",
+[
+"Ion Dumitrescu",
+"Gheorghe Dumitrescu",
+"Tudor Jarda",
+"Achim Stoia"
+],
+1,
+"Gheorghe Dumitrescu."
+],
+[
+"Opera Neamul Șoimăreștilor este de:",
+[
+"Tudor Jarda",
+"Sigismund Toduță",
+"Cornel Țăranu",
+"Vasile Spătărelu"
+],
+0,
+"Tudor Jarda (Cluj)."
+]
+]
+}
 }

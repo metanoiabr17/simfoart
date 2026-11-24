@@ -121,7 +121,7 @@
 "Clasele III–VI."
 ],
 [
-"Un opțional de ansamblu de violoncele face parte din:",
+"Un opțional de muzică de cameră propus de școală face parte din:",
 [
 "Trunchiul comun",
 "Curriculumul la decizia școlii/elevului",
@@ -501,7 +501,7 @@
 "Ioan Cerghit."
 ],
 [
-"Oglinda folosită la ora de violoncel este un mijloc:",
+"Oglinda folosită la ora de instrument sau de canto este un mijloc:",
 [
 "Informativ-demonstrativ",
 "De exersare și autocontrol",
@@ -509,7 +509,7 @@
 "De raționalizare"
 ],
 1,
-"Feedback vizual pentru poziție și drumul arcușului."
+"Feedback vizual pentru postură, poziția mâinilor, respirație."
 ],
 [
 "Învățarea prin descoperire este asociată cu:",
@@ -546,20 +546,20 @@
 "Ce elevul nu poate face singur, dar poate face cu ajutorul profesorului (Vîgotski)."
 ],
 [
-"Ce particularități fizice influențează repertoriul la violoncel?",
-"Vârsta, mărimea mâinii și a corpului (mărimea instrumentului), forța, flexibilitatea."
+"Ce particularități fizice influențează repertoriul?",
+"Vârsta, constituția, mărimea mâinii, dezvoltarea vocii (canto), mărimea instrumentului (coarde), forța și flexibilitatea."
 ],
 [
 "Ce este perechea lucrare de progres – lucrare de consolidare?",
 "O lucrare cu probleme noi alături de una mai ușoară, pe care elevul o cântă liber."
 ],
 [
-"Ce mărimi de violoncel există pentru copii?",
-"1/4, 1/2, 3/4, apoi 4/4."
+"Ce mărimi de instrumente cu coarde există pentru copii?",
+"1/16, 1/8, 1/4, 1/2, 3/4, apoi 4/4 (vioară, violoncel)."
 ],
 [
-"Ce studii folosește nivelul avansat la violoncel?",
-"Dotzauer (volume superioare), Duport, Franchomme, Popper (Hohe Schule)."
+"Ce studii clasice folosesc pianiștii și violoniștii la nivel avansat?",
+"Pian – Czerny op. 299 și op. 740, Cramer, Chopin; vioară – Kreutzer, Rode, Dont, Paganini."
 ],
 [
 "Ce concerte se studiază la liceu?",
@@ -580,26 +580,26 @@
 ],
 "qz": [
 [
-"Câte studii are Hohe Schule des Violoncellspiels de Popper?",
+"Câte studii are culegerea de studii pentru vioară a lui Kreutzer?",
 [
-"21",
+"24",
 "40",
-"113",
-"24"
+"42",
+"113"
 ],
-1,
-"40 de studii."
+2,
+"42 de studii (studii sau capricii)."
 ],
 [
-"Cele 113 studii pentru violoncel sunt de:",
+"Școala velocității op. 299 pentru pian este de:",
 [
-"Duport",
-"Dotzauer",
-"Lee",
-"Franchomme"
+"Clementi",
+"Czerny",
+"Cramer",
+"Hanon"
 ],
 1,
-"Friedrich Dotzauer."
+"Carl Czerny, elev al lui Beethoven."
 ],
 [
 "Câte studii are Duport?",
@@ -696,8 +696,8 @@
 "Prin expunere repetată la valoare și prin comparație, nu prin interdicții."
 ],
 [
-"Ce exemplu de audiție comparată se poate folosi la violoncel?",
-"Preludiul Suitei I de Bach: Casals, Rostropovici, Bylsma (violoncel baroc)."
+"Ce exemplu de audiție comparată se poate folosi la pian?",
+"Bach, Variațiunile Goldberg – Glenn Gould (1955 și 1981) și o interpretare la clavecin."
 ],
 [
 "Ce este jurnalul de audiții?",
@@ -725,15 +725,15 @@
 "Înainte de audiție."
 ],
 [
-"Prima înregistrare integrală a suitelor lui Bach pentru violoncel aparține lui:",
+"Înregistrarea Sonatei a III-a de Enescu cu Enescu la vioară (1943) îl are la pian pe:",
 [
-"Rostropovici",
-"Casals",
-"Fournier",
-"Starker"
+"Lipatti",
+"Gheorghiu",
+"Lupu",
+"Musicescu"
 ],
-1,
-"1936–1939."
+0,
+"Dinu Lipatti."
 ],
 [
 "Interpret de referință pentru Concertul de Elgar:",
@@ -747,15 +747,15 @@
 "Jacqueline du Pré."
 ],
 [
-"Pionier al interpretării pe violoncel baroc:",
+"Glenn Gould a înregistrat Variațiunile Goldberg în:",
 [
-"Bylsma",
-"Piatigorski",
-"Feuermann",
-"Casals"
+"1955 și 1981",
+"1945 și 1965",
+"1960 și 1990",
+"doar în 1955"
 ],
 0,
-"Anner Bylsma."
+"Două înregistrări celebre, foarte diferite."
 ],
 [
 "Psihologia muzicii (bibliografie) aparține lui:",
@@ -834,8 +834,8 @@
 "Imitația mecanică a profesorului."
 ],
 [
-"Dați trei forme de improvizație la ora de violoncel.",
-"Pe coardă goală (ritmică), pe o scară peste un bordun, întrebare–răspuns, pe o schemă armonică, ornarea reluărilor în stil baroc."
+"Dați trei forme de improvizație la ora de instrument sau de canto.",
+"Ritmică pe un singur sunet, pe o scară peste un bordun, întrebare–răspuns, pe o schemă armonică, ornarea reluărilor în stil baroc."
 ],
 [
 "Ce este brainstormingul?",
@@ -975,7 +975,7 @@
 "Observarea sistematică, portofoliul, autoevaluarea, interevaluarea, proiectul, investigația, înregistrarea."
 ],
 [
-"Ce conține portofoliul unui elev violoncelist?",
+"Ce conține portofoliul unui elev de la specializarea muzică?",
 "Înregistrări periodice, fișa de repertoriu, jurnalul de studiu, diplome, programe, fișe de audiție."
 ],
 [
@@ -1193,15 +1193,15 @@
 "La instrument are un rol major."
 ],
 [
-"Profesorul care a predat violoncelul la Budapesta și a scris Hohe Schule:",
+"Profesoara de pian a lui Dinu Lipatti a fost:",
 [
-"Popper",
-"Davidov",
-"Casals",
-"Romberg"
+"Florica Musicescu",
+"Nadia Boulanger",
+"Cella Delavrancea",
+"Ana Pitiș"
 ],
 0,
-"David Popper."
+"Florica Musicescu, Conservatorul din București."
 ],
 [
 "Pentru un elev care pierde motivația la adolescență, cea mai potrivită reacție este:",

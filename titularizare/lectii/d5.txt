@@ -22,11 +22,11 @@ O strategie utilă este combinarea unei **lucrări de progres** (care pune probl
 
 ### 3. Corelarea tehnicii cu repertoriul
 
-Repertoriul se alege pentru a rezolva **problemele tehnice** concrete ale elevului: dacă elevul trebuie să-și dezvolte schimbările de poziție, profesorul alege studii și piese în care acestea apar sistematic. Gamele, exercițiile, studiile și lucrările formează un **sistem**: tehnica se pregătește în game și studii și se aplică în lucrări.
+Repertoriul se alege pentru a rezolva **problemele tehnice** concrete ale elevului: dacă elevul trebuie să-și dezvolte o anumită deprindere (schimbările de poziție la coarde, octavele la pian, agilitatea la canto), profesorul alege studii și piese în care acestea apar sistematic. Gamele, exercițiile, studiile și lucrările formează un **sistem**: tehnica se pregătește în game și studii și se aplică în lucrări.
 
 ### 4. Varietatea stilistică
 
-Elevul trebuie să cunoască **stiluri și epoci diferite**: baroc, clasic, romantic, impresionist, modern, contemporan, muzică românească. Fiecare stil cere alte mijloace (de exemplu, în baroc, arcuș mai ușor, vibrato moderat, articulații clare; în romantism, legato amplu, vibrato bogat). Varietatea lărgește cultura muzicală și flexibilitatea interpretativă.
+Elevul trebuie să cunoască **stiluri și epoci diferite**: baroc, clasic, romantic, impresionist, modern, contemporan, muzică românească. Fiecare stil cere alte mijloace (de exemplu, în baroc, articulații clare, ornamente, vibrato moderat; în romantism, legato amplu, sunet bogat, rubato). Varietatea lărgește cultura muzicală și flexibilitatea interpretativă.
 
 ### 5. Valoarea artistică
 
@@ -51,45 +51,57 @@ Repertoriul unui an trebuie să fie **echilibrat**: tehnic și artistic, rapid �
 - **Planificarea anuală a repertoriului** pentru fiecare elev, cu lucrări pentru fiecare semestru.
 - **Ajustarea** pe parcurs, în funcție de progres (o lucrare prea grea se amână, una prea ușoară se înlocuiește).
 - **Consultarea** cu colegii de catedră, cu corepetitorul, cu elevul și părinții.
-- **Edițiile**: alegerea unor ediții bune, cu digitații și arcușuri potrivite, sau stabilirea lor de către profesor.
+- **Edițiile**: alegerea unor ediții bune, cu digitații, arcușuri sau respirații potrivite, sau stabilirea lor de către profesor.
 
-## Repertoriul la violoncel: orientare pe niveluri
+## Repertoriul pe niveluri, la principalele specializări
 
-Lista de mai jos este orientativă și trebuie corelată cu programa în vigoare a fiecărei clase.
+Listele de mai jos sunt orientative și trebuie corelate cu programa în vigoare a fiecărei clase și specializări.
 
-### Nivel începător (clasele primare)
+### Pian
 
-- Metode de violoncel pentru începători (poziția I, coarde goale, primele lovituri de arcuș), piese mici, cântece populare, piese cu acompaniament de pian.
-- Lucrări ușoare cu caracter de joc, duete profesor–elev.
+- **Începători**: metode de pian, piese din _Caietul Annei Magdalena Bach_, Bartók – _Pentru copii_ și primele volume din _Mikrokosmos_, Schumann – _Album pentru tineret_, piese românești ușoare.
+- **Nivel mediu**: studii Czerny (op. 599, op. 849), Burgmüller; Bach – invențiunile; sonatine (Clementi, Kuhlau, Diabelli); Ceaikovski – _Album pentru copii_.
+- **Nivel avansat**: studii Czerny (op. 299, op. 740), Cramer, Chopin, Liszt; Bach – _Clavecinul bine temperat_; sonatele lui Haydn, Mozart, Beethoven; Chopin, Schumann, Debussy; concerte; lucrări românești (Enescu, Constantinescu, Lipatti).
 
-### Nivel mediu (gimnaziu)
+### Instrumente cu coarde
 
-- **Game și arpegii** pe două octave, apoi trei octave.
-- **Studii**: Dotzauer (113 studii, primele volume), Sebastian Lee (studii melodice op. 31), Schröder.
-- **Lucrări**: sonate baroce (Vivaldi, Marcello, Bréval, Romberg), concertino-uri (Romberg, Goltermann, Klengel), piese de caracter (Saint-Saëns, _Lebăda_; Fauré, _Sicilienne_).
+- **Vioară** – începători: metode (Suzuki, alte metode), piese mici; mediu: studii Wohlfahrt, Kayser, Mazas; concertino-uri (Küchler, Rieding, Seitz), concerte de Vivaldi; avansat: studii Kreutzer, Rode, Dont; Bach – sonatele și partitele; concertele lui Mozart, Mendelssohn, Bruch; Enescu – Sonata a III-a.
+- **Violă**: studii Kayser, Kreutzer (transcrise), Campagnoli; Telemann – Concertul în Sol major; Stamitz și Hoffmeister – concerte; Bach – suitele (transcrise); Enescu – _Konzertstück_.
+- **Violoncel** – începători: metode, coarde goale, poziția I, piese mici; mediu: studii Dotzauer, Lee; sonate baroce (Vivaldi, Marcello), concertino-uri (Romberg, Goltermann); avansat: studii Duport, Popper; Bach – suitele; concertele lui Haydn, Saint-Saëns, Dvořák; Enescu – sonatele op. 26.
+- **Contrabas**: studii Simandl; Dittersdorf și Bottesini – concerte.
 
-### Nivel avansat (liceu)
+### Instrumente de suflat
 
-- Game pe patru octave, game în terțe, sexte, octave.
-- **Studii**: Dotzauer (volumele superioare), Duport (21 de studii), Franchomme, Popper (_Hohe Schule des Violoncellspiels_ op. 73).
-- **Lucrări baroce**: **suitele lui Bach** (I–III la început, apoi IV–VI).
-- **Concerte**: Haydn (Do major, Re major), Boccherini (Si bemol), **Saint-Saëns nr. 1**, Lalo, Schumann, **Dvořák**, Elgar, Ceaikovski (_Variațiuni rococo_).
-- **Sonate**: Beethoven, Brahms, Grieg, Chopin, Debussy, Rahmaninov, Șostakovici.
-- **Piese de virtuozitate și de caracter**: Popper (_Rapsodia ungară_), Bruch (_Kol Nidrei_), Fauré (_Élégie_), Ceaikovski (_Pezzo capriccioso_).
-- **Lucrări românești**: Enescu (sonatele op. 26, Simfonia concertantă op. 8, la nivel foarte avansat), piese de Constantin Dimitrescu, transcripții (Porumbescu, _Balada_), lucrări de compozitori români contemporani.
+- **Flaut**: studii Gariboldi, Köhler, Andersen; Telemann, Händel – sonate; Mozart – concertele; Debussy – _Syrinx_; Enescu – _Cantabile e presto_.
+- **Clarinet**: studii Klosé, Baermann; Weber – concertele; Mozart – Concertul K. 622; Brahms – sonatele.
+- **Oboi, fagot**: studii Ferling (oboi), Weissenborn (fagot); concerte de Vivaldi, Mozart (oboi, fagot).
+- **Alămuri**: studii Arban (trompetă), Kopprasch (corn); Haydn și Hummel – concertele pentru trompetă; Mozart – concertele pentru corn.
 
-## Exemplu: repertoriul anual pentru un elev
+### Canto
 
-**Elevul**: clasa a VIII-a, nivel mediu-avansat, se pregătește pentru admiterea la liceul de muzică. Probleme tehnice: schimbările de poziție spre registrul acut, staccato-ul.
+- **Începători**: exerciții de respirație și emisie, vocalize Concone (op. 9), Vaccai, cântece populare și romanțe.
+- **Nivel mediu**: arii antice italiene (Caccini, Caldara, Giordani), lieduri de Mozart, Schubert, Schumann, romanțe românești.
+- **Nivel avansat**: arii din opere și oratorii (Händel, Mozart, Rossini, Verdi, Puccini), lieduri și mélodies, lieduri românești (Jora, Enescu, Constantinescu).
 
-- **Tehnică**: gamele majore și minore pe trei octave, cu arpegii; exerciții de schimbare de poziție.
-- **Studii**: Dotzauer (două studii pe semestru, alese pentru schimbări de poziție și staccato), Lee op. 31 (un studiu melodic).
-- **Lucrare barocă**: Bach, Suita I, Preludiu și Menuete (semestrul I).
-- **Lucrare de tip concert**: Goltermann, Concertul nr. 4, mișcarea I (semestrul II, pentru admitere).
-- **Piesă de caracter**: Saint-Saëns, _Lebăda_ (pentru sunet cantabil și vibrato), Fauré, _Sicilienne_.
+## Exemple: repertoriul anual pentru un elev
+
+**Exemplul 1 – pian.** Elev în clasa a VIII-a, se pregătește pentru admiterea la liceul de muzică; probleme: egalitatea degetelor în pasaje, cantabilitatea.
+
+- **Tehnică**: gamele majore și minore pe patru octave, arpegii; Czerny op. 299 (două studii pe semestru).
+- **Polifonie**: Bach – o invențiune la trei voci (sinfonia).
+- **Sonată**: Haydn sau Mozart – o sonată clasică (prima parte, apoi integral).
+- **Piesă romantică**: Mendelssohn – o romanță fără cuvinte sau Chopin – un vals (pentru cantabilitate și pedală).
+- **Lucrare românească**: o piesă de Enescu, Constantinescu sau Bartók (Dansuri populare românești).
+
+**Exemplul 2 – violoncel.** Elev în clasa a VIII-a, nivel mediu-avansat; probleme: schimbările de poziție spre registrul acut, staccato-ul.
+
+- **Tehnică**: game pe trei octave, cu arpegii; Dotzauer (studii pentru schimbări de poziție și staccato), Lee op. 31.
+- **Lucrare barocă**: Bach, Suita I, Preludiu și Menuete.
+- **Concert**: Goltermann, Concertul nr. 4, prima parte.
+- **Piesă de caracter**: Saint-Saëns, _Lebăda_ (sunet cantabil, vibrato).
 - **Lucrare românească**: Porumbescu, _Balada_ (transcripție).
 
-**Justificare**: suita de Bach formează polifonia latentă și frazarea; concertul formează tehnica pozițiilor înalte și rezistența; piesele de caracter formează sunetul; balada românească adaugă repertoriul național. Gradualitatea: Goltermann pregătește concertele clasice din liceu (Haydn Do major).
+**Justificare** (valabilă pentru orice specializare): lucrarea barocă formează polifonia și frazarea; sonata sau concertul formează forma amplă și rezistența; piesa romantică formează sunetul; lucrarea românească adaugă repertoriul național; studiile răspund problemelor tehnice concrete ale elevului.
 
 ## Reprezentanți și contribuțiile lor
 
@@ -109,33 +121,41 @@ Lista de mai jos este orientativă și trebuie corelată cu programa în vigoare
 4. Justifică adaptarea conținuturilor la vârsta elevului.
 5. Influențează principiul accesibilității.
 
-### Friedrich Dotzauer (1783–1860) și Sebastian Lee (1805–1887)
+### Carl Czerny (1791–1857)
 
-1. Dotzauer, violoncelist al școlii de la Dresda, scrie cele **113 studii** pentru violoncel, ordonate progresiv.
-2. Dotzauer scrie o metodă de violoncel și numeroase lucrări pedagogice.
-3. Lee scrie studii melodice (op. 31), care îmbină tehnica cu muzicalitatea.
-4. Lee scrie metode și duete pentru elevi.
-5. Studiile lor sunt și astăzi baza repertoriului didactic.
+1. Elev al lui Beethoven și profesor al lui Franz Liszt.
+2. Scrie sute de culegeri de studii pentru pian, ordonate pe niveluri: _Școala velocității_ op. 299, _Arta dexterității degetelor_ op. 740, studiile op. 599 și op. 849.
+3. Sistematizează tehnica pianistică: egalitatea degetelor, gamele, arpegiile, pasajele.
+4. Studiile lui sunt și astăzi baza repertoriului didactic pianistic.
+5. Lasă mărturii importante despre interpretarea lucrărilor lui Beethoven.
 
-### Jean-Louis Duport (1749–1819) și David Popper (1843–1913)
+### Rodolphe Kreutzer (1766–1831) și Pierre Rode (1774–1830)
 
-1. Duport scrie un tratat despre digitația pe violoncel și arcuș, fundamental pentru tehnica modernă.
-2. Duport scrie **21 de studii**, încă studiate.
-3. Popper scrie **_Hohe Schule des Violoncellspiels_** (40 de studii), etalonul tehnicii avansate.
-4. Popper scrie piese de concert (_Rapsodia ungară_, _Dansul elfilor_) folosite ca repertoriu de virtuozitate.
+1. Kreutzer, profesor la Conservatorul din Paris, scrie cele **42 de studii** (studii sau capricii) pentru vioară, etalonul nivelului mediu-avansat.
+2. Beethoven îi dedică Sonata pentru pian și vioară op. 47 („Kreutzer”).
+3. Rode scrie **24 de capricii** pentru vioară, în toate tonalitățile, și 13 concerte.
+4. Împreună cu Pierre Baillot, Kreutzer și Rode redactează metoda de vioară a Conservatorului din Paris (1803).
+5. Studiile lor au fost transcrise și pentru violă și violoncel.
+
+### Friedrich Dotzauer (1783–1860) și David Popper (1843–1913)
+
+1. Dotzauer, violoncelist al școlii de la Dresda, scrie **113 studii** pentru violoncel, ordonate progresiv, și o metodă.
+2. Popper scrie **_Hohe Schule des Violoncellspiels_** op. 73 (40 de studii), etalonul tehnicii avansate.
+3. Popper scrie piese de concert (_Rapsodia ungară_, _Dansul elfilor_).
+4. Popper predă la Academia de Muzică din Budapesta.
 5. Amândoi contribuie la sistematizarea tehnicii violoncelului.
 
-### Bernhard Romberg (1767–1841)
+### Giuseppe Concone (1801–1861) și Nicola Vaccai (1790–1848)
 
-1. Este unul dintre marii violonceliști-compozitori de la începutul secolului al XIX-lea.
-2. Contribuie la fixarea poziției moderne a violoncelului și la simplificarea notației (folosirea cheilor).
-3. Scrie concerte și concertino-uri folosite în repertoriul didactic.
-4. Scrie sonate pentru violoncel accesibile elevilor de nivel mediu.
-5. Scrie o metodă de violoncel.
+1. Concone scrie **50 de lecții** (vocalize) op. 9 și alte culegeri de vocalize, folosite de generații de cântăreți.
+2. Vocalizele lui Concone îmbină exercițiul tehnic cu linia melodică cantabilă.
+3. Vaccai scrie _Metoda practică de cânt italian_ (1832), cu exerciții pe texte de Metastasio.
+4. Metoda lui Vaccai formează legato-ul, dicția italiană și ornamentele belcanto-ului.
+5. Amândoi sunt reperele repertoriului didactic de canto, alături de Panofka și Marchesi.
 
 > **De reținut**
 >
 > - Repertoriul este conținutul învățării; alegerea lui condiționează progresul și motivația.
 > - Criterii: accesibilitate și particularități psihofizice; gradualitate și zona proximei dezvoltări (Vîgotski); corelarea tehnicii cu repertoriul; varietate stilistică; valoare artistică; cerințele programei și ale examenelor; interesul elevului; echilibrul repertoriului anual.
 > - Procedee: evaluarea inițială, liste pe niveluri, planificarea anuală, ajustarea pe parcurs, consultarea, alegerea edițiilor.
-> - Repertoriul de violoncel: game, studii (Dotzauer, Lee, Duport, Franchomme, Popper), lucrări baroce (Vivaldi, Bach), concerte (Romberg, Goltermann, Haydn, Saint-Saëns, Dvořák), sonate, piese de caracter, lucrări românești.
+> - Repertoriul pe specializări: game și studii (Czerny la pian, Kreutzer și Rode la vioară, Dotzauer și Popper la violoncel, Köhler la flaut, Arban la trompetă, Concone și Vaccai la canto), lucrări baroce, clasice, romantice, moderne și românești.

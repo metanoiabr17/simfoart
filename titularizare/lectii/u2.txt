@@ -18,7 +18,7 @@ La Florența, un grup de nobili, poeți și muzicieni, numit **Camerata florenti
 
 Acompaniamentul se notează sub forma **basului continuu** (_basso continuo_): o linie de bas care se cântă fără întrerupere pe toată durata piesei, însoțită de cifre (cifraj) care indică acordurile. Basul era cântat de un instrument melodic grav (**violoncel**, viola da gamba, fagot, contrabas) împreună cu un instrument cu claviatură sau de ciupit (clavecin, orgă, lăută, teorbă), care „realiza” armoniile improvizând după cifraj. Basul continuu este atât de caracteristic încât epoca a mai fost numită „epoca basului continuu”.
 
-Pentru violoncelist, aceasta înseamnă că instrumentul s-a format ca **instrument de bas**: timp de mai bine de un secol, rolul lui principal a fost susținerea armonică a ansamblului. Abia treptat devine și instrument solist.
+Pentru interpreți, basul continuu are consecințe practice importante: clavecinistul sau organistul trebuie să știe să improvizeze armonia după cifraj, iar instrumentiștii melodici și cântăreții trebuie să știe să ornamenteze, pentru că partitura barocă notează doar scheletul muzicii. Instrumentele grave (violoncelul, fagotul, viola da gamba) s-au format mai întâi ca instrumente de bas și abia treptat au devenit soliste.
 
 ### Sistemul tonal major–minor
 
@@ -73,7 +73,7 @@ A scris aproximativ **500 de concerte**, peste 40 de opere, muzică religioasă 
 
 Culegeri importante: _L'estro armonico_ op. 3 (1711), care l-a impresionat pe Bach (acesta a transcris mai multe concerte pentru clavecin și orgă), și _Il cimento dell'armonia e dell'inventione_ op. 8 (1725), care cuprinde **Anotimpurile**, patru concerte pentru vioară însoțite de sonete descriptive: muzică programatică avant la lettre.
 
-Pentru violoncel, Vivaldi a scris aproximativ **27 de concerte** și mai multe sonate cu bas continuu, care fac parte din repertoriul de bază al elevilor.
+Vivaldi a scris concerte pentru o mare varietate de instrumente: în afară de vioară, pentru violoncel (aproximativ 27), flaut, flaut drept, oboi, fagot (aproximativ 39), mandolină, precum și concerte pentru mai mulți soliști. Multe dintre ele fac parte din repertoriul de bază al elevilor.
 
 ### Jean-Philippe Rameau (1683–1764)
 
@@ -118,9 +118,14 @@ Bach este cel mai mare maestru al **polifoniei** din istoria muzicii. Spre deose
 
 _Clavecinul bine temperat_ (_Das wohltemperierte Klavier_) nu este doar o colecție de piese pedagogice. Prin parcurgerea tuturor celor 24 de tonalități, Bach arată că acordajul temperat permite folosirea întregului sistem tonal, cu modulații în orice direcție. Ciclul a devenit „Vechiul Testament” al pianiștilor (Hans von Bülow numea _Noul Testament_ cele 32 de sonate ale lui Beethoven).
 
-> **Suitele pentru violoncel solo de Bach**
+> **Lucrările lui Bach pentru instrumente solo și pentru claviatură, în repertoriul de azi**
 >
-> Cele șase suite (BWV 1007–1012), scrise probabil la Köthen, nu ni s-au păstrat în manuscrisul lui Bach, ci în copii, dintre care cea mai cunoscută aparține soției sale, Anna Magdalena. Fiecare suită începe cu un **preludiu**, urmat de **allemande, courante, sarabande**, o pereche de **galanterii** (menuete în Suitele I și II, bourrée-uri în III și IV, gavote în V și VI) și **gigue**. Suita a V-a cere acordarea coardei La pe Sol (scordatura), iar Suita a VI-a a fost scrisă pentru un instrument cu cinci coarde. Suitele au fost aproape uitate până când **Pablo Casals** le-a impus în repertoriul de concert la începutul secolului XX; înregistrarea lui integrală datează din anii 1936–1939.
+> - **Claviatură** (azi la pian): _Caietul Annei Magdalena Bach_ (piese ușoare pentru începători), invențiunile și sinfoniile, _Suitele franceze_ și _Suitele engleze_, _Partitele_, _Clavecinul bine temperat_, _Variațiunile Goldberg_, _Concertul italian_.
+> - **Vioară**: 3 sonate și 3 partite pentru vioară solo (BWV 1001–1006), cu Ciaccona din Partita în re minor; concertele în la minor și Mi major și Concertul pentru două viori în re minor.
+> - **Violoncel**: 6 suite pentru violoncel solo (BWV 1007–1012), cu structura preludiu – allemande – courante – sarabande – galanterii – gigue; au fost impuse în repertoriul de concert de **Pablo Casals**, la începutul secolului XX.
+> - **Flaut**: Partita pentru flaut solo (BWV 1013) și sonatele pentru flaut și clavecin.
+> - **Orgă**: preludii și fugi, toccate, preludii pe coral, _Passacaglia în do minor_.
+> - **Canto**: ariile din cantate, pasiuni și Missa în si minor, cu instrument obligat (vioară, oboi, flaut, violoncel).
 
 ## Reprezentanți și contribuțiile lor
 

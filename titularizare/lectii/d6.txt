@@ -89,11 +89,13 @@ Repertoriul de audiții trebuie să fie:
 - **audiția critică a propriei înregistrări**;
 - **jurnalul de audiții**, în care elevul notează ce a ascultat și impresiile sale.
 
-### Exemple pentru clasa de violoncel
+### Exemple pentru diferite specializări
 
-- **Bach, Preludiul Suitei I**: audiție comparată Pablo Casals (înregistrare istorică), Mstislav Rostropovici, Anner Bylsma (pe violoncel baroc, cu corzi de intestin și arcuș baroc). Sarcini: tempo, vibrato, articulație, frazare, sunet. Concluzie: diversitatea interpretărilor legitime și practica interpretativă istorică.
-- **Elgar, Concertul pentru violoncel**: audiție cu Jacqueline du Pré, discuție despre intensitatea expresivă.
-- **Enescu, Sonata a II-a pentru violoncel și pian**: audiție cu partitura, identificarea elementelor de inspirație populară.
+- **Pian – Bach, _Variațiunile Goldberg_**: audiție comparată a celor două înregistrări ale lui Glenn Gould (1955 și 1981) și a unei interpretări la clavecin. Sarcini: tempo, articulație, ornamente, sonoritate. Concluzie: diversitatea interpretărilor legitime și practica interpretativă istorică.
+- **Vioară – Enescu, Sonata a III-a „în caracter popular românesc”**: audiție cu partitura a înregistrării realizate de George Enescu și Dinu Lipatti (1943); identificarea elementelor de inspirație populară (parlando rubato, ornamente, sferturi de ton).
+- **Violoncel – Bach, Preludiul Suitei I**: comparația dintre o înregistrare istorică (Pablo Casals) și una pe instrument baroc, cu corzi de intestin și arcuș baroc.
+- **Suflători – Mozart, Concertul pentru clarinet K. 622**: comparația dintre clarinetul modern și clarinetul de bas (basset) pentru care a fost scris concertul.
+- **Canto – o arie de belcanto** în interpretări din generații diferite (de exemplu Maria Callas și o soprană actuală): stil, ornamente, dicție, expresie dramatică.
 - **Audiție de muzică populară autentică** (doină, joc) înainte de studiul unei lucrări de inspirație folclorică.
 
 ## Corelații interdisciplinare
@@ -137,13 +139,13 @@ Aceste corelații ajută elevul să înțeleagă muzica ca parte a culturii, nu 
 4. Susține ideea că auzul muzical poate fi educat.
 5. Leagă audiția de dezvoltarea capacităților auditive.
 
-### Pablo Casals, Mstislav Rostropovici, Jacqueline du Pré, Anner Bylsma (modele interpretative)
+### Dinu Lipatti, George Enescu, Glenn Gould, Pablo Casals, Maria Callas (modele interpretative)
 
-1. Casals realizează prima înregistrare integrală a suitelor lui Bach (1936–1939), model istoric de interpretare.
-2. Rostropovici oferă modele pentru repertoriul secolului XX, creat adesea pentru el.
-3. Jacqueline du Pré rămâne o referință pentru Concertul de Elgar și pentru expresivitatea romantică.
-4. Anner Bylsma este un pionier al interpretării pe violoncel baroc.
-5. Compararea lor arată elevului diversitatea interpretărilor valide.
+1. Dinu Lipatti (1917–1950) lasă înregistrări-reper (Bach, Mozart, Chopin – valsurile, recitalul de la Besançon din 1950), model de claritate și de puritate stilistică.
+2. George Enescu, violonist și pianist, lasă înregistrări istorice, între care Sonata a III-a cu Dinu Lipatti, document al stilului „în caracter popular românesc”.
+3. Glenn Gould oferă o interpretare personală și controversată a lui Bach (_Variațiunile Goldberg_, 1955 și 1981), bună pentru discuții despre libertatea interpretului.
+4. Pablo Casals realizează prima înregistrare integrală a suitelor pentru violoncel ale lui Bach (1936–1939); Maria Callas rămâne o referință pentru unitatea dintre voce și dramă în operă.
+5. Compararea lor arată elevului diversitatea interpretărilor valide, la toate specializările.
 
 ### Leonard Bernstein (1918–1990)
 

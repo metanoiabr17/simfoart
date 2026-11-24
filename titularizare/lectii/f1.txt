@@ -80,7 +80,7 @@ Există două variante:
 - **bipartita simplă** (A B), în care B nu readuce începutul lui A;
 - **bipartita cu repriză** (‖: A :‖: B A' :‖), în care, spre sfârșitul secțiunii a doua, revine începutul lui A în tonalitatea de bază. Această variantă este foarte importantă istoric: prin amplificarea ei s-a născut **forma de sonată**.
 
-Forma bipartită este forma aproape tuturor **dansurilor din suita barocă**: allemande, courante, sarabande, gigue, menuet, bourrée, gavotte. În **Suitele pentru violoncel solo** de Bach, toate dansurile sunt bipartite, cu repetiții. Doar preludiile au formă liberă.
+Forma bipartită este forma aproape tuturor **dansurilor din suita barocă**: allemande, courante, sarabande, gigue, menuet, bourrée, gavotte. În suitele lui Bach (Suitele franceze și engleze pentru clavecin, Partitele pentru vioară, Suitele pentru violoncel), toate dansurile sunt bipartite, cu repetiții. Doar preludiile au formă liberă.
 
 ### Forma de lied tripartită (A B A)
 
@@ -98,13 +98,16 @@ Forma tripartită este tipică:
 
 - **mișcărilor lente** din sonate, simfonii și concerte;
 - **pieselor de caracter romantice**: nocturne, romanțe fără cuvinte, impromptu-uri, piese lirice;
-- multor **piese pentru violoncel** din repertoriul școlar.
+- multor **piese din repertoriul școlar**, la toate instrumentele și la canto.
 
-Exemple din repertoriul de violoncel:
+Exemple:
 
-- **Saint-Saëns, _Lebăda_**: melodia cantabilă (A), un mijloc cu modulații (B) și revenirea melodiei (A'), peste figurația continuă a pianului.
-- **Fauré, _Élégie_ op. 24**: o primă secțiune gravă, în do minor, un mijloc mai luminos care crește spre o culminație pasionată și revenirea temei inițiale, în forță, cu o încheiere stinsă.
-- **Schumann, _Visare_ (_Träumerei_)** din _Scene de copii_, cântată foarte des în transcripție pentru violoncel.
+- **Chopin, Nocturna în Mi bemol major op. 9 nr. 2** (pian): o melodie cantabilă, ornamentată la fiecare revenire, peste un acompaniament în arpegii.
+- **Schumann, _Visare_ (_Träumerei_)** din _Scene de copii_ (pian), cântată foarte des și în transcripții.
+- **Saint-Saëns, _Lebăda_** (violoncel și pian): melodia cantabilă (A), un mijloc cu modulații (B) și revenirea melodiei (A').
+- **Fauré, _Élégie_ op. 24** (violoncel și pian): o primă secțiune gravă, un mijloc care crește spre o culminație și revenirea temei inițiale, în forță.
+- **Massenet, _Meditația_ din opera _Thaïs_** (vioară și orchestră/pian).
+- Aria da capo barocă (canto) are tot o formă tripartită A B A', cu repriza ornamentată de cântăreț.
 
 ### Formele compuse
 
@@ -131,11 +134,13 @@ A devenit dansul preferat al curții lui **Ludovic al XIV-lea**, iar **Jean-Bapt
 
 În **suita barocă**, menuetul face parte din dansurile opționale, numite **galanterii**. Acestea se așază între sarabandă și gigă. De obicei apare în **pereche**: Menuetul I – Menuetul II – Menuetul I (da capo). Al doilea menuet este contrastant, adesea în **tonalitatea omonimă** (major ↔ minor) și cu o scriitură mai simplă.
 
-În **Suitele pentru violoncel solo** de Bach, galanteriile sunt:
+Exemple de galanterii în suitele lui Bach:
 
-- **menuete** în Suitele I și II;
-- **bourrée**-uri în Suitele III și IV;
-- **gavote** în Suitele V și VI.
+- **menuete** în Partita nr. 1 pentru clavecin, în Suitele franceze nr. 1–3 și în Suitele pentru violoncel nr. 1 și 2;
+- **bourrée**-uri în Suita orchestrală nr. 2, în Partita a III-a pentru vioară solo și în Suitele pentru violoncel nr. 3 și 4;
+- **gavote** în Suita franceză nr. 5, în Partita a III-a pentru vioară (_Gavotte en rondeau_) și în Suitele pentru violoncel nr. 5 și 6.
+
+Menuetele simple din _Caietul Annei Magdalena Bach_ sunt printre primele piese studiate de pianiștii începători.
 
 În Suita I (Sol major), Menuetul I este în Sol major, iar Menuetul II în **sol minor**. În Suita a II-a (re minor), Menuetul I este în re minor, iar Menuetul II în **Re major**. Fiecare menuet are formă bipartită: prima secțiune modulează (în Suita I, spre Re major), a doua revine în tonalitatea de bază.
 
@@ -221,7 +226,7 @@ Tipurile cele mai frecvente sunt:
 - **rondoul cu trei cuplete**: **A B A C A D A**;
 - **rondo-sonata**, descrisă mai jos.
 
-Exemple din repertoriul de violoncel: finalul **Concertului în Re major** de Haydn (Rondo. Allegro), cu un refren dansant în 6/8, potrivit pentru a explica elevului principiul formei; **Rondoul în sol minor op. 94** de Dvořák, pentru violoncel și orchestră (sau pian).
+Exemple din repertoriul diferitelor instrumente: finalurile concertelor pentru corn ale lui Mozart (vânătorești, în 6/8); finalul Concertului pentru vioară în Sol major K. 216 de Mozart; finalul **Concertului pentru violoncel în Re major** de Haydn; finalurile sonatelor pentru pian ale lui Haydn și Mozart; **Rondoul în sol minor op. 94** de Dvořák, pentru violoncel și orchestră.
 
 ### Rondo-sonata
 
@@ -243,7 +248,7 @@ Exemple: finalul **Sonatei „Patetica”** op. 13 de Beethoven, finalul Concert
 
 ### Rondoul ca piesă independentă
 
-Rondoul apare și ca piesă de sine stătătoare: Mozart, Rondo în la minor K. 511; Beethoven, Rondo-urile op. 51 și _Furia pentru un ban pierdut_ op. 129; în romantism, numeroase rondouri de virtuozitate, inclusiv pentru violoncel.
+Rondoul apare și ca piesă de sine stătătoare: Mozart, Rondo în la minor K. 511; Beethoven, Rondo-urile op. 51 și _Furia pentru un ban pierdut_ op. 129; în romantism, numeroase rondouri de virtuozitate pentru diverse instrumente (Saint-Saëns, _Introducere și Rondo capriccioso_ pentru vioară).
 
 ## Cum analizăm o formă: metodă practică
 

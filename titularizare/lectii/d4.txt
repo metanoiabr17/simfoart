@@ -34,17 +34,17 @@ Alte clasificări împart metodele în **tradiționale** (expunerea, conversați
 
 ### Demonstrația
 
-Este **metoda centrală** a lecției de instrument. Profesorul **cântă** pentru a oferi elevului **modelul sonor și gestual**: sunetul, frazarea, mișcarea arcușului, poziția mâinii. Forme: demonstrația integrală (profesorul cântă întreaga piesă, pentru imaginea de ansamblu), demonstrația pe fragmente, demonstrația comparativă (corect–greșit, pentru a evidenția o problemă), demonstrația cu mijloace tehnice (înregistrări, video).
+Este **metoda centrală** a lecției de instrument. Profesorul **cântă** pentru a oferi elevului **modelul sonor și gestual**: sunetul, frazarea, mișcarea tehnică (arcușul, poziția mâinii, respirația), postura. Forme: demonstrația integrală (profesorul cântă întreaga piesă, pentru imaginea de ansamblu), demonstrația pe fragmente, demonstrația comparativă (corect–greșit, pentru a evidenția o problemă), demonstrația cu mijloace tehnice (înregistrări, video).
 
 **Atenție**: demonstrația nu trebuie să ducă la imitație mecanică; după demonstrație, elevul trebuie să înțeleagă ce a auzit și să-și găsească propria cale.
 
 ### Explicația
 
-Profesorul lămurește **cauzele și mecanismele**: de ce sună un pasaj neintonat (degetul nu este în poziție), cum se produce un anumit sunet (relația dintre viteza arcușului, greutate și punctul de contact). Explicația trebuie să fie scurtă, precisă, adaptată vârstei, însoțită adesea de **analogii** și **imagini** („arcușul trage sunetul ca pe o mătase”).
+Profesorul lămurește **cauzele și mecanismele**: de ce sună un pasaj neintonat sau neegal, cum se produce un anumit sunet (la coarde, relația dintre viteza arcușului, greutate și punctul de contact; la pian, folosirea greutății brațului; la suflători și canto, susținerea respirației). Explicația trebuie să fie scurtă, precisă, adaptată vârstei, însoțită adesea de **analogii** și **imagini** („sunetul curge ca o mătase”, „respiră ca și cum ai mirosi o floare”).
 
 ### Conversația
 
-**Conversația euristică** conduce elevul, prin întrebări, să descopere singur răspunsul („ce s-a schimbat în sunet când ai apropiat arcușul de căluș?”; „unde crezi că e punctul culminant al frazei?”). Formează gândirea și autonomia. **Conversația de verificare** fixează cunoștințele (forma, stilul, termenii).
+**Conversația euristică** conduce elevul, prin întrebări, să descopere singur răspunsul („ce s-a schimbat în sunet când ai schimbat greutatea brațului / punctul de contact / respirația?”; „unde crezi că e punctul culminant al frazei?”). Formează gândirea și autonomia. **Conversația de verificare** fixează cunoștințele (forma, stilul, termenii).
 
 ### Exercițiul
 
@@ -84,7 +84,7 @@ Programa cere demonstrarea **eficienței** metodei. Eficiența se arată prin **
 4. **Rezultatul** observat (imediat și în timp).
 5. **Concluzia**: de ce metoda a fost potrivită.
 
-**Exemplu**: Un elev de clasa a VI-a are un sunet „zgâriat” în nuanța forte. Metoda: învățarea prin descoperire, combinată cu exercițiul. Aplicare: elevul cântă aceeași notă lungă cu arcușul în trei puncte de contact diferite și cu trei viteze diferite, ascultând atent; profesorul îl întreabă ce combinație dă cel mai frumos sunet forte. Elevul descoperă că, pentru forte, arcușul trebuie apropiat de căluș și mișcat mai lent, cu mai multă greutate, nu mai repede. Rezultat: sunetul se îmbunătățește în aceeași lecție, iar după două săptămâni elevul aplică singur principiul în piesă. Concluzie: elevul a înțeles relația dintre parametrii arcușului, nu doar a imitat un model.
+**Exemplu**: Un elev de clasa a VI-a are un sunet „zgâriat” în nuanța forte. Metoda: învățarea prin descoperire, combinată cu exercițiul. Aplicare: elevul cântă aceeași notă lungă cu arcușul în trei puncte de contact diferite și cu trei viteze diferite, ascultând atent; profesorul îl întreabă ce combinație dă cel mai frumos sunet forte. Elevul descoperă că, pentru forte, arcușul trebuie apropiat de căluș și mișcat mai lent, cu mai multă greutate, nu mai repede. (Același raționament se aplică la pian – forte din greutatea brațului, nu din lovitură – și la suflători sau canto – forte din susținerea respirației, nu din forțarea emisiei.) Rezultat: sunetul se îmbunătățește în aceeași lecție, iar după două săptămâni elevul aplică singur principiul în piesă. Concluzie: elevul a înțeles relația dintre parametrii sunetului, nu doar a imitat un model.
 
 ## Mijloacele de învățământ
 
@@ -96,8 +96,8 @@ Mijloacele de învățământ fac predarea **mai intuitivă**, mai rapidă și m
 
 **După natura lor**:
 
-- **materiale tradiționale**: instrumentul (inclusiv instrumente de mărimi diferite: 1/4, 1/2, 3/4, 4/4), arcușul, partiturile, metodele și culegerile de studii, tabla cu portativ, planșe (schema pozițiilor, a corzilor);
-- **mijloace auxiliare**: pupitrul, scaunul de înălțime potrivită, stopper-ul (suportul pentru stachetă), sordina, oglinda;
+- **materiale tradiționale**: instrumentul (la coarde, inclusiv instrumente de mărimi diferite: 1/4, 1/2, 3/4, 4/4), accesoriile lui, partiturile, metodele și culegerile de studii, tabla cu portativ, planșe (schema pozițiilor, a aparatului respirator, a mecanismului pianului);
+- **mijloace auxiliare**: pupitrul, scaunul sau banca de înălțime potrivită, suporturile și sordinele, oglinda;
 - **mijloace tehnice audio**: metronomul, acordorul (diapazonul), înregistrări audio, aparate de înregistrare;
 - **mijloace video**: înregistrări de concerte, cursuri de măiestrie, înregistrarea video a elevului;
 - **mijloace digitale și internet**: aplicații de metronom și acordaj, aplicații de antrenare a auzului, programe de notație muzicală (pentru scrierea digitațiilor sau a unor exerciții), biblioteci digitale de partituri cu drept liber, platforme de streaming, platforme de învățare la distanță;
@@ -113,7 +113,7 @@ Mijloacele de învățământ fac predarea **mai intuitivă**, mai rapidă și m
 ### Utilizarea corectă
 
 - Metronomul se folosește ca instrument de control și de creștere treptată a tempoului, dar nu permanent (elevul trebuie să-și formeze pulsația interioară).
-- Acordorul ajută la verificarea intonației, dar nu trebuie să înlocuiască auzul (intonația pe violoncel depinde de context: intonația expresivă, intervalele în acorduri).
+- Acordorul ajută la verificarea intonației, dar nu trebuie să înlocuiască auzul (la instrumentele cu intonație liberă – coarde, suflători, voce – intonația depinde de context: intonația expresivă, intervalele în acorduri).
 - Înregistrarea video a elevului este unul dintre cele mai eficiente mijloace de autoevaluare.
 - Audiția înregistrărilor se face cu sarcini precise, comparativ, nu ca imitație.
 
@@ -148,7 +148,7 @@ Mijloacele de învățământ fac predarea **mai intuitivă**, mai rapidă și m
 1. Creează **metoda Suzuki** (educația talentului), pornind de la modelul învățării limbii materne.
 2. Începe studiul instrumentului de la vârste foarte mici, cu implicarea părinților.
 3. Pune accent pe ascultare, imitație și repetiție înaintea citirii notelor.
-4. Folosește un repertoriu comun, gradat, pentru toți elevii (inclusiv la violoncel).
+4. Folosește un repertoriu comun, gradat, pentru toți elevii (metoda s-a extins de la vioară la violoncel, pian, flaut, chitară și alte instrumente).
 5. Promovează învățarea în grup și atmosfera pozitivă.
 
 ### Carl Orff și Zoltán Kodály

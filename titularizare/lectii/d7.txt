@@ -20,14 +20,14 @@ Creativitatea **se poate educa**: ea există ca potențial la toți copiii și s
 - **improvizația** (crearea muzicii în momentul interpretării);
 - **creativitatea pedagogică** a profesorului (soluții noi pentru problemele elevilor).
 
-Riscul principal al învățământului instrumental este **imitația mecanică**: elevul copiază întocmai digitațiile, arcușurile și interpretarea profesorului, fără să înțeleagă și fără să-și formeze o personalitate artistică. Rezultatul este un instrumentist corect, dar neconvingător, care nu se descurcă singur cu o lucrare nouă. De aceea, profesorul trebuie să stimuleze **gândirea proprie** a elevului încă de la începutul studiului.
+Riscul principal al învățământului instrumental este **imitația mecanică**: elevul copiază întocmai digitațiile, arcușurile sau respirațiile și interpretarea profesorului, fără să înțeleagă și fără să-și formeze o personalitate artistică. Rezultatul este un instrumentist corect, dar neconvingător, care nu se descurcă singur cu o lucrare nouă. De aceea, profesorul trebuie să stimuleze **gândirea proprie** a elevului încă de la începutul studiului.
 
 ## Modalități de dezvoltare a creativității
 
 ### Improvizația
 
-- **Improvizația ritmică** pe o coardă goală (la începători): elevul inventează ritmuri, profesorul le reia.
-- **Improvizația pe o scară** (pentatonică, o gamă, un mod popular), pe un **bordun** (de exemplu coarda Re ținută de profesor sau de pian).
+- **Improvizația ritmică** pe un singur sunet (la începători: o coardă goală, o clapă, o notă ușor de emis): elevul inventează ritmuri, profesorul le reia.
+- **Improvizația pe o scară** (pentatonică, o gamă, un mod popular), pe un **bordun** (de exemplu o cvintă goală ținută de profesor sau la pian).
 - **Improvizația pe o schemă armonică** simplă (I–IV–V–I) sau pe un bas ostinato (după modelul basului baroc).
 - **Jocul întrebare–răspuns**: profesorul cântă o frază, elevul răspunde cu o frază inventată.
 - **Improvizația în stil**: o variațiune ornamentală la reluarea unei secțiuni dintr-o sonată barocă (practică istorică autentică), o cadență scurtă într-un concert clasic.
@@ -36,11 +36,11 @@ Riscul principal al învățământului instrumental este **imitația mecanică*
 
 - crearea unor **piese scurte** (melodii, variațiuni pe o temă cunoscută, un exercițiu propriu pentru o dificultate tehnică);
 - scrierea unei **cadențe** simple;
-- aranjamente pentru duet sau ansamblu de violoncele.
+- aranjamente pentru duet sau pentru ansamblul clasei.
 
 ### Alegeri interpretative proprii
 
-- elevul **propune digitații și arcușuri** și le argumentează (problematizare);
+- elevul **propune digitații, arcușuri sau respirații** și le argumentează (problematizare);
 - elevul încearcă **mai multe variante de frazare** a aceleiași fraze și o alege pe cea mai convingătoare;
 - elevul stabilește singur **planul dinamic** al unei piese, culminațiile, respirațiile;
 - elevul imaginează un **program** sau o **imagine** pentru o piesă (o poveste, o culoare, un peisaj) și o exprimă prin sunet.
@@ -54,13 +54,13 @@ Riscul principal al învățământului instrumental este **imitația mecanică*
 
 - un mic recital tematic gândit de elevi (alegerea pieselor, prezentarea lor);
 - legături cu poezia, pictura, dansul;
-- proiecte de ansamblu (cvartet de violoncele, muzică de cameră).
+- proiecte de ansamblu (ansamblu de clasă, cor, muzică de cameră).
 
-### Exemple concrete pentru clasa de violoncel
+### Exemple concrete
 
-- La începători: improvizație „ecou” pe coarde goale cu pizzicato și arcuș, apoi pe primele degete.
+- La începători: improvizație „ecou” – profesorul cântă un motiv scurt, elevul îl repetă și apoi îl modifică (pe coarde goale, pe primele clape ale pianului, pe câteva sunete la flaut sau cu vocea).
 - La nivel mediu: o temă populară cunoscută (de exemplu un cântec de leagăn) pe care elevul o variază ritmic și melodic, în trei variante.
-- La nivel avansat: ornarea reluărilor într-o sarabandă de Bach sau într-o mișcare lentă dintr-o sonată de Vivaldi, după studierea tratatelor și a exemplelor de epocă; propunerea a trei variante de frazare pentru tema din _Élégie_ de Fauré și argumentarea alegerii.
+- La nivel avansat: ornarea reluărilor într-o sarabandă de Bach sau într-o mișcare lentă dintr-o sonată de Vivaldi, după studierea tratatelor și a exemplelor de epocă; la canto, ornarea reluării într-o arie da capo; propunerea a trei variante de frazare pentru tema unei piese romantice și argumentarea alegerii.
 
 ## Elemente care contribuie la gândirea critică, reflexivă, autonomă și creativă
 
@@ -130,6 +130,6 @@ La **copiii mici**, creativitatea are forme **ludice** (joc, improvizație liber
 >
 > - Creativitatea: capacitatea de a produce ceva nou și valoros; proces, produs, potențial, mediu. Guilford: gândirea divergentă; factori: fluiditate, flexibilitate, originalitate, elaborare.
 > - În muzică: creativitate componistică, interpretativă (principală pentru instrumentist), improvizația, creativitatea pedagogică. Pericolul: imitația mecanică.
-> - Modalități: improvizație (pe coardă goală, scară, bordun, schemă armonică, întrebare–răspuns, în stil), compoziție, alegeri interpretative proprii, audiție critică, proiecte.
+> - Modalități: improvizație (pe un sunet, scară, bordun, schemă armonică, întrebare–răspuns, în stil), compoziție, alegeri interpretative proprii, audiție critică, proiecte.
 > - Gândire critică și autonomă: analiza, cunoașterea stilului, ascultarea critică, întrebări deschise, autoevaluare, respectul pentru opțiunile elevului.
 > - Raport: cunoștințele și tehnica sunt baza; particularitățile elevului dau forma și ritmul; scopul: personalitatea interpretativă.

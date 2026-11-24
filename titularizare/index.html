@@ -233,7 +233,7 @@ nav button{white-space:nowrap}
 const DOM = {I:"Istoria muzicii universale și românești", II:"Forme și genuri muzicale", III:"Didactica specialității"};
 const SEC = {A:"A. Istoria muzicii universale", B:"B. Istoria muzicii românești"};
 
-/* t: titlu, pts: idei-cheie, cello: legătura cu violoncelul, plan: schelet de răspuns, fc: [întrebare, răspuns], qz: [întrebare, [variante], index corect, explicație] */
+/* t: titlu, pts: idei-cheie, cello: legătura cu repertoriul și practica instrumentală/vocală, plan: schelet de răspuns, fc: [întrebare, răspuns], qz: [întrebare, [variante], index corect, explicație] */
 const T = [
 {id:"u1",d:"I",s:"A",n:"1",t:"Renașterea muzicală",
 pts:["Aprox. 1400–1600. Estetica umanistă: textul devine centrul expresiei, muzica urmărește sensul cuvântului.",
@@ -257,7 +257,7 @@ pts:["Aprox. 1600–1750. Basul continuu (basso continuo) și monodia acompaniat
 "Georg Friedrich Händel: opere italiene la Londra, oratorii (Mesia, 1742), Water Music.",
 "J. S. Bach: sinteza barocului. Clavecinul bine temperat (2 volume, 24 de preludii și fugi în toate tonalitățile), Arta fugii, Ofranda muzicală, Pasiunile după Ioan și Matei, Missa în si minor, Concertele brandenburgice.",
 "Acordajul temperat face posibilă cântarea și modularea în toate cele 24 de tonalități — demonstrată de Clavecinul bine temperat."],
-cello:["Bach: 6 Suite pentru violoncel solo, BWV 1007–1012 (perioada Köthen): preludiu + allemande, courante, sarabande, galanterii, gigue.","Vivaldi: circa 27 de concerte și 9 sonate pentru violoncel — repertoriu de bază la gimnaziu și liceu."],
+cello:["Bach, lucrări pentru instrument solo: Sonatele și Partitele pentru vioară (BWV 1001–1006), Suitele pentru violoncel (BWV 1007–1012), Partita pentru flaut (BWV 1013), Suitele franceze și engleze pentru clavecin.","Vivaldi: peste 500 de concerte — pentru vioară (Anotimpurile), violoncel, flaut, oboi, fagot — repertoriu de bază pentru elevi. Canto: arii din oratoriile lui Händel (Mesia)."],
 fc:[["Ce este basul continuu?","Linia de bas cântată continuu (violoncel, viola da gamba, fagot) plus realizarea armoniei la clavecin/orgă după cifraj."],["Ce conține Clavecinul bine temperat?","Două volume a câte 24 de preludii și fugi, în toate tonalitățile majore și minore."],["Structura concertului vivaldian?","Trei părți: repede–lent–repede; părțile extreme pe principiul ritornelului (tutti alternând cu episoade solistice)."]],
 qz:[["Cine a scris Tratatul de armonie (1722)?",["J. S. Bach","Rameau","Händel","Corelli"],1,"Jean-Philippe Rameau a teoretizat armonia funcțională."],
 ["Suitele pentru violoncel solo de Bach sunt catalogate ca:",["BWV 1001–1006","BWV 1007–1012","BWV 1046–1051","BWV 846–893"],1,"BWV 1001–1006 sunt pentru vioară solo; 1046–1051 sunt Brandenburgicele."],
@@ -283,7 +283,7 @@ pts:["Premise: stilul galant; Domenico Scarlatti (555 de sonate pentru clavecin,
 "W. A. Mozart: 41 de simfonii, 27 de concerte pentru pian, operele mature; perfecțiunea formei și a cantabilității.",
 "Ludwig van Beethoven: 9 simfonii, 32 de sonate pentru pian, 16 cvartete, Fidelio, Missa solemnis; dezvoltarea tematică devine motor; punte spre romantism (Simfonia a IX-a cu cor).",
 "Genurile se stabilizează: camerale (cvartetul), simfonice (simfonia, concertul), vocal-instrumentale (missa, oratoriul), vocal-dramatice (opera)."],
-cello:["Haydn: Concertul în Do major (Hob. VIIb:1) și Re major (Hob. VIIb:2).","Beethoven: 5 sonate pentru violoncel și pian — op. 5 nr. 1–2, op. 69, op. 102 nr. 1–2 — violoncelul devine partener egal pianului.","Luigi Boccherini, violoncelist-compozitor, contemporan cu Haydn: concerte și sonate pentru violoncel."],
+cello:["Pian: sonatele lui Haydn, Mozart și Beethoven; vioară: concertele lui Mozart (Sol major K. 216, La major K. 219), sonatele lui Beethoven; violoncel: concertele lui Haydn (Do și Re major), cele 5 sonate ale lui Beethoven.","Suflători: concertele lui Mozart pentru flaut, clarinet (K. 622), corn, fagot; Haydn – Concertul pentru trompetă. Canto: arii din Nunta lui Figaro și Flautul fermecat, lieduri de Mozart și Beethoven."],
 fc:[["Ce a adus Școala de la Mannheim?","Disciplină orchestrală, crescendo, racheta Mannheim, simfonia în 4 părți cu menuet (Johann Stamitz)."],["Câte sonate pentru violoncel și pian a scris Beethoven?","Cinci: op. 5 nr. 1–2, op. 69, op. 102 nr. 1–2."],["Ce este basul Alberti?","Acompaniament în arpegii frânte la mâna stângă, tipic stilului clasic."]],
 qz:[["Fondatorul Școlii de la Mannheim:",["C. P. E. Bach","Johann Stamitz","Domenico Scarlatti","Leopold Mozart"],1,"Johann Stamitz a condus orchestra curții din Mannheim."],
 ["Câte cvartete de coarde a scris Beethoven?",["68","16","24","9"],1,"16 cvartete; 68 este numărul lui Haydn."],
@@ -297,7 +297,7 @@ pts:["Premise: Revoluția franceză, literatura romantică, ascensiunea publicul
 "Schubert (peste 600 de lieduri, ciclurile Frumoasa morăriță și Călătorie de iarnă), Schumann, Chopin (aproape exclusiv pian), Mendelssohn (redescoperirea Pasiunii după Matei, 1829), Brahms (sinteza dintre forma clasică și expresia romantică).",
 "Opera: Verdi (Rigoletto, Traviata, Aida, Otello); Wagner — drama muzicală, leitmotivul, Gesamtkunstwerk, Inelul Nibelungului, Tristan și Isolda, teatrul de la Bayreuth (1876).",
 "Ceaikovski: simfonii, balete (Lacul lebedelor, Spărgătorul de nuci), concerte."],
-cello:["Schumann: Concertul în la minor op. 129. Dvořák: Concertul în si minor op. 104. Saint-Saëns: Concertul nr. 1 op. 33.","Ceaikovski: Variațiuni pe o temă rococo op. 33. Brahms: sonatele op. 38 și op. 99. Chopin: Sonata op. 65. Schubert: Sonata „Arpeggione”."],
+cello:["Pian: Chopin (nocturne, studii, balade), Schumann, Liszt; vioară: Mendelssohn op. 64, Bruch nr. 1, Brahms op. 77, Paganini (Capricii); violoncel: Schumann op. 129, Saint-Saëns nr. 1, Dvořák op. 104, Ceaikovski – Variațiuni rococo.","Suflători: Weber – concertele pentru clarinet, R. Strauss – Concertul nr. 1 pentru corn; canto: liedurile lui Schubert și Schumann, arii de Verdi."],
 fc:[["Ce este idée fixe?","Tema recurentă din Simfonia fantastică a lui Berlioz, care reprezintă iubita și se transformă de la o parte la alta."],["Ce este leitmotivul?","Motiv asociat unui personaj, obiect sau idee în drama muzicală wagneriană."],["Ce este poemul simfonic?","Lucrare orchestrală într-o singură parte, cu program extramuzical — creat de Liszt."]],
 qz:[["Cine a creat poemul simfonic?",["Berlioz","Liszt","Wagner","Schumann"],1,"Franz Liszt, cu 13 poeme simfonice."],
 ["Concertul pentru violoncel op. 129 aparține lui:",["Dvořák","Saint-Saëns","Schumann","Brahms"],2,"Robert Schumann, în la minor (1850)."],
@@ -323,7 +323,7 @@ pts:["Verismul: subiecte din viața oamenilor simpli, dramatism direct — Masca
 "Expresionismul și Noua școală vieneză: Schönberg (atonalism, Pierrot lunaire 1912, apoi dodecafonismul din anii 1920), Berg (Wozzeck), Webern (concizie extremă, punctualism).",
 "Neoclasicismul: revenirea la forme și texturi preclasice și clasice — Stravinsky (Pulcinella, 1920), Grupul celor Șase (Honegger, Milhaud, Poulenc etc.).",
 "César Franck: forma ciclică (Sonata pentru vioară și pian, Simfonia în re minor). Carl Orff: Carmina Burana (1937), Schulwerk — metodă de educație muzicală."],
-cello:["Debussy: Sonata pentru violoncel și pian (1915).","R. Strauss: Don Quijote op. 35 — violoncelul solo reprezintă eroul.","Sonata lui Franck circulă și în transcripție pentru violoncel."],
+cello:["Debussy: sonatele pentru violoncel și pian, pentru vioară și pian, pentru flaut, violă și harpă; Syrinx pentru flaut solo; Preludiile pentru pian.","Ravel: Concertul în Sol, Tzigane pentru vioară; R. Strauss: Don Quijote (violoncel și violă soliști); Franck: Sonata pentru vioară și pian; canto: mélodies de Fauré și Debussy."],
 fc:[["Ce este dodecafonismul?","Tehnică a lui Schönberg: o serie formată din cele 12 sunete cromatice, folosită în formă originală, inversată, recurentă și recurent-inversată."],["Trei mijloace ale impresionismului?","Scara de tonuri întregi, pentatonica, acordurile paralele (plus culoarea timbrală)."],["Ce este forma ciclică?","Reapariția acelorași teme în mai multe părți ale unei lucrări (Franck)."]],
 qz:[["Cavalleria rusticana (1890) este reprezentativă pentru:",["Impresionism","Verism","Neoclasicism","Expresionism"],1,"Pietro Mascagni, verism italian."],
 ["Pierrot lunaire (1912) aparține lui:",["Berg","Webern","Schönberg","Ravel"],2,"Arnold Schönberg, expresionism atonal, Sprechgesang."],
@@ -335,7 +335,7 @@ pts:["Folclorul devine sursă de limbaj nou, nu doar de citate — la Enescu, Ba
 "Béla Bartók: culegeri de folclor cu fonograful (alături de Kodály), inclusiv folclor românesc (Bihor, colinde); Mikrokosmos (153 de piese didactice), Muzica pentru coarde, percuție și celestă, Concertul pentru orchestră, 6 cvartete.",
 "George Enescu — vezi I.B.2: sinteza dintre spiritul folcloric românesc și tradiția europeană.",
 "Alți reprezentanți: Prokofiev și Șostakovici (Rusia), Janáček (Cehia), de Falla (Spania), Kodály (Ungaria)."],
-cello:["Kodály: Sonata pentru violoncel solo op. 8.","Șostakovici: Sonata op. 40 și Concertul nr. 1 op. 107 (pentru Rostropovici). Prokofiev: Simfonia concertantă op. 125."],
+cello:["Bartók: Mikrokosmos și Allegro barbaro (pian), Concertele pentru vioară, 44 de duete pentru două viori, Dansuri populare românești (pian, vioară); Kodály: Sonata pentru violoncel solo op. 8, metoda corală Kodály.","Prokofiev și Șostakovici: concerte și sonate pentru pian, vioară, violoncel; Stravinsky: Concertul pentru vioară, Suita italiană."],
 fc:[["Cele trei balete din perioada rusă a lui Stravinsky?","Pasărea de foc (1910), Petrușka (1911), Ritualul primăverii (1913)."],["Ce este Mikrokosmos?","Ciclu didactic de 153 de piese pentru pian de Bartók, de la începător la virtuoz."],["Cu cine a cules Bartók folclor?","Cu Zoltán Kodály, folosind fonograful."]],
 qz:[["Ritualul primăverii (1913) aparține lui:",["Bartók","Stravinsky","Prokofiev","Ravel"],1,"Premiera la Paris a provocat scandal."],
 ["Bartók a cules folclor și din:",["România","Portugalia","Irlanda","Grecia"],0,"Inclusiv din Bihor și Hunedoara (colinde românești)."],
@@ -348,7 +348,7 @@ pts:["Olivier Messiaen: moduri cu transpoziție limitată, ritmuri nonretrograda
 "Aleatorismul: John Cage (pian preparat, 4′33″ din 1952) — hazardul și indeterminarea.",
 "Muzica stohastică: Iannis Xenakis (Metastaseis, 1954), calcul probabilistic aplicat masei sonore.",
 "Alte direcții: Nono, Berio (seria Sequenze), sonorismul lui Penderecki, micropolifonia lui Ligeti, minimalismul (Reich, Glass)."],
-cello:["Messiaen: Cvartetul pentru sfârșitul timpului (1941), pentru vioară, clarinet, violoncel și pian — partea a V-a, violoncel și pian.","Berio: Sequenza XIV pentru violoncel."],
+cello:["Messiaen: Cvartetul pentru sfârșitul timpului (vioară, clarinet, violoncel, pian) — fiecare instrument are o parte solistică; Cage: Sonate și interludii pentru pian preparat.","Berio: Sequenze pentru instrumente solo (flaut, voce – Sequenza III, pian, vioară, violoncel, trompetă etc.)."],
 fc:[["Ce este muzica stohastică?","Compoziție bazată pe legile probabilității aplicate masei sonore — Xenakis."],["Ce este aleatorismul?","Introducerea hazardului sau a libertății interpretului în compoziție sau execuție — Cage."],["Ce este serialismul integral?","Extinderea principiului serial de la înălțimi la durate, intensități și atacuri."]],
 qz:[["Muzica concretă a fost inițiată de:",["Stockhausen","Pierre Schaeffer","Cage","Boulez"],1,"Pierre Schaeffer, Paris, 1948."],
 ["Metastaseis (1954) este o lucrare de:",["Xenakis","Messiaen","Ligeti","Nono"],0,"Xenakis, inginer și arhitect, fondatorul muzicii stohastice."],
@@ -381,8 +381,8 @@ pts:["Născut la 19 august 1881 la Liveni (Botoșani), mort la Paris în 1955. S
 "Maturitatea: Sonata a III-a pentru vioară și pian „în caracter popular românesc” op. 25 (1926), opera Oedip (Paris, 1936), Impresii din copilărie op. 28, 3 simfonii, Simfonia de cameră op. 33 (1954).",
 "Limbajul enescian: heterofonia, ornamentica de tip doină, modalismul, variația continuă, sinteza dintre spiritul popular românesc și tradiția europeană — fără citat folcloric direct în lucrările mature.",
 "Importanță: președinte fondator al Societății Compozitorilor Români (1920), Premiul de compoziție George Enescu (din 1913); Festivalul și Concursul Internațional George Enescu (din 1958)."],
-cello:["Simfonia concertantă pentru violoncel și orchestră op. 8 (1901).","Două sonate pentru violoncel și pian op. 26 (1898 și 1935) — a doua, capodoperă a maturității."],
-fc:[["Opera unică a lui Enescu și anul premierei?","Oedip, Opera din Paris, 1936."],["Ce lucrări a scris Enescu pentru violoncel?","Simfonia concertantă op. 8 și cele două sonate pentru violoncel și pian op. 26."],["Ce subtitlu are Sonata a III-a op. 25?","„În caracter popular românesc”."]],
+cello:["Vioară: Sonata a III-a „în caracter popular românesc” op. 25, Impresii din copilărie op. 28 — Enescu a fost el însuși un mare violonist; pian: Suitele op. 10 și op. 18, Sonatele op. 24.","Violoncel: Simfonia concertantă op. 8 și cele două sonate op. 26; suflători: Dixtuorul op. 14, Cantabile e presto pentru flaut; canto: Sept chansons de Clément Marot op. 15."],
+fc:[["Opera unică a lui Enescu și anul premierei?","Oedip, Opera din Paris, 1936."],["Ce lucrări camerale importante a scris Enescu?","Octetul pentru coarde op. 7, Dixtuorul pentru suflători op. 14, Sonata a III-a pentru pian și vioară op. 25, sonatele pentru violoncel și pian op. 26, cvartetele cu pian și de coarde."],["Ce subtitlu are Sonata a III-a op. 25?","„În caracter popular românesc”."]],
 qz:[["Poema română este opusul:",["op. 1","op. 11","op. 25","op. 33"],0,"Op. 1, 1897, prima lucrare orchestrală importantă."],
 ["Profesorii lui Enescu la Paris au fost:",["Massenet și Fauré","d'Indy și Franck","Debussy și Ravel","Brahms și Hellmesberger"],0,"Hellmesberger a fost profesorul de la Viena."],
 ["Simfonia de cameră op. 33 (1954) este:",["Prima lucrare a lui Enescu","Ultima lucrare terminată","O operă","O suită pentru pian"],1,"Ultima lucrare finalizată, pentru 12 instrumente."]]},
@@ -413,7 +413,7 @@ pts:["Forma de lied: bipartită (AB) sau tripartită (ABA), simplă sau compusă
 "Scherzoul: înlocuiește menuetul la Beethoven; tempo rapid, caracter jucăuș sau dramatic, tot cu trio.",
 "Rondoul: refren (A) care revine alternând cu cuplete — A B A C A; frecvent în finalurile clasice.",
 "Rondo-sonata: A B A C A B A, în care B revine în tonalitatea de bază, ca în repriza formei de sonată."],
-cello:["Exemple pentru clasă: menuetele din Suitele I și II de Bach; finalul în rondo al Concertului în Re major de Haydn."],
+cello:["Exemple pentru clasă: menuetele din suitele lui Bach (Caietul Annei Magdalena, Suitele franceze, Suitele pentru violoncel); rondouri: Beethoven – Für Elise, finalul Concertului în Re major pentru violoncel de Haydn, finalurile concertelor pentru corn de Mozart."],
 fc:[["Structura menuetului?","Menuet – Trio – Menuet da capo (A B A), fiecare secțiune în formă de lied."],["Schema rondoului?","A B A C A — refren care revine între cuplete."],["Ce este rondo-sonata?","A B A C A B A, cu B reluat în tonalitatea de bază, ca în repriza formei de sonată."]],
 qz:[["Cine a înlocuit menuetul cu scherzoul în simfonie?",["Haydn","Mozart","Beethoven","Stamitz"],2,"Haydn folosise termenul sporadic; Beethoven l-a impus."],
 ["Schema A B A C A corespunde:",["Liedului","Rondoului","Variațiunii","Fugii"],1,"Refrenul A alternează cu cupletele B și C."]]},
@@ -434,7 +434,7 @@ pts:["Variațiunea: temă urmată de transformări — ornamentale (melodia împ
 "Contrastul tematic și tonal din expoziție se rezolvă în repriză.",
 "Ciclul sonatic: 3–4 părți (repede în forma de sonată; lent; menuet/scherzo; final rondo sau sonată) — stă la baza sonatei, simfoniei, cvartetului, concertului.",
 "Concertul clasic: dublă expoziție (orchestră, apoi solist) și cadență."],
-cello:["Forma de sonată în prima parte a sonatelor op. 5 de Beethoven; variațiuni: Ceaikovski, Variațiuni pe o temă rococo; Beethoven, variațiunile pe teme din Flautul fermecat."],
+cello:["Forma de sonată: prima parte a sonatelor pentru pian de Mozart și Beethoven, a sonatelor pentru vioară și pian de Beethoven, a sonatelor op. 5 pentru violoncel; variațiuni: Mozart K. 265 (pian), Paganini – Capriciul nr. 24 (vioară), Ceaikovski – Variațiuni rococo (violoncel)."],
 fc:[["Cele trei secțiuni ale formei de sonată?","Expoziție, dezvoltare, repriză (plus codă)."],["În ce tonalitate apare tema a II-a în repriză?","În tonalitatea de bază."],["Diferența passacaglia – variațiuni pe temă?","Passacaglia se construiește pe un bas ostinato repetat; variațiunea clasică transformă o temă melodică."]],
 qz:[["În expoziția unei sonate în major, tema a II-a apare de regulă la:",["Subdominantă","Dominantă","Omonimă minoră","Tonalitatea de bază"],1,"La dominantă în major, la relativa majoră în minor."],
 ["Dubla expoziție caracterizează:",["Fuga","Concertul clasic","Rondoul","Suita"],1,"Întâi orchestra, apoi solistul cu orchestra."]]},
@@ -458,7 +458,7 @@ pts:["Terminologie: curriculum nucleu (trunchiul comun) și curriculum la decizi
 "Ciclurile curriculare: achiziții fundamentale (clasa pregătitoare – a II-a), dezvoltare (III–VI), observare și orientare (VII–IX), aprofundare (X), specializare (XI–XII).",
 "Programa este document obligatoriu; manualele și auxiliarele sunt instrumente; profesorul adaptează repertoriul în limitele programei."],
 plan:["Definește curriculumul național și componentele lui.","Explică planul-cadru pe exemplul profilului artistic, specializarea muzică.","Descrie structura programei și corelarea competențe – activități – conținuturi.","Precizează ciclurile curriculare și ce înseamnă pentru clasa ta de violoncel.","Exemplu: un CDȘ propus (ex. ansamblu de violoncele)."],
-cello:["Exemplu de CDȘ: „Ansamblu de violoncele” sau „Muzică de cameră – trio cu pian”, cu programă proprie avizată."],
+cello:["Exemple de CDȘ: „Muzică de cameră”, „Ansamblu instrumental/coral”, „Improvizație”, „Literatura instrumentului”, cu programă proprie avizată."],
 fc:[["Care sunt elementele programei școlare?","Notă de prezentare, competențe generale, competențe specifice cu activități de învățare, conținuturi, sugestii metodologice."],["Ciclurile curriculare?","Achiziții fundamentale (CP–II), dezvoltare (III–VI), observare și orientare (VII–IX), aprofundare (X), specializare (XI–XII)."],["Ce înseamnă CDȘ?","Curriculum la decizia școlii: ore stabilite de școală, cu programă proprie."]],
 qz:[["Ciclul de aprofundare corespunde clasei:",["a IX-a","a X-a","a XI-a","a XII-a"],1,"Specializarea cuprinde clasele XI–XII."],
 ["Numărul de ore pe disciplină este stabilit de:",["Programa școlară","Planul-cadru","Manual","Planificarea calendaristică"],1,"Planul-cadru."]]},
@@ -466,13 +466,13 @@ qz:[["Ciclul de aprofundare corespunde clasei:",["a IX-a","a X-a","a XI-a","a XI
 {id:"d2",d:"III",n:"2",t:"Procesul de învățământ la ora de instrument",
 pts:["Predare–învățare–evaluare formează un tot; la instrument, lecția e individuală, iar evaluarea e continuă, prin audiere directă.",
 "Specificul lecției: relație unu la unu, demonstrație practică a profesorului, corectare imediată, ritm adaptat elevului.",
-"Formarea deprinderilor: poziția corpului și a instrumentului, mâna dreaptă (priză, distribuirea arcușului, lovituri), mâna stângă (poziții, schimbări de poziție, vibrato), intonația, sunetul.",
-"Etapele pregătirii unei lucrări: (1) cunoaștere de ansamblu — audiție, context stilistic, formă; (2) descifrare și lucru tehnic pe fragmente — digitație, arcușuri, tempo lent; (3) unificare și construcția interpretării; (4) finisare, memorare, interpretare în public.",
+"Formarea deprinderilor: postura, tehnica specifică (arcușul și mâna stângă la coarde; poziția mâinii, degetele și pedala la pian; respirația, emisia și articulația la suflători și canto), intonația, sunetul.",
+"Etapele pregătirii unei lucrări: (1) cunoaștere de ansamblu — audiție, context stilistic, formă; (2) descifrare și lucru tehnic pe fragmente — digitație, arcușuri sau respirații, tempo lent; (3) unificare și construcția interpretării; (4) finisare, memorare, interpretare în public.",
 "Memoria muzicală: auditivă, vizuală, motrică (kinestezică) și logică (analitică); memorarea sigură le combină și pornește de la analiza formei.",
 "Studiul individual: obiective clare pentru fiecare zi, tempo lent, metronom, jurnal de studiu, înregistrarea propriei cântări.",
 "Pregătirea psihologică pentru scenă: audiții de clasă, simulări de concert, respirație, rutină înainte de urcarea pe scenă. Performanța: olimpiade, concursuri, recitaluri."],
-plan:["Definește procesul de învățământ și relația predare–învățare–evaluare.","Specificul lecției individuale de violoncel.","Alege una dintre temele cerute (ex. etapele pregătirii unei lucrări) și descrie-o pe etape.","Exemplu concret din practica ta: o lucrare, o clasă, ce ai făcut și ce a ieșit.","Concluzie: caracterul formativ-educativ."],
-cello:["Exemplu de etape: Concertul în Do major de Haydn — audiție comparată, analiza formei, lucru pe pasajele în poziția degetului mare, apoi integrarea cadenței.","Exemplu de memorie: memorarea unei sarabande de Bach pornind de la schema armonică."],
+plan:["Definește procesul de învățământ și relația predare–învățare–evaluare.","Specificul lecției individuale (instrument sau canto).","Alege una dintre temele cerute (ex. etapele pregătirii unei lucrări) și descrie-o pe etape.","Exemplu concret din practica ta: o lucrare, o clasă, ce ai făcut și ce a ieșit.","Concluzie: caracterul formativ-educativ."],
+cello:["Exemplu de etape: o parte de concert sau de sonată — audiție comparată, analiza formei, lucru tehnic pe pasajele dificile, apoi construcția interpretării și memorarea.","Exemplu de memorie: memorarea unei piese baroce pornind de la schema armonică și de la structura frazelor."],
 fc:[["Care sunt etapele pregătirii unei lucrări?","Cunoaștere de ansamblu → lucru tehnic pe fragmente → unificare și interpretare → finisare, memorare, prezentare publică."],["Tipurile de memorie muzicală?","Auditivă, vizuală, motrică (kinestezică) și logică (analitică)."],["Mijloace de pregătire psihologică pentru scenă?","Audiții de clasă, simulări de concert, exerciții de respirație, rutină, expunere treptată la public."]],
 qz:[["Memoria cea mai fiabilă pe scenă se bazează pe:",["Doar memoria motrică","Combinarea tipurilor, cu suport analitic","Doar memoria vizuală","Repetări rapide"],1,"Memoria motrică singură cedează sub emoție; analiza dă puncte de sprijin."],
 ["Prima etapă în pregătirea unei lucrări noi este:",["Memorarea","Cunoașterea de ansamblu a lucrării","Cântarea în tempo","Concertul"],1,"Audiția și analiza dau imaginea întregului înainte de lucrul pe fragmente."]]},
@@ -483,8 +483,8 @@ pts:["Proiectarea are trei niveluri: planificarea calendaristică (anuală, seme
 "Proiectul de lecție: date de identificare, competențe specifice, obiective operaționale (măsurabile), strategia didactică (metode, mijloace, forme de organizare), evaluarea, desfășurarea pe etape.",
 "Etapele lecției de instrument: moment organizatoric și acordaj, încălzire (game, arpegii, exerciții), verificarea studiului individual, predarea conținutului nou, fixarea, evaluarea și feedbackul, tema pentru acasă.",
 "Învățământul centrat pe elev: punctul de plecare e nivelul și nevoile elevului; obiective personalizate, implicare în alegerea repertoriului."],
-plan:["Niveluri de proiectare.","Lectura programei și corelarea elementelor ei.","Structura proiectului de lecție.","Un proiect concret, pe scurt, pentru o lecție de violoncel: clasa, competențele, obiectivele operaționale, etapele.","Cum se vede centrarea pe elev în acest proiect."],
-cello:["Exemplu de obiectiv operațional: „La sfârșitul lecției elevul va executa gama Re major pe trei octave în detaché, la ♩ = 72, cu intonație corectă în schimbările de poziție.”"],
+plan:["Niveluri de proiectare.","Lectura programei și corelarea elementelor ei.","Structura proiectului de lecție.","Un proiect concret, pe scurt, pentru o lecție la specialitatea ta: clasa, competențele, obiectivele operaționale, etapele.","Cum se vede centrarea pe elev în acest proiect."],
+cello:["Exemple de obiectiv operațional: „La sfârșitul lecției elevul va executa gama Re major pe două/trei octave, legato, la ♩ = 72, cu egalitate ritmică și intonație corectă” (instrument); „…va interpreta vocaliza, respectând respirațiile marcate și legato-ul” (canto)."],
 fc:[["Cele trei niveluri ale proiectării?","Planificarea calendaristică, proiectarea unității de învățare, proiectul de lecție."],["Ce face un obiectiv operațional bun?","Precizează comportamentul observabil, condițiile și criteriul de reușită (ce, cum, cât de bine)."],["Etapele unei lecții de instrument?","Organizare și acordaj, încălzire, verificarea temei, predare, fixare, evaluare, temă."]],
 qz:[["Obiectivele operaționale trebuie să fie:",["Generale și abstracte","Observabile și măsurabile","Identice cu competențele generale","Stabilite de elev"],1,"Derivate din competențele specifice și verificabile la final de lecție."],
 ["Unitatea de învățare este:",["O singură lecție","Un ansamblu de lecții unitar tematic","Anul școlar","Un examen"],1,"Structură didactică unitară, desfășurată pe mai multe ore."]]},
@@ -493,22 +493,22 @@ qz:[["Obiectivele operaționale trebuie să fie:",["Generale și abstracte","Obs
 pts:["Metode expozitive: explicația, expunerea, descrierea. Conversative: conversația euristică, problematizarea.",
 "Metode specifice: demonstrația (profesorul cântă ca model), exercițiul (de la gamă la studiul tehnic), modelarea, audiția, analiza lucrării, învățarea prin descoperire, jocul didactic la vârste mici.",
 "Eficiența metodei se demonstrează prin rezultat: elevul rezolvă problema tehnică sau muzicală în lecție și o poate reproduce acasă.",
-"Mijloace: instrumentul și arcușul, partitura, metronomul, acordorul, oglinda, înregistrări audio-video, aplicații, internet (ediții, interpretări), pianul și corepetitorul.",
+"Mijloace: instrumentul, partitura, metronomul, acordorul, oglinda, înregistrări audio-video, aplicații, internet (ediții, interpretări), pianul și corepetitorul.",
 "Clasificare: după natură (materiale, audio, video, digitale), după funcție (demonstrative, de exersare, de evaluare)."],
 plan:["Definește metoda și mijlocul de învățământ.","Clasifică metodele, cu accent pe cele specifice instrumentului.","Arată eficiența prin exemplu: problemă → metodă → rezultat.","Mijloacele de învățământ și clasificarea lor; rolul tehnologiei.","Concluzie: combinarea metodelor."],
-cello:["Exemplu: oglinda pentru drumul drept al arcușului paralel cu călușul; înregistrarea video pentru autoevaluarea poziției mâinii stângi; acordorul ca sprijin în studiul intonației."],
-fc:[["De ce e demonstrația centrală la instrument?","Elevul percepe direct modelul sonor și gestual; explicația singură nu transmite sunetul."],["Ce este problematizarea?","Crearea unei situații-problemă pe care elevul o rezolvă (ex. „găsește digitația care evită schimbarea de coardă”)."],["Clasifică mijloacele de învățământ.","Materiale (instrument, partitură), audio, video, digitale; sau după funcție: demonstrative, de exersare, de evaluare."]],
+cello:["Exemple: oglinda pentru postură și poziția mâinilor; înregistrarea video pentru autoevaluare; metronomul pentru stabilitatea tempoului; acordorul ca sprijin în studiul intonației (coarde, suflători, canto), fără a înlocui auzul."],
+fc:[["De ce e demonstrația centrală la instrument?","Elevul percepe direct modelul sonor și gestual; explicația singură nu transmite sunetul."],["Ce este problematizarea?","Crearea unei situații-problemă pe care elevul o rezolvă (ex. „găsește digitația sau respirația cea mai potrivită pentru frază”)."],["Clasifică mijloacele de învățământ.","Materiale (instrument, partitură), audio, video, digitale; sau după funcție: demonstrative, de exersare, de evaluare."]],
 qz:[["Care metodă este specifică predării instrumentului?",["Lectura după manual","Demonstrația prin cântare","Dictarea notițelor","Referatul"],1,"Profesorul cântă ca model sonor și gestual."],
-["Oglinda folosită la ora de violoncel este:",["O metodă","Un mijloc de învățământ","O formă de evaluare sumativă","Un obiectiv"],1,"Mijloc de feedback vizual."]]},
+["Oglinda folosită la ora de instrument sau de canto este:",["O metodă","Un mijloc de învățământ","O formă de evaluare sumativă","Un obiectiv"],1,"Mijloc de feedback vizual."]]},
 
 {id:"d5",d:"III",n:"5",t:"Selectarea repertoriului",
 pts:["Criterii: accesibilitatea (în raport cu nivelul tehnic și particularitățile psihofizice), gradualitatea, varietatea stilistică, echilibrul tehnic-artistic, cerințele programei și ale examenelor, interesul elevului.",
 "Repertoriul anual echilibrat: game și arpegii, studii, o lucrare barocă, o lucrare clasică sau o parte de concert, o piesă romantică sau modernă, o lucrare românească.",
-"Particularități psihofizice: mărimea instrumentului (1/4, 1/2, 3/4, 4/4), mâna, maturitatea emoțională (o lucrare prea profundă pentru vârstă e greu de interpretat convingător).",
+"Particularități psihofizice: constituția și mâna elevului, mărimea instrumentului (la coarde), dezvoltarea vocii (la canto), maturitatea emoțională (o lucrare prea profundă pentru vârstă e greu de interpretat convingător).",
 "Procedee: lucrarea de „consolidare” (ușoară) alături de lucrarea „de progres” (provocare); repertoriul ca răspuns la problemele tehnice ale elevului."],
 plan:["Importanța alegerii repertoriului.","Criteriile de selecție, explicate.","Particularitățile psihofizice ale elevului.","Exemplu: repertoriul pe un an pentru un elev concret (clasa, nivel, lucrări, de ce).","Concluzie."],
-cello:["Studii: Dotzauer, Lee, Duport, Popper (Hohe Schule), Franchomme.","Concerte de nivel mediu: Romberg, Goltermann, Klengel (concertino), Vivaldi și Marcello (sonate); avansat: Haydn Do, Saint-Saëns nr. 1, Boccherini Si bemol, Lalo, Elgar, Dvořák.","Piese: Fauré (Élégie), Popper (Rapsodia ungară), Bruch (Kol Nidrei), lucrări românești."],
-fc:[["Criteriile de selectare a repertoriului?","Accesibilitate, gradualitate, varietate stilistică, echilibru tehnic-artistic, cerințele programei, interesul elevului."],["Ce trebuie să cuprindă un repertoriu anual echilibrat?","Game, studii, baroc, clasic/concert, romantic sau modern, românesc."],["Studii clasice pentru violoncel?","Dotzauer, Lee, Duport, Franchomme, Popper."]],
+cello:["Pian: Czerny, Cramer, Clementi (Gradus ad Parnassum), Bach (invențiuni), sonatine (Clementi, Kuhlau); vioară: Wohlfahrt, Kayser, Kreutzer, Rode; violoncel: Dotzauer, Duport, Franchomme, Popper.","Suflători: studiile Köhler (flaut), Klosé (clarinet), Arban (trompetă); canto: vocalizele Concone, Vaccai, arii antice italiene.","Lucrări pentru toate nivelurile: baroc, clasic, romantic, modern și românesc, alese după nivelul și personalitatea elevului."],
+fc:[["Criteriile de selectare a repertoriului?","Accesibilitate, gradualitate, varietate stilistică, echilibru tehnic-artistic, cerințele programei, interesul elevului."],["Ce trebuie să cuprindă un repertoriu anual echilibrat?","Game, studii, baroc, clasic/concert, romantic sau modern, românesc."],["Exemple de culegeri de studii pe instrumente?","Pian – Czerny, Cramer; vioară – Kreutzer, Rode; violoncel – Dotzauer, Popper; flaut – Köhler; canto – vocalizele Concone, Vaccai."]],
 qz:[["Principiul alegerii unei lucrări ușor peste nivelul actual al elevului:",["Accesibilitatea","Zona proximei dezvoltări","Varietatea stilistică","Evaluarea sumativă"],1,"Vîgotski: provocare realizabilă cu sprijinul profesorului."],
 ["Mărimea instrumentului ține de criteriul:",["Stilistic","Psihofizic","Curricular","Estetic"],1,"Particularitățile fizice ale elevului."]]},
 
@@ -519,30 +519,30 @@ pts:["Audiția educă sensibilitatea auditivă și afectivă și formează capac
 "Mediul sonor format din muzică valoroasă stă la baza gustului estetic; audiția de genuri și stiluri diferite formează gândirea critică.",
 "Corelații interdisciplinare: literatura (programul unei lucrări), istoria (contextul), artele plastice (impresionism), teatrul și scenografia (opera)."],
 plan:["Rolul audiției în formarea muzicianului.","Locul audiției în lecție.","Procedeele audiției active, pe trei momente.","Exemplu: o audiție comparată din practica ta.","Corelații interdisciplinare și formarea gustului."],
-cello:["Audiție comparată: Preludiul Suitei I de Bach în versiunile Casals, Rostropovici, Bylsma (pe instrument baroc) — discuție despre tempo, vibrato, articulație.","Concertul lui Elgar: Jacqueline du Pré."],
+cello:["Audiție comparată: aceeași lucrare în interpretări diferite — de exemplu Bach, Variațiunile Goldberg (Glenn Gould 1955 și 1981), o sonată pentru vioară pe instrument baroc și pe instrument modern, o arie în interpretări istorice și actuale.","Discuție: tempo, articulație, vibrato, ornamente, sunet."],
 fc:[["Cele trei momente ale audiției active?","Pregătirea, audiția cu sarcini precise, discuția și compararea."],["Ce formează audiția comparată?","Gândirea critică și autonomă, capacitatea de argumentare a unei interpretări."],["Exemplu de corelație interdisciplinară la audiție?","Debussy — pictura impresionistă; Berlioz — programul literar al Simfoniei fantastice."]],
 qz:[["Audiția activă presupune:",["Ascultarea de fond, fără sarcini","Sarcini precise de urmărit și discuție","Doar memorarea titlului","Numai audiții de muzică ușoară"],1,"Elevul ascultă orientat și argumentează."],
-["Audiția Suitei de Bach pe violoncel baroc ajută la înțelegerea:",["Practicii interpretative istorice","Dodecafonismului","Verismului","Notației grafice"],0,"Corzi de intestin, arcuș baroc, alt tip de articulație."]]},
+["Audiția unei lucrări de Bach pe instrumente de epocă ajută la înțelegerea:",["Practicii interpretative istorice","Dodecafonismului","Verismului","Notației grafice"],0,"Instrumente de epocă, acordaj mai jos, altă articulație și ornamentică."]]},
 
 {id:"d7",d:"III",n:"7",t:"Creativitatea la ora de instrument",
 pts:["Creativitatea se formează când elevul face alegeri proprii, nu doar reproduce modelul profesorului.",
-"Modalități: improvizația (pe o gamă, pe un bordun, pe o schemă armonică), compunerea unor variațiuni simple, alegerea digitației și a arcușurilor de către elev, interpretări alternative ale aceleiași fraze.",
+"Modalități: improvizația (pe o gamă, pe un bordun, pe o schemă armonică), compunerea unor variațiuni simple, alegerea digitației, a arcușurilor sau a respirațiilor de către elev, interpretări alternative ale aceleiași fraze.",
 "Gândirea critică și reflexivă: elevul își analizează înregistrarea, compară, justifică opțiunile.",
 "Raportul cunoștințe–competențe–particularități: libertatea crește odată cu stăpânirea tehnicii; la începători, creativitatea are forme ludice."],
 plan:["Definește creativitatea și rolul ei în formarea interpretului.","Modalități de dezvoltare, cu exemple.","Legătura cu gândirea critică și autonomă.","Adaptarea la vârstă și nivel.","Exemplu din practica ta."],
-cello:["Exerciții: improvizație pe coarda goală Re ca bordun; trei variante de frazare pentru tema din Élégie de Fauré, alese și argumentate de elev."],
-fc:[["Patru modalități de dezvoltare a creativității la instrument?","Improvizație, variațiuni proprii, digitații și arcușuri alese de elev, interpretări alternative ale frazei."],["Legătura creativitate – tehnică?","Libertatea interpretativă crește odată cu stăpânirea tehnicii."]],
+cello:["Exerciții: improvizație pe un bordun sau pe o schemă armonică dată; trei variante de frazare pentru aceeași temă, alese și argumentate de elev; o cadență proprie la un concert clasic."],
+fc:[["Patru modalități de dezvoltare a creativității la instrument sau canto?","Improvizație, variațiuni proprii, digitații/arcușuri/respirații alese de elev, interpretări alternative ale frazei."],["Legătura creativitate – tehnică?","Libertatea interpretativă crește odată cu stăpânirea tehnicii."]],
 qz:[["Care activitate dezvoltă cel mai direct creativitatea?",["Copierea exactă a digitației profesorului","Improvizația pe un bordun","Cântarea gamei la metronom","Recitarea biografiei compozitorului"],1,"Elevul produce idei muzicale proprii."]]},
 
 {id:"d8",d:"III",n:"8",t:"Evaluarea",
 pts:["Funcții: diagnostică, prognostică, de reglare a demersului didactic, motivațională.",
 "Tipuri: inițială (la început de an sau de unitate), continuă/formativă (la fiecare lecție), sumativă (examenul semestrial, audiția de final).",
 "Metode tradiționale: proba practică (examen, audiție, recital), proba orală (despre lucrare, stil, formă). Metode complementare: observarea sistematică, portofoliul, autoevaluarea, interevaluarea, proiectul, înregistrarea video.",
-"Instrumente: grila de evaluare cu criterii și descriptori — intonație, ritm și puls, calitatea sunetului, tehnica arcușului, tehnica mâinii stângi, stil și frazare, memorie, prezență scenică.",
+"Instrumente: grila de evaluare cu criterii și descriptori — corectitudinea textului, intonație, ritm și puls, calitatea sunetului, tehnica instrumentală/vocală, stil și frazare, memorie, prezență scenică.",
 "Eficiența evaluării se vede în reglare: rezultatul conduce la schimbarea repertoriului, a metodelor sau a ritmului de lucru."],
 plan:["Definește evaluarea și funcțiile ei.","Tipuri de evaluare.","Metode și instrumente specifice instrumentului.","Exemplu: o grilă de evaluare pentru examenul semestrial.","Cum ai reglat demersul pe baza unei evaluări."],
-cello:["Grilă de examen (exemplu): intonație 20%, sunet 15%, tehnica arcușului 15%, mâna stângă 15%, ritm 10%, stil și frazare 15%, prezență scenică 10%.","Portofoliu: înregistrări lunare ale aceleiași lucrări — progresul devine vizibil pentru elev și părinți."],
-fc:[["Cele trei tipuri de evaluare după momentul aplicării?","Inițială, continuă (formativă), sumativă."],["Metode complementare de evaluare?","Observarea sistematică, portofoliul, autoevaluarea, interevaluarea, proiectul, înregistrarea video."],["Criterii într-o grilă de evaluare la violoncel?","Intonație, ritm, sunet, tehnica arcușului, mâna stângă, stil și frazare, memorie, prezență scenică."]],
+cello:["Grilă de examen (exemplu): corectitudinea textului 15%, intonație/acuratețe 15%, calitatea sunetului 15%, tehnică instrumentală/vocală 20%, ritm și puls 10%, stil și frazare 15%, prezență scenică 10%.","Portofoliu: înregistrări lunare ale aceleiași lucrări — progresul devine vizibil pentru elev și părinți."],
+fc:[["Cele trei tipuri de evaluare după momentul aplicării?","Inițială, continuă (formativă), sumativă."],["Metode complementare de evaluare?","Observarea sistematică, portofoliul, autoevaluarea, interevaluarea, proiectul, înregistrarea video."],["Criterii într-o grilă de evaluare la instrument sau canto?","Corectitudinea textului, intonație, ritm, sunet, tehnică instrumentală/vocală, stil și frazare, memorie, prezență scenică."]],
 qz:[["Examenul de la sfârșitul semestrului este o evaluare:",["Inițială","Formativă","Sumativă","Diagnostică exclusiv"],2,"Verifică rezultatele la finalul unei perioade."],
 ["Portofoliul este o metodă:",["Tradițională","Complementară","Exclusiv sumativă","Neaplicabilă la instrument"],1,"Metodă complementară, utilă pentru urmărirea progresului."]]},
 
@@ -582,7 +582,7 @@ async function loadExtras(){
 let COMP=[];
 const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 const worksReady=Promise.all([1,2,3,4,5].map(n=>fetch(`date/lucrari-${n}.json`).then(r=>r.ok?r.json():[]).catch(()=>[]))).then(a=>{COMP=a.flat();COMP.forEach(c=>c.key=c.al.map(k=>new RegExp("(^|[^a-z])"+norm(k).replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"($|[^a-z])")));return COMP});
-const EPOCI=["Renaștere","Renaștere și Baroc","Baroc","Secolul al XVIII-lea","Clasicism","Romantism","Școli naționale","1890–1920","Secolul XX","Avangardă","Divertisment și jazz","Violoncel: pedagogi-compozitori","Muzică românească"];
+const EPOCI=["Renaștere","Renaștere și Baroc","Baroc","Secolul al XVIII-lea","Clasicism","Romantism","Școli naționale","1890–1920","Secolul XX","Avangardă","Divertisment și jazz","Pedagogi-compozitori","Muzică românească"];
 function worksList(c){
   const fld=(l,v)=>v&&v!=="—"?`<dt>${l}</dt><dd>${v}</dd>`:"";
   const items=c.w.map(w=>`<li><b>${w[0]}</b>${w[1]&&w[1]!=="—"?`<span class="yr">${w[1]}</span>`:""}<dl>${fld("Gen",w[2])}${fld("Stil",w[3])}${fld("Formă",w[4])}${fld("Caracter",w[5])}</dl></li>`).join("");
@@ -759,7 +759,7 @@ function topicView(id){
     return h;
   }
   h+=`<div class="notes"><ul>${t.pts.map(p=>`<li>${p}</li>`).join("")}</ul></div>`;
-  if(t.cello)h+=`<div class="box cello"><h3>La violoncel</h3><ul>${t.cello.map(c=>`<li>${c}</li>`).join("")}</ul></div>`;
+  if(t.cello)h+=`<div class="box cello"><h3>Repertoriu și practică</h3><ul>${t.cello.map(c=>`<li>${c}</li>`).join("")}</ul></div>`;
   if(t.plan)h+=`<div class="box plan"><h3>Schelet de răspuns la proba scrisă</h3><ol>${t.plan.map(c=>`<li>${c}</li>`).join("")}</ol></div>`;
   h+=`<div class="actions">
     <button class="btn ${S.read[t.id]?"":"primary"}" data-mark="${t.id}">${S.read[t.id]?"Marcată ca citită ✓":"Marchează ca citită"}</button>

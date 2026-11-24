@@ -82,7 +82,7 @@ Primul contact este decisiv: profesorul trebuie să creeze o atmosferă caldă, 
 
 ### Comunicarea în lecție
 
-- **Corectarea** se face concret și pozitiv („încearcă să păstrezi arcușul paralel cu călușul” în loc de „iar cânți strâmb”);
+- **Corectarea** se face concret și pozitiv („încearcă să respiri înainte de frază” sau „păstrează încheietura relaxată” în loc de „iar ai greșit”);
 - **regula sandvișului**: o apreciere pozitivă, o observație de îmbunătățire, o încurajare;
 - **ascultarea** elevului: întrebări despre ce simte, ce i se pare greu;
 - **umorul** și relaxarea, care reduc tensiunea.
@@ -107,7 +107,7 @@ La proba scrisă se cere un exemplu din practica proprie. O structură posibilă
 
 1. **Situația**: un elev de clasa a VII-a, foarte talentat, dar care începuse să lipsească de la ore și să nu mai studieze.
 2. **Analiza cauzelor**: printr-o discuție deschisă, profesorul află că elevul se simțea presat de rezultatele așteptate la olimpiadă și plictisit de repertoriu.
-3. **Intervenția**: profesorul trece la un stil mai democratic: elevul alege, dintre trei propuneri, o lucrare nouă; este inclus într-un ansamblu de violoncele; obiectivele sunt renegociate; se discută cu părinții despre reducerea presiunii.
+3. **Intervenția**: profesorul trece la un stil mai democratic: elevul alege, dintre trei propuneri, o lucrare nouă; este inclus într-un ansamblu de muzică de cameră; obiectivele sunt renegociate; se discută cu părinții despre reducerea presiunii.
 4. **Rezultatul**: în câteva săptămâni, elevul revine la studiu cu plăcere; la sfârșitul anului cântă la un concert al școlii și decide singur să participe la olimpiadă în anul următor.
 5. **Concluzia**: o relație bazată pe comunicare și pe respectarea opțiunilor elevului reface motivația mai eficient decât constrângerea.
 
@@ -145,11 +145,11 @@ La proba scrisă se cere un exemplu din practica proprie. O structură posibilă
 4. Ambii analizează autoritatea, comunicarea și climatul clasei.
 5. Lucrările lor sunt referințe în formarea profesorilor români.
 
-### Profesori-model ai școlii de violoncel
+### Profesori-model în istoria interpretării
 
-1. **Pablo Casals** formează, prin cursurile sale, o relație maestru–discipol bazată pe exemplul artistic și uman.
-2. **Mstislav Rostropovici** transmite elevilor entuziasmul și exigența, cu un stil de predare foarte personal.
-3. **David Popper** și **Karl Davidov** fondează școli de violoncel prin activitatea lor pedagogică (Budapesta, Sankt Petersburg).
+1. **Florica Musicescu** (1887–1969), profesoară de pian la Conservatorul din București, l-a format pe **Dinu Lipatti** printr-o relație de mare exigență și încredere, care a durat din copilăria acestuia.
+2. **George Enescu** a fost pentru **Yehudi Menuhin** nu doar profesor de vioară, ci și model artistic și uman, cum a mărturisit Menuhin toată viața.
+3. **Leopold Auer** (vioară, Sankt Petersburg) și **Heinrich Neuhaus** (pian, Moscova) au format generații de interpreți (Jascha Heifetz, respectiv Sviatoslav Richter și Emil Ghilels), fiecare respectând personalitatea elevului; **Nadia Boulanger** a format, la Paris, compozitori și interpreți din toată lumea.
 4. Marii pedagogi arată că relația profesor–elev transmite nu doar tehnică, ci și o atitudine față de muzică.
 5. Tradiția „școlilor” de interpretare se bazează pe relația de lungă durată dintre profesor și elev.
 

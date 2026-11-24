@@ -70,12 +70,12 @@ Variante naționale ale liedului: **mélodie**-ul francez (Fauré, Debussy, Rave
 
 **Recitativul** este o declamație cântată, apropiată de ritmul vorbirii, prin care avansează acțiunea. Există două tipuri:
 
-- **recitativul secco** („sec”), acompaniat doar de basul continuu (clavecin și violoncel). Este un rol important al violoncelului în muzica barocă;
+- **recitativul secco** („sec”), acompaniat doar de basul continuu (clavecin și un instrument grav: violoncel, viola da gamba sau fagot);
 - **recitativul accompagnato** (sau _obbligato_), acompaniat de orchestră, folosit în momentele dramatice.
 
 ### Vocaliza
 
-**Vocaliza** este o piesă fără text, cântată pe o vocală. Inițial a fost un exercițiu de studiu, iar apoi a devenit piesă de concert: **Rahmaninov**, _Vocaliza_ op. 34 nr. 14, una dintre cele mai cântate transcripții pentru violoncel.
+**Vocaliza** este o piesă fără text, cântată pe o vocală. Inițial a fost un exercițiu de studiu, iar apoi a devenit piesă de concert: **Rahmaninov**, _Vocaliza_ op. 34 nr. 14, cântată și în nenumărate transcripții instrumentale (vioară, violoncel, flaut, clarinet).
 
 ## Genurile corale
 
@@ -123,12 +123,12 @@ Genurile solistice sunt destinate unui instrument singur sau unui instrument aco
 
 Sonata este o lucrare în mai multe mișcări (de obicei 3–4), construită după ciclul sonatic, pentru un instrument (pian, vioară solo, violoncel solo) sau pentru două instrumente (cel mai des, un instrument melodic cu pian). Istoric, sonata a trecut prin mai multe etape:
 
-- **sonata barocă**: sonata da chiesa și sonata da camera, triosonata, sonata pentru instrument solo și bas continuu (Corelli, Vivaldi, Geminiani; pentru violoncel: Vivaldi, Boccherini, Marcello);
+- **sonata barocă**: sonata da chiesa și sonata da camera, triosonata, sonata pentru instrument solo și bas continuu (Corelli și Geminiani pentru vioară; Händel și Telemann pentru flaut și oboi; Vivaldi și Marcello pentru violoncel);
 - **sonata clasică**: Haydn, Mozart, Beethoven, cu un ciclu stabil;
 - **sonata romantică**: Brahms, Chopin, Grieg;
 - **sonata modernă**: Debussy, Prokofiev, Șostakovici, Enescu.
 
-În sonata pentru violoncel și pian, relația dintre instrumente a evoluat. Până la Beethoven, sonatele erau scrise „pentru pian cu acompaniament de violoncel”. **Beethoven** (cele cinci sonate: op. 5 nr. 1 și 2, op. 69, op. 102 nr. 1 și 2) creează sonata pentru violoncel și pian ca dialog între parteneri egali.
+În sonata pentru instrument și pian, relația dintre instrumente a evoluat. În clasicismul timpuriu, sonatele erau scrise „pentru pian cu acompaniamentul unei viori (sau al unui violoncel)”. **Mozart** și mai ales **Beethoven** (cele 10 sonate pentru pian și vioară, cele 5 sonate pentru pian și violoncel) transformă duo-ul într-un dialog între parteneri egali.
 
 #### Suita
 
@@ -139,9 +139,9 @@ Sonata este o lucrare în mai multe mișcări (de obicei 3–4), construită dup
 - **sarabande**: dans lent, grav, de origine spaniolă, în măsură ternară, cu accent frecvent pe timpul al doilea;
 - **gigue**: dans rapid, de origine britanică (jig), în măsuri compuse (6/8, 12/8), adesea cu început imitativ.
 
-Între sarabandă și gigă se introduc **galanteriile** (menuet, bourrée, gavotte, passepied, loure), iar suita poate începe cu un **preludiu** sau cu o **uvertură**. Cele **șase Suite pentru violoncel solo** de Bach urmează exact acest model: Preludiu – Allemande – Courante – Sarabande – galanterii (menuete, bourrée-uri sau gavote, în pereche) – Gigue.
+Între sarabandă și gigă se introduc **galanteriile** (menuet, bourrée, gavotte, passepied, loure), iar suita poate începe cu un **preludiu** sau cu o **uvertură**. Suitele lui Bach (Suitele franceze și engleze pentru clavecin, Partitele, Suitele pentru violoncel solo) urmează acest model: Preludiu – Allemande – Courante – Sarabande – galanterii (menuete, bourrée-uri sau gavote, în pereche) – Gigue.
 
-După baroc, suita reapare ca **suită orchestrală** cu numere extrase din balete sau opere (Ceaikovski, _Spărgătorul de nuci_; Grieg, _Peer Gynt_) și ca suită neobarocă în secolul XX (Enescu, Suitele pentru orchestră; Debussy, Ravel, _Mormântul lui Couperin_). Există și suite pentru violoncel solo moderne (Reger, Britten).
+După baroc, suita reapare ca **suită orchestrală** cu numere extrase din balete sau opere (Ceaikovski, _Spărgătorul de nuci_; Grieg, _Peer Gynt_) și ca suită neobarocă în secolul XX (Enescu, Suitele pentru orchestră; Debussy, Ravel, _Mormântul lui Couperin_). Există și suite moderne pentru instrumente solo (Reger, Britten – pentru violoncel; Reger – pentru violă).
 
 #### Piesele de caracter
 
@@ -157,11 +157,11 @@ Piesele de caracter sunt miniaturi instrumentale cu titlu poetic sau descriptiv,
 - **barcarola** (cântecul gondolierilor venețieni, în 6/8);
 - **elegia**, **serenada**, **berceuse**-ul (cântec de leagăn).
 
-Pentru violoncel există un repertoriu bogat de piese de caracter: _Lebăda_ (Saint-Saëns), _Élégie_ (Fauré), _Kol Nidrei_ (Bruch), piesele lui Popper, Davidov, Ceaikovski (_Nocturna_ op. 19 nr. 4, _Pezzo capriccioso_).
+Toate instrumentele au un repertoriu bogat de piese de caracter: la vioară – Kreisler (_Liebesleid_, _Liebesfreud_), Massenet (_Meditația_ din _Thaïs_), Sarasate; la violoncel – Saint-Saëns (_Lebăda_), Fauré (_Élégie_), Bruch (_Kol Nidrei_); la suflători – Schumann (_Fantasiestücke_ op. 73, pentru clarinet), Fauré (_Fantezie_ pentru flaut), Saint-Saëns (_Romanța_ pentru corn).
 
 #### Studiul
 
-**Studiul** este o piesă destinată exersării unei dificultăți tehnice (un tip de pasaj, o lovitură de arcuș, o poziție). Studiul de concert romantic (Chopin, Liszt) îmbină dificultatea tehnică cu valoarea artistică. La violoncel: studiile lui **Dotzauer**, **Duport**, **Franchomme**, **Grützmacher**, **Popper** (_Școala superioară a violoncelului_ op. 73). La acestea se adaugă **capriciul**, piesă virtuoză (Piatti, _Capricii_ op. 25).
+**Studiul** este o piesă destinată exersării unei dificultăți tehnice (un tip de pasaj, o lovitură de arcuș, o poziție). Studiul de concert romantic (Chopin, Liszt) îmbină dificultatea tehnică cu valoarea artistică. Fiecare instrument are culegerile sale clasice de studii: la pian – **Czerny**, **Cramer**, **Clementi** (_Gradus ad Parnassum_), **Moszkowski**; la vioară – **Kreutzer**, **Rode**, **Dont**, **Paganini** (_24 de Capricii_); la violoncel – **Dotzauer**, **Duport**, **Popper**; la flaut – **Köhler**, **Andersen**; la clarinet – **Klosé**, **Baermann**; la trompetă – **Arban**; la canto – vocalizele **Concone**, **Vaccai**, **Panofka**. La acestea se adaugă **capriciul**, piesă virtuoză (Paganini, Piatti).
 
 #### Alte genuri solistice
 
@@ -216,10 +216,10 @@ Variante ale genului: **simfonia de cameră** (Schönberg, Enescu) și **sinfoni
 Etapele concertului:
 
 - **concerto grosso**-ul baroc: un grup mic de soliști (_concertino_, de obicei două viori și violoncel) dialoghează cu orchestra (_ripieno_ sau _tutti_). Model: **Corelli**, Concertele grosse op. 6; Händel, op. 6; Bach, _Concertele brandenburgice_;
-- **concertul solistic baroc**, fixat de **Vivaldi** (peste 500 de concerte, dintre care circa 27 pentru violoncel): trei mișcări (repede–lent–repede), iar mișcările rapide sunt construite pe principiul **ritornelului** (tutti-ul revine între episoadele solistului, în tonalități diferite). Exemplu: _Anotimpurile_;
-- **concertul clasic** (Mozart, Haydn, Beethoven): trei mișcări (Allegro în forma de sonată cu **dublă expoziție** și **cadență**, mișcare lentă cantabilă, final rondo). Pentru violoncel: **Haydn**, Concertele în Do major și Re major; **Boccherini**, Concertul în Si bemol major;
-- **concertul romantic**: solistul devine erou, iar virtuozitatea crește. Pentru violoncel: Schumann (op. 129), Saint-Saëns (nr. 1, op. 33), Lalo, **Dvořák** (op. 104), Ceaikovski (_Variațiuni pe o temă rococo_). Concertul pentru vioară și violoncel (dublul concert) de **Brahms**, op. 102;
-- **secolul XX**: Elgar (op. 85), Prokofiev (_Simfonie-concert_ op. 125), **Șostakovici** (două concerte pentru violoncel), Britten (_Simfonie pentru violoncel și orchestră_), Lutosławski, Ligeti. În România: concertele pentru violoncel de Anatol Vieru, Wilhelm Georg Berger și Miriam Marbe.
+- **concertul solistic baroc**, fixat de **Vivaldi** (peste 500 de concerte, pentru vioară, violoncel, flaut, oboi, fagot și alte instrumente): trei mișcări (repede–lent–repede), iar mișcările rapide sunt construite pe principiul **ritornelului** (tutti-ul revine între episoadele solistului, în tonalități diferite). Exemplu: _Anotimpurile_;
+- **concertul clasic** (Mozart, Haydn, Beethoven): trei mișcări (Allegro în forma de sonată cu **dublă expoziție** și **cadență**, mișcare lentă cantabilă, final rondo). Exemple: Mozart – concertele pentru pian, vioară, flaut, clarinet, corn; **Haydn** – Concertul pentru trompetă, concertele pentru violoncel; **Boccherini** – concertele pentru violoncel;
+- **concertul romantic**: solistul devine erou, iar virtuozitatea crește. Exemple: pentru pian – Chopin, Schumann, Liszt, Grieg, Ceaikovski; pentru vioară – Mendelssohn, Bruch, Brahms, Ceaikovski; pentru violoncel – Schumann, Saint-Saëns, **Dvořák** (op. 104); pentru clarinet – Weber; dublul concert pentru vioară și violoncel de **Brahms**, op. 102;
+- **secolul XX**: Ravel (Concertul în Sol), Prokofiev (concertele pentru pian și vioară), Bartók (concertele pentru pian și vioară), Berg (Concertul pentru vioară), Elgar și Șostakovici (concerte pentru vioară și violoncel), Copland (Concertul pentru clarinet), Lutosławski, Ligeti. În România: concertele lui Paul Constantinescu (pian, vioară, harpă), Anatol Vieru (flaut, vioară, violoncel, clarinet), Wilhelm Georg Berger, Miriam Marbe.
 
 Variante ale genului:
 

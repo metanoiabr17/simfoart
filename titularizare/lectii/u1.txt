@@ -128,7 +128,7 @@ Deși idealul epocii este vocal, muzica instrumentală capătă treptat autonomi
 - **dansurile**, grupate adesea în perechi: un dans lent, binar (pavana, passamezzo), urmat de unul vioi, ternar (galliarda, saltarello). Perechea de dansuri anunță suita barocă;
 - **variațiunile** pe basuri sau melodii cunoscute (în Spania, _diferencias_).
 
-Pentru instrumentiștii de coarde, Renașterea este momentul de naștere al instrumentelor moderne. **Violele da gamba** sunt instrumentele cu coarde nobile ale epocii, iar tratatul lui Diego Ortiz (_Trattado de glosas_, Roma, 1553) arată arta ornamentării pe viola de gambă. În paralel, în nordul Italiei apare familia **viorii**: vioara, viola și violoncelul (inițial numit bas de vioară). Primele instrumente păstrate ale acestei familii provin din atelierul lui **Andrea Amati** de la Cremona, de la mijlocul secolului al XVI-lea.
+Renașterea este și momentul în care se formează multe dintre familiile de instrumente moderne: apar familii complete (de la sopran la bas) de flaute drepte, cornete, trombone (saqueboute) și viole, iar instrumentele cu claviatură (orga, clavecinul, virginalul) capătă un repertoriu propriu. **Violele da gamba** sunt instrumentele cu coarde nobile ale epocii, iar tratatul lui Diego Ortiz (_Trattado de glosas_, Roma, 1553) arată arta ornamentării pe viola de gambă. În paralel, în nordul Italiei apare familia **viorii**: vioara, viola și violoncelul (inițial numit bas de vioară). Primele instrumente păstrate ale acestei familii provin din atelierul lui **Andrea Amati** de la Cremona, de la mijlocul secolului al XVI-lea.
 
 ## Reprezentanți și contribuțiile lor
 
@@ -200,4 +200,4 @@ Pentru instrumentiștii de coarde, Renașterea este momentul de naștere al inst
 > - Genuri religioase: missa (pe cantus firmus, parafrază, parodie), motetul, coralul protestant. Genuri profane: madrigalul italian, chansonul francez, liedul polifonic german.
 > - Reprezentanți: Dufay, Ockeghem, Josquin des Prez (școala franco-flamandă), Willaert și Gabrieli (Veneția), Palestrina (Roma), Lasso, Victoria, Byrd, iar pentru madrigal Arcadelt, Marenzio, Gesualdo și Monteverdi.
 > - 1501: Petrucci tipărește Odhecaton; 1545–1563: Conciliul de la Trento; 1517: Reforma lui Luther.
-> - Familia viorii, din care face parte violoncelul, apare în nordul Italiei, la mijlocul secolului al XVI-lea (Andrea Amati, Cremona).
+> - Se formează familiile de instrumente; familia viorii (vioară, violă, violoncel) apare în nordul Italiei, la mijlocul secolului al XVI-lea (Andrea Amati, Cremona).

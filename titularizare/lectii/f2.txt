@@ -117,7 +117,7 @@ Invențiunile și sinfoniile lui Bach sunt și astăzi parte obligatorie a reper
 - înțelegerea formei și a planului tonal;
 - articulația și frazarea fiecărei voci.
 
-Pentru instrumentiștii de coarde, aceleași principii se regăsesc în **duetele polifonice** (de exemplu duetele pentru două violoncele) și în pasajele polifonice din **suitele și sonatele solo**.
+Aceleași principii se regăsesc la toate specializările: în **duetele polifonice** pentru instrumente (de exemplu duetele pentru două viori, două flaute sau două violoncele), în pasajele polifonice din **sonatele și suitele solo** și în **muzica corală**, unde fiecare voce trebuie cântată ca linie independentă.
 
 ## Fuga
 
@@ -236,18 +236,19 @@ Pentru o fugă din _Clavecinul bine temperat_ (sau pentru orice fugă), parcurge
 
 Concluzia analizei trebuie să ducă la interpretare. Subiectul trebuie făcut auzit la fiecare intrare, fără a-l „împinge” mecanic. Divertismentele cer o sonoritate mai ușoară. Stretto-ul și pedala finală construiesc culminația.
 
-## Polifonia la violoncel
+## Polifonia în practica interpretativă
 
-Deși violoncelul este un instrument preponderent melodic, el poate realiza polifonie în mai multe feluri:
+Fiecare specializare întâlnește polifonia în alt fel:
 
-- prin **acorduri** și **duble coarde**, care redau simultan două, trei sau patru voci (acordurile de trei și patru sunete sunt arpegiate rapid);
-- prin **polifonia latentă (implicită)**: o singură linie melodică ce alternează între registre diferite sugerează două sau mai multe voci, iar auzul le reconstituie. Exemplul clasic este **Preludiul Suitei I** în Sol major de Bach, în care figurația arpegiată conține de fapt un bas, o voce interioară și o melodie;
-- prin **imitație între registre**: același motiv apare în registrul grav și apoi în cel acut, ca un dialog între două voci;
-- în **duete** și **ansambluri**, unde violoncelul cântă una dintre vocile unei texturi polifonice (cvartetul de coarde, triosonata barocă).
+- **la pian și la orgă**, polifonia este reală: interpretul cântă singur toate vocile. Invențiunile, sinfoniile și fugile lui Bach formează independența mâinilor și a degetelor și obligă la diferențierea vocilor prin intensitate, articulație și timbru;
+- **la instrumentele cu coarde**, polifonia se realizează prin **acorduri** și **duble coarde** (de exemplu fugile din Sonatele pentru vioară solo de Bach) și prin **polifonia latentă (implicită)**: o singură linie melodică ce alternează între registre sugerează două sau mai multe voci, iar auzul le reconstituie (Preludiul Suitei I pentru violoncel de Bach, Partitele pentru vioară);
+- **la instrumentele de suflat**, care cântă un singur sunet odată, polifonia apare tot ca polifonie latentă (Partita pentru flaut solo de Bach) și, mai ales, în **duete și ansambluri** (cvintetul de suflători, triosonata barocă);
+- **la canto și în muzica corală**, polifonia este chiar originea genului: motetul și madrigalul renascentist, corurile fugate din oratoriile lui Händel și din pasiunile lui Bach cer fiecărui cântăreț să-și susțină linia independent de celelalte voci;
+- **în muzica de cameră**, fiecare instrument este o voce a unei texturi polifonice (cvartetul de coarde, triosonata).
 
-Cel mai elocvent exemplu este **Preludiul Suitei a V-a** în do minor de Bach (suita se cântă în scordatură, cu coarda La acordată un ton mai jos, la Sol). Preludiul are forma unei **uverturi franceze**: o introducere lentă, cu ritmuri punctate și acorduri, urmată de o secțiune rapidă scrisă ca o **fugă** pentru un singur instrument. Subiectul și răspunsurile sunt sugerate printr-o singură linie melodică.
+Un exemplu elocvent de fugă pentru un instrument melodic singur este **Preludiul Suitei a V-a pentru violoncel** de Bach, construit ca o uvertură franceză: o introducere lentă, urmată de o secțiune fugată în care subiectul și răspunsurile sunt sugerate printr-o singură linie melodică. Fugile din Sonatele pentru vioară solo (în sol minor, la minor, Do major) sunt scrise, în schimb, cu acorduri și duble coarde.
 
-Înțelegerea polifoniei este esențială pentru interpretarea suitelor lui Bach. Elevul trebuie să audă și să evidențieze vocile ascunse în linia melodică, diferențiind basul (mai susținut) de vocile superioare (mai ușoare), prin dinamică, articulație și timbru.
+Înțelegerea polifoniei este esențială pentru interpretarea lui Bach la orice instrument: elevul trebuie să audă și să evidențieze vocile, diferențiind basul de vocile superioare, prin dinamică, articulație și timbru.
 
 ## Reprezentanți și contribuțiile lor
 

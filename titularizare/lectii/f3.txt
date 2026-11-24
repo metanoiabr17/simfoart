@@ -93,12 +93,13 @@ Alte exemple:
 - **Variațiunile pe o temă populară** sau **pe o arie de operă**, foarte la modă în secolul al XIX-lea, mai ales ca piese de virtuozitate, inclusiv pentru violoncel (Romberg, Servais, Popper).
 - **Fantezia pe teme**, mai liberă, în care temele sunt citate și ornamentate fără o structură de variațiuni.
 
-> **Variațiuni în repertoriul de violoncel**
+> **Variațiuni în repertoriul diferitelor specializări**
 >
-> - **Beethoven** a scris trei seturi de variațiuni pentru pian și violoncel: pe tema _Ein Mädchen oder Weibchen_ și pe tema _Bei Männern, welche Liebe fühlen_ (ambele din _Flautul fermecat_ de Mozart) și pe tema „_See the conqu'ring hero comes_” din oratoriul _Iuda Macabeul_ de Händel.
-> - **Ceaikovski**, _Variațiuni pe o temă rococo_ op. 33.
-> - **Paganini**, _Variațiuni pe o singură coardă_, pe o temă din opera _Moise_ de Rossini, cântate și în transcripție pentru violoncel.
-> - **Marin Marais**, _Couplets de Folies_ (în transcripție).
+> - **Pian**: Mozart, Variațiunile pe „_Ah, vous dirai-je, maman_” K. 265; Beethoven, 32 de variațiuni în do minor WoO 80 și _Variațiunile Diabelli_; Mendelssohn, _Variations sérieuses_; Brahms, _Variațiuni pe o temă de Händel_.
+> - **Vioară**: Paganini, Capriciul nr. 24 și _Variațiuni pe o singură coardă_ (pe o temă din _Moise_ de Rossini); Tartini, _Arta arcușului_ (variațiuni pe o gavotă de Corelli).
+> - **Violoncel**: Beethoven, trei seturi de variațiuni pentru pian și violoncel (două pe teme din _Flautul fermecat_ de Mozart, unul pe o temă din _Iuda Macabeul_ de Händel); Ceaikovski, _Variațiuni pe o temă rococo_ op. 33.
+> - **Suflători**: Schubert, Introducere și variațiuni pe _Trockne Blumen_ pentru flaut și pian; Weber, Variațiuni pentru clarinet și pian op. 33; Arban, _Carnavalul de la Veneția_ (trompetă).
+> - **Ansambluri**: Schubert, Cvintetul „Păstrăvul” (partea a IV-a) și Cvartetul „Moartea și fata” (partea a II-a); Haydn, Cvartetul „Imperialul”.
 > - Numeroase variațiuni de **Romberg**, **Servais** și **Popper**.
 
 ## Sonata: termeni
@@ -137,7 +138,7 @@ Forma de sonată este de aceea considerată forma cea mai „dramatică” a muz
 
 Forma de sonată are trei secțiuni principale, eventual precedate de o **introducere** și urmate de o **codă**.
 
-**Introducerea** (facultativă) este de obicei **lentă** (Adagio, Largo, Grave) și are un caracter solemn sau misterios. Pregătește intrarea temei I, adesea pe o dominantă. Exemple: Haydn, simfoniile londoneze; Beethoven, Simfoniile I, II, IV și VII și Sonata „Patetica”. La violoncel: ambele **sonate op. 5** de Beethoven încep cu o amplă introducere lentă.
+**Introducerea** (facultativă) este de obicei **lentă** (Adagio, Largo, Grave) și are un caracter solemn sau misterios. Pregătește intrarea temei I, adesea pe o dominantă. Exemple: Haydn, simfoniile londoneze; Beethoven, Simfoniile I, II, IV și VII și Sonata „Patetica”. Introduceri lente au și sonatele pentru violoncel op. 5 ale lui Beethoven și Sonata pentru vioară și pian „Kreutzer” op. 47.
 
 #### 1. Expoziția
 
@@ -189,17 +190,18 @@ Coda, încheierea, confirmă tonalitatea de bază. La Haydn și Mozart este de o
 ### Variante ale formei de sonată
 
 - **Sonata fără dezvoltare** (forma de sonatină sau „forma de uvertură”): expoziția este urmată direct de repriză, eventual cu o scurtă legătură. Este frecventă în mișcările lente și în uverturile de operă (Mozart, uvertura la _Nunta lui Figaro_).
-- **Sonatina**, ca gen: o sonată mică, cu teme simple, dezvoltare scurtă sau absentă, destinată adesea studiului (Clementi, Kuhlau, Diabelli). Este o etapă importantă în pregătirea elevilor, inclusiv în repertoriul de violoncel.
+- **Sonatina**, ca gen: o sonată mică, cu teme simple, dezvoltare scurtă sau absentă, destinată adesea studiului (Clementi, Kuhlau, Diabelli). Este o etapă importantă în pregătirea elevilor, mai ales la pian, dar și la alte instrumente.
 - **Forma de sonată în concert**, cu **dubla expoziție**: întâi orchestra expune temele (de obicei toate în tonalitatea de bază), apoi intră solistul și reia expoziția, cu modulația obișnuită și cu figurații virtuoze. Spre sfârșitul reprizei, orchestra se oprește pe un acord de cvartsextă și solistul cântă **cadența**. Aceasta era la început improvizată, apoi a fost scrisă de compozitor sau de marii interpreți. Mendelssohn (Concertul pentru vioară) și apoi romanticii renunță adesea la dubla expoziție, iar solistul intră de la început.
 - **Rondo-sonata** (vezi lecția despre rondo).
 - **Sonata monotematică** (Haydn): tema a II-a derivă din prima, iar contrastul este doar tonal.
 - **Forma de sonată cu trei teme** sau cu trei tonalități în expoziție (Schubert, Brahms).
 
-### Forma de sonată în repertoriul de violoncel
+### Forma de sonată în repertoriul școlar
 
-- **Beethoven, Sonata op. 69** în La major: prima mișcare începe cu tema I expusă de violoncelul singur, preluată apoi de pian. Arată egalitatea celor două instrumente.
-- **Brahms, Sonata op. 38** în mi minor: prima mișcare în forma de sonată, cu o temă I gravă, în registrul grav al violoncelului.
-- Primele mișcări ale concertelor de **Haydn** (Do major, Re major) urmează forma de sonată cu dublă expoziție.
+- **Pian**: Mozart, Sonata în Do major K. 545, prima parte (cu repriza la subdominantă); Beethoven, Sonata op. 13 „Patetica” (cu introducere lentă care revine în dezvoltare și în codă); sonatinele lui Clementi (forme de sonată în miniatură).
+- **Vioară**: Beethoven, Sonata „Primăvara” op. 24, prima parte; Mozart, Concertul în Sol major K. 216 (dublă expoziție).
+- **Violoncel**: Beethoven, Sonata op. 69, unde tema I este expusă de violoncelul singur, apoi preluată de pian, ceea ce arată egalitatea celor două instrumente; concertele lui Haydn (dublă expoziție).
+- **Suflători**: Mozart, Concertul pentru clarinet K. 622, prima parte; concertele pentru flaut.
 
 ## Ciclul sonatic
 

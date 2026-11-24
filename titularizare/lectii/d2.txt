@@ -43,16 +43,17 @@ Tipurile de lecții, după obiectivul dominant, sunt: lecția de **predare** a u
 
 O deprindere bine formată este **precisă, rapidă, economică** (fără tensiuni inutile) și **flexibilă** (se adaptează la contexte noi). O deprindere greșită, odată automatizată, este foarte greu de corectat, de aceea primii ani de studiu sunt decisivi.
 
-### Deprinderile specifice violoncelului
+### Deprinderile specifice, pe specializări
 
-- **Poziția**: așezarea pe scaun, poziția instrumentului (înălțimea, unghiul, sprijinul pe stachetă), poziția corpului, relaxarea umerilor.
-- **Mâna dreaptă (tehnica arcușului)**: priza arcușului, drumul drept, paralel cu călușul, punctul de contact, distribuirea arcușului, schimbarea de arcuș, schimbarea de coardă, loviturile de arcuș (détaché, legato, martelé, staccato, spiccato, sautillé, ricochet), controlul sunetului (greutate, viteză, punct de contact).
-- **Mâna stângă**: poziția degetelor, poziția întâi și pozițiile intermediare, extensiile, schimbările de poziție, poziția degetului mare (_thumb position_), vibrato-ul, trilurile, flageoletele, dublele coarde, intonația.
-- **Deprinderi auditive**: intonația, controlul calității sunetului, auzul armonic și polifonic.
-- **Deprinderi de citire**: cheile Fa, Do pe linia a IV-a (de tenor) și Sol; citirea la prima vedere.
-- **Deprinderi de interpretare**: frazare, nuanțe, agogică, stil.
+Unele deprinderi sunt comune tuturor muzicienilor: **postura** corectă și relaxată, **deprinderile auditive** (intonația, controlul calității sunetului, auzul armonic și polifonic), **citirea** (inclusiv la prima vedere) și **deprinderile de interpretare** (frazare, nuanțe, agogică, stil). Altele țin de fiecare specializare:
 
-**Exemplu**: formarea schimbării de poziție (de exemplu din poziția I în poziția a IV-a). Etapa de familiarizare: profesorul demonstrează, explică rolul degetului care alunecă și al „notei de ghidaj”. Etapa analitică: elevul exersează lent alunecarea cu glissando audibil, cu degetul de ghidaj, apoi doar cu arcuș liniștit. Etapa sintetică: schimbarea în exerciții și game. Etapa automatizării: schimbarea apare în studii (Dotzauer, Lee) și piese, în tempo, fără glissando audibil, cu atenția pe frază.
+- **Instrumente cu coarde (vioară, violă, violoncel, contrabas)**: tehnica arcușului (priza, drumul drept, punctul de contact, distribuirea, schimbarea de coardă, loviturile: détaché, legato, martelé, staccato, spiccato); tehnica mâinii stângi (pozițiile și schimbările de poziție, extensiile, vibrato-ul, trilurile, flageoletele, dublele coarde).
+- **Pian**: poziția mâinii și a degetelor, independența și egalitatea degetelor, trecerea degetului mare, tehnica de game și arpegii, octavele și acordurile, legato-ul și staccato-ul, folosirea greutății brațului, pedalizarea, polifonia (independența vocilor).
+- **Instrumente de suflat**: respirația și susținerea coloanei de aer, emisia, ambușura, articulația (detașat, legato, staccato dublu și triplu), registrele, intonația, digitația și, la alămuri, flexibilitatea.
+- **Canto**: respirația costo-diafragmatică, emisia și rezonanța, omogenizarea registrelor, dicția și pronunția în mai multe limbi, legato-ul, agilitatea, igiena vocală.
+- **Percuție, harpă, chitară, acordeon, instrumente populare**: deprinderile specifice instrumentului (loviturile și rulourile la percuție, ciupirea și pedalele la harpă, burduful la acordeon etc.).
+
+**Exemple**: formarea **schimbării de poziție** la vioară sau la violoncel (familiarizare – demonstrația și „nota de ghidaj”; etapa analitică – alunecarea lentă, cu glissando audibil; sinteza – în game și exerciții; automatizarea – în studii și piese, fără glissando audibil); formarea **trecerii degetului mare** la pian (exerciții lente, pe grupe de note, apoi în game, apoi în pasaje din lucrări); formarea **respirației** la suflători și la canto (exerciții fără instrument, apoi pe sunete lungi, apoi în fraze tot mai lungi).
 
 ## Etapele pregătirii unei lucrări muzicale
 
@@ -64,7 +65,7 @@ Elevul ascultă lucrarea (cântată de profesor sau înregistrată), află infor
 
 ### 2. Descifrarea și lucrul tehnic pe fragmente
 
-Lucrarea este citită atent: note, ritm, nuanțe, articulații. Se stabilesc **digitațiile** și **arcușurile**, cu explicarea motivelor. Pasajele dificile sunt izolate și lucrate prin procedee specifice: **tempo lent**, ritmuri variate (punctat, invers punctat, grupe), lucrul pe mâini separate (doar mâna stângă cu pizzicato, doar arcușul pe coarde goale), repetări cu metronom, cu creșterea treptată a tempoului.
+Lucrarea este citită atent: note, ritm, nuanțe, articulații. Se stabilesc **digitațiile**, **arcușurile** (la coarde) sau **respirațiile** (la suflători și canto), cu explicarea motivelor. Pasajele dificile sunt izolate și lucrate prin procedee specifice: **tempo lent**, ritmuri variate (punctat, invers punctat, grupe), lucrul pe componente separate (pe mâini separate la pian; doar mâna stângă sau doar arcușul la coarde; doar articulația sau doar respirația la suflători; doar vocalele sau doar ritmul textului la canto), repetări cu metronom, cu creșterea treptată a tempoului.
 
 ### 3. Unificarea și construcția interpretării
 
@@ -74,7 +75,7 @@ Fragmentele se leagă în secțiuni și apoi în întreg. Atenția trece de la t
 
 Lucrarea este memorată (dacă este cazul), cântată de mai multe ori integral, în condiții apropiate de scenă (audiție de clasă, înregistrare), apoi prezentată în public. După concert, urmează **analiza** prestației și, eventual, păstrarea lucrării în repertoriu.
 
-**Exemplu**: Concertul în Do major de Haydn pentru un elev de liceu. Etapa 1: audiție comparată (de exemplu interpretări de referință), discuție despre stilul clasic, analiza formei de sonată cu dublă expoziție. Etapa 2: digitații pentru pasajele în poziția degetului mare, lucrul pe ritmuri al pasajelor rapide, arcușuri scurte, ușoare, în stil clasic. Etapa 3: frazarea temei, contrastul dintre tema I și tema a II-a, legătura cu acompaniamentul. Etapa 4: cadența, memorarea, audiția de clasă, examenul.
+**Exemplu**: prima parte a unui concert clasic (de exemplu un concert de Mozart sau de Haydn) pentru un elev de liceu. Etapa 1: audiție comparată, discuție despre stilul clasic, analiza formei de sonată cu dublă expoziție. Etapa 2: digitații (și arcușuri sau respirații) pentru pasajele dificile, lucrul pe ritmuri al pasajelor rapide, articulație ușoară, în stil clasic. Etapa 3: frazarea temei, contrastul dintre tema I și tema a II-a, legătura cu acompaniamentul. Etapa 4: cadența, memorarea, audiția de clasă, examenul. La canto, aceeași succesiune se aplică unei arii: textul și traducerea, contextul din operă, lucrul pe fraze și respirații, apoi interpretarea scenică.
 
 ## Formarea și dezvoltarea memoriei muzicale
 
@@ -116,7 +117,7 @@ Mijloace de pregătire:
 - **atitudinea profesorului**: încurajare realistă, fără presiune excesivă; analiza după concert pornește de la ce a reușit;
 - **gândirea pozitivă**: a vedea concertul ca o ocazie de a comunica muzica, nu ca un examen.
 
-**Exemplu din practică**: înaintea examenului de semestru, elevii clasei de violoncel susțin o audiție de clasă în sala de concert a școlii, în fața colegilor și părinților. Fiecare elev intră, se acordează, cântă integral programul, iar a doua zi se discută înregistrarea video.
+**Exemplu din practică**: înaintea examenului de semestru, elevii clasei susțin o audiție de clasă în sala de concert a școlii, în fața colegilor și părinților. Fiecare elev intră, se acordează, cântă integral programul, iar a doua zi se discută înregistrarea video.
 
 ## Pregătirea pentru performanță
 
@@ -158,35 +159,35 @@ Mijloace de pregătire:
 4. Formează pianiști celebri (Sviatoslav Richter, Emil Ghilels).
 5. Concepția lui se aplică tuturor instrumentelor: întâi muzica, apoi mijloacele.
 
-### Pablo Casals (1876–1973)
+### Carl Flesch (1873–1944)
 
-1. Revoluționează **tehnica violoncelului**: mâna stângă mai liberă, extensii, arcuș mai natural.
-2. Impune **suitele lui Bach** în repertoriul de concert.
-3. Promovează o interpretare expresivă, cu atenție la frază și la naturalețe.
-4. Ține cursuri de măiestrie la care s-au format generații de violonceliști.
-5. Este un model de muzician complet și de angajament umanist.
+1. Este autorul lucrării **_Arta viorii_** (_Die Kunst des Violinspiels_, 2 volume, 1923 și 1928), una dintre cele mai influente metodici instrumentale ale secolului XX.
+2. Sistematizează studiul gamelor (_Sistemul gamelor_), folosit și astăzi în școlile de muzică.
+3. Analizează legătura dintre tehnică și interpretare și pune accent pe studiul conștient, rațional.
+4. Formează violoniști celebri (Ida Haendel, Henryk Szeryng, Ginette Neveu).
+5. Principiile lui privind organizarea studiului se aplică tuturor instrumentelor.
 
-### Mstislav Rostropovici (1927–2007)
+### Manuel García (fiul) (1805–1906)
 
-1. Este unul dintre cei mai mari violonceliști ai secolului XX.
-2. Inspiră zeci de lucrări noi pentru violoncel (Prokofiev, Șostakovici, Britten, Dutilleux, Lutosławski, Penderecki).
-3. Profesor la Conservatorul din Moscova, formează o școală violoncelistică.
-4. Lărgește posibilitățile tehnice și expresive ale instrumentului.
-5. Este și dirijor și pianist acompaniator.
+1. Este întemeietorul pedagogiei vocale științifice.
+2. Scrie _Tratatul complet despre arta cântului_ (1840–1847), bază a școlii de canto belcanto.
+3. Inventează laringoscopul (1854), care permite observarea corzilor vocale.
+4. Predă la Conservatorul din Paris și la Royal Academy of Music din Londra.
+5. Formează cântăreți și pedagogi celebri (Mathilde Marchesi, Julius Stockhausen).
 
-### Autori români de metodică a instrumentelor cu coarde (bibliografia programei)
+### Autori români de metodică instrumentală (bibliografia programei)
 
-1. **Gh. Iarosevici**, _Metodica predării studiului instrumentelor cu coarde_ (1962), o primă sinteză românească a metodicii coardelor.
+1. **Gh. Iarosevici**, _Metodica predării studiului instrumentelor cu coarde_, și **D. Cumpătă**, _Elemente de metodică a studiului și predării instrumentelor cu coarde_ – pentru instrumentele cu coarde.
 2. **C. Barta**, _Curs de metodica predării și a studiului instrumentelor de coarde (cu arcuș)_, Cluj.
-3. **D. Cumpătă**, _Elemente de metodică a studiului și predării instrumentelor cu coarde_ (1997).
-4. **D. M. Răducanu**, _Principiile de didactică instrumentală_ (1994), care adaptează principiile didactice generale la studiul instrumentului.
-5. Toate aceste lucrări tratează poziția, tehnica mâinilor, studiul individual, repertoriul și pregătirea concertului.
+3. **D. M. Răducanu**, _Metodica studiului și predării pianului_ (Iași, 1977) – pentru pian.
+4. **I. Avesalon**, _Metodica predării și studiului instrumentelor de suflat și percuție_ – pentru suflători și percuție.
+5. Toate aceste lucrări tratează poziția, tehnica specifică, studiul individual, repertoriul și pregătirea concertului.
 
 > **De reținut**
 >
 > - Procesul de învățământ: predare – învățare – evaluare, ca circuit; componente: agenți, obiective, conținuturi, metode, mijloace, forme de organizare, evaluare, timp, context; funcție informativă și formativă.
 > - Lecția de instrument: individuală, practică, cu profesorul ca model, feedback imediat, relație de lungă durată; tipuri: predare, consolidare, evaluare, mixtă.
-> - Deprinderi: etape (familiarizare, analitică, sintetică, automatizare); la violoncel: poziție, arcuș, mâna stângă, auz, citire, interpretare.
+> - Deprinderi: etape (familiarizare, analitică, sintetică, automatizare); comune (postură, auz, citire, interpretare) și specifice fiecărei specializări (arcușul și mâna stângă la coarde; degetele și pedala la pian; respirația și emisia la suflători și canto).
 > - Etapele pregătirii unei lucrări: cunoaștere de ansamblu → lucru tehnic pe fragmente → unificare și interpretare → finisare, memorare, prezentare.
 > - Memoria: auditivă, vizuală, motrică, logică; combinarea lor, cu sprijin analitic.
 > - Studiul individual: plan, obiective, tempo lent, metronom, jurnal, înregistrare, autonomie.

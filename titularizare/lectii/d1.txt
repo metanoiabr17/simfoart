@@ -72,13 +72,13 @@ Profesorul pornește de la **competențe**, nu de la conținuturi: repertoriul �
 
 ### Competența
 
-**Competența** este un ansamblu structurat de **cunoștințe, abilități (deprinderi) și atitudini**, pe care elevul îl poate mobiliza pentru a rezolva o anumită categorie de situații. La instrument, de exemplu, competența de a interpreta o lucrare presupune cunoștințe (stil, formă, termeni), abilități (tehnica mâinii stângi și a arcușului) și atitudini (disciplina studiului, respectul pentru textul muzical, curajul scenic).
+**Competența** este un ansamblu structurat de **cunoștințe, abilități (deprinderi) și atitudini**, pe care elevul îl poate mobiliza pentru a rezolva o anumită categorie de situații. La instrument, de exemplu, competența de a interpreta o lucrare presupune cunoștințe (stil, formă, termeni), abilități (tehnica instrumentală sau vocală) și atitudini (disciplina studiului, respectul pentru textul muzical, curajul scenic).
 
 ## Curriculumul la decizia școlii / elevului
 
 **Curriculumul la decizia școlii** (CDȘ) și, în noua lege, **curriculumul la decizia elevului din oferta școlii** (CDEOȘ) cuprind orele pe care școala le alege, în funcție de resursele ei și de interesele elevilor. Ele pot fi:
 
-- **opționale noi** (o disciplină care nu există în trunchiul comun, de exemplu „Ansamblu de violoncele”, „Muzică de cameră – trio cu pian”, „Improvizație”, „Istoria interpretării la instrumentele cu coarde”);
+- **opționale noi** (o disciplină care nu există în trunchiul comun, de exemplu „Muzică de cameră”, „Ansamblu instrumental sau coral”, „Improvizație”, „Jazz”, „Literatura instrumentului”, „Istoria interpretării”);
 - opționale de **aprofundare** sau de **extindere** a unei discipline din trunchiul comun;
 - opționale integrate, la nivelul unei arii curriculare sau între arii.
 
@@ -94,7 +94,7 @@ Pentru un opțional, profesorul elaborează o **programă proprie**, care respec
 - **Ciclul de aprofundare**: clasa a X-a. Aprofundarea studiului în profilul ales.
 - **Ciclul de specializare**: clasele XI–XII. Pregătirea pentru o specializare universitară sau profesională.
 
-**Aplicație pentru clasa de violoncel**: în liceele de artă, elevii încep instrumentul de obicei din ciclul primar. Ciclurile curriculare corespund unor etape ale formării: așezarea poziției și a primelor deprinderi (ciclul achizițiilor fundamentale), dezvoltarea tehnicii de bază și a pozițiilor (ciclul de dezvoltare), lărgirea repertoriului și orientarea profesională, cu pregătirea pentru admiterea la liceu (ciclul de observare și orientare), aprofundarea repertoriului de concert (aprofundare) și pregătirea pentru admiterea la universitate și pentru concursuri (specializare).
+**Aplicație pentru învățământul vocațional muzical**: în liceele de artă, elevii încep instrumentul de obicei din ciclul primar. Ciclurile curriculare corespund unor etape ale formării: așezarea poziției și a primelor deprinderi (ciclul achizițiilor fundamentale), dezvoltarea tehnicii de bază și a pozițiilor (ciclul de dezvoltare), lărgirea repertoriului și orientarea profesională, cu pregătirea pentru admiterea la liceu (ciclul de observare și orientare), aprofundarea repertoriului de concert (aprofundare) și pregătirea pentru admiterea la universitate și pentru concursuri (specializare).
 
 ## Documentele de lucru ale profesorului
 
@@ -134,9 +134,9 @@ Pe baza curriculumului oficial, profesorul elaborează propriile documente (vezi
 4. Cristea definește conceptele de curriculum, proiectare și competență în contextul reformei românești.
 5. Amândoi contribuie la terminologia folosită în documentele curriculare românești.
 
-> **Exemplu din practica la clasa de violoncel**
+> **Exemplu din practica la clasa de instrument**
 >
-> La începutul anului, profesorul citește programa de instrument principal pentru clasa elevului și selectează competențele specifice ale anului (de exemplu, folosirea pozițiilor intermediare și a schimbărilor de poziție, diferențierea loviturilor de arcuș detaché, legato, martelé, interpretarea în stil a unei lucrări baroce). Apoi alege, pentru fiecare competență, conținuturile potrivite elevului (game pe două octave, studii Dotzauer, o sonată de Vivaldi) și le distribuie pe semestre în planificarea calendaristică. Pentru elevii avansați, școala poate oferi un opțional de ansamblu de violoncele (CDEOȘ), cu programă proprie.
+> La începutul anului, profesorul citește programa de instrument principal pentru clasa elevului și selectează competențele specifice ale anului (de exemplu, stăpânirea unor elemente tehnice noi – schimbările de poziție la coarde, pasajele în octave la pian, staccato-ul dublu la suflători, agilitatea la canto – și interpretarea în stil a unei lucrări baroce). Apoi alege, pentru fiecare competență, conținuturile potrivite elevului (game, studii potrivite instrumentului, o sonată barocă) și le distribuie pe semestre în planificarea calendaristică. Pentru elevii avansați, școala poate oferi un opțional de muzică de cameră sau de ansamblu (CDEOȘ), cu programă proprie.
 
 > **De reținut**
 >
