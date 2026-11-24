@@ -1,0 +1,168 @@
+## Metodă, procedeu, mijloc: definiții
+
+- **Metoda de învățământ** este o **cale** (din grecescul _methodos_, „drum către”) prin care profesorul îi conduce pe elevi la însușirea cunoștințelor și la formarea deprinderilor și capacităților. Ea organizează activitatea comună a profesorului și a elevului.
+- **Procedeul didactic** este o componentă, o tehnică mai limitată, a unei metode (de exemplu, în cadrul metodei exercițiului: procedeul lucrului în ritmuri variate). Aceeași tehnică poate fi metodă într-o situație și procedeu în alta.
+- **Mijloacele de învățământ** sunt **resursele materiale** (obiecte, instrumente, aparate, materiale) care sprijină predarea și învățarea.
+- **Strategia didactică** combină metodele, procedeele, mijloacele și formele de organizare într-un plan de acțiune adaptat obiectivelor (vezi lecția III.3).
+
+**Metodologia didactică** (sistemul metodelor folosite) trebuie să fie variată, adaptată obiectivelor, conținutului, vârstei și nivelului elevului, și să pună elevul în situația de a învăța **activ**.
+
+## Clasificarea metodelor de învățământ
+
+Una dintre cele mai cunoscute clasificări aparține pedagogului român **Ioan Cerghit** (_Metode de învățământ_, lucrare din bibliografia programei), după sursa principală a învățării:
+
+### 1. Metode de comunicare
+
+Transmiterea și însușirea de cunoștințe prin:
+
+- comunicare **orală expozitivă**: povestirea, explicația, descrierea, prelegerea;
+- comunicare **orală conversativă (interogativă)**: conversația (euristică, catehetică), dezbaterea, problematizarea;
+- comunicare **scrisă**: lectura, lucrul cu manualul și cu partitura;
+- comunicare **interioară**: reflecția personală.
+### 2. Metode de explorare a realității
+
+- explorare **directă**: observarea sistematică, experimentul, studiul de caz;
+- explorare **indirectă**: **demonstrația** (cu obiecte, cu acțiuni, cu imagini, cu mijloace tehnice), **modelarea**.
+### 3. Metode bazate pe acțiune
+
+- acțiune **reală**: **exercițiul**, lucrările practice, proiectul;
+- acțiune **simulată (fictivă)**: jocul didactic, jocul de rol, simularea.
+
+Alte clasificări împart metodele în **tradiționale** (expunerea, conversația, demonstrația, exercițiul) și **moderne, activ-participative** (problematizarea, descoperirea, brainstormingul, studiul de caz, proiectul, metodele de învățare prin cooperare).
+
+## Metodele adecvate lecției de educație muzicală specializată
+
+### Demonstrația
+
+Este **metoda centrală** a lecției de instrument. Profesorul **cântă** pentru a oferi elevului **modelul sonor și gestual**: sunetul, frazarea, mișcarea arcușului, poziția mâinii. Forme: demonstrația integrală (profesorul cântă întreaga piesă, pentru imaginea de ansamblu), demonstrația pe fragmente, demonstrația comparativă (corect–greșit, pentru a evidenția o problemă), demonstrația cu mijloace tehnice (înregistrări, video).
+
+**Atenție**: demonstrația nu trebuie să ducă la imitație mecanică; după demonstrație, elevul trebuie să înțeleagă ce a auzit și să-și găsească propria cale.
+
+### Explicația
+
+Profesorul lămurește **cauzele și mecanismele**: de ce sună un pasaj neintonat (degetul nu este în poziție), cum se produce un anumit sunet (relația dintre viteza arcușului, greutate și punctul de contact). Explicația trebuie să fie scurtă, precisă, adaptată vârstei, însoțită adesea de **analogii** și **imagini** („arcușul trage sunetul ca pe o mătase”).
+
+### Conversația
+
+**Conversația euristică** conduce elevul, prin întrebări, să descopere singur răspunsul („ce s-a schimbat în sunet când ai apropiat arcușul de căluș?”; „unde crezi că e punctul culminant al frazei?”). Formează gândirea și autonomia. **Conversația de verificare** fixează cunoștințele (forma, stilul, termenii).
+
+### Exercițiul
+
+**Exercițiul** este repetarea conștientă a unei acțiuni pentru formarea deprinderilor. Este metoda principală a **studiului instrumental**. Tipuri: exerciții introductive, de bază, de consolidare, de autocontrol; exerciții tehnice (game, arpegii, studii), exerciții izolate (pentru o singură dificultate) și exerciții în context (în lucrarea propriu-zisă). Procedee: tempo lent, ritmuri variate, articulații variate, repetarea pe fragmente scurte, lanțuri de repetare (fragment + o notă în plus), lucrul pe mâini separate.
+
+### Problematizarea
+
+Profesorul creează o **situație-problemă**, în care elevul simte nevoia de a găsi o soluție: „Acest pasaj sună rupt. Găsește o digitație care să-l lege mai bine.” Elevul încearcă variante, compară și alege. Problematizarea formează gândirea critică și creativitatea.
+
+### Învățarea prin descoperire
+
+Elevul descoperă singur reguli sau soluții, prin explorare dirijată: de exemplu, descoperă diferența de sunet între cântatul aproape de căluș și aproape de tastieră, sau observă singur că frazele unei teme sunt simetrice.
+
+### Modelarea
+
+Folosirea unui **model** simplificat al realității: schema formei unei lucrări, desenul curbei dinamice a unei fraze, schema pozițiilor pe grif.
+
+### Audiția
+
+Ascultarea muzicii (în interpretarea profesorului, a colegilor sau înregistrată) are o funcție proprie (vezi lecția III.6).
+
+### Jocul didactic
+
+La vârstele mici, **jocul** face învățarea plăcută: jocuri de ritm, de recunoaștere a sunetelor, „ecoul” (profesorul cântă o formulă, elevul o repetă), povești asociate pieselor.
+
+### Observarea și autoevaluarea
+
+Elevul este învățat să-și **observe** propria cântare (în oglindă, pe înregistrare) și să o aprecieze critic.
+
+## Demonstrarea eficienței aplicării unei metode
+
+Programa cere demonstrarea **eficienței** metodei. Eficiența se arată prin **rezultatul** concret obținut cu elevul, de preferință într-un exemplu din practica personală, structurat astfel:
+
+1. **Situația** (problema): ce dificultate avea elevul.
+2. **Metoda aleasă** și motivul alegerii.
+3. **Modul de aplicare**, pe pași.
+4. **Rezultatul** observat (imediat și în timp).
+5. **Concluzia**: de ce metoda a fost potrivită.
+
+**Exemplu**: Un elev de clasa a VI-a are un sunet „zgâriat” în nuanța forte. Metoda: învățarea prin descoperire, combinată cu exercițiul. Aplicare: elevul cântă aceeași notă lungă cu arcușul în trei puncte de contact diferite și cu trei viteze diferite, ascultând atent; profesorul îl întreabă ce combinație dă cel mai frumos sunet forte. Elevul descoperă că, pentru forte, arcușul trebuie apropiat de căluș și mișcat mai lent, cu mai multă greutate, nu mai repede. Rezultat: sunetul se îmbunătățește în aceeași lecție, iar după două săptămâni elevul aplică singur principiul în piesă. Concluzie: elevul a înțeles relația dintre parametrii arcușului, nu doar a imitat un model.
+
+## Mijloacele de învățământ
+
+### Importanța mijloacelor
+
+Mijloacele de învățământ fac predarea **mai intuitivă**, mai rapidă și mai atractivă, oferă **feedback** obiectiv, permit **individualizarea** și pregătesc elevul pentru o viață muzicală în care tehnologia are un rol tot mai mare. Ele nu înlocuiesc însă profesorul și contactul direct cu muzica vie.
+
+### Clasificarea mijloacelor
+
+**După natura lor**:
+
+- **materiale tradiționale**: instrumentul (inclusiv instrumente de mărimi diferite: 1/4, 1/2, 3/4, 4/4), arcușul, partiturile, metodele și culegerile de studii, tabla cu portativ, planșe (schema pozițiilor, a corzilor);
+- **mijloace auxiliare**: pupitrul, scaunul de înălțime potrivită, stopper-ul (suportul pentru stachetă), sordina, oglinda;
+- **mijloace tehnice audio**: metronomul, acordorul (diapazonul), înregistrări audio, aparate de înregistrare;
+- **mijloace video**: înregistrări de concerte, cursuri de măiestrie, înregistrarea video a elevului;
+- **mijloace digitale și internet**: aplicații de metronom și acordaj, aplicații de antrenare a auzului, programe de notație muzicală (pentru scrierea digitațiilor sau a unor exerciții), biblioteci digitale de partituri cu drept liber, platforme de streaming, platforme de învățare la distanță;
+- **pianul și corepetitorul**, ca mijloc de lucru pentru repertoriul cu acompaniament.
+
+**După funcția lor**:
+
+- **mijloace informativ-demonstrative** (înregistrări, partituri, planșe, demonstrația profesorului);
+- **mijloace de exersare și formare a deprinderilor** (instrumentul, metronomul, acordorul, oglinda);
+- **mijloace de raționalizare a timpului** (aplicații, programe de notație);
+- **mijloace de evaluare** (înregistrarea audio-video, fișe și grile de evaluare).
+
+### Utilizarea corectă
+
+- Metronomul se folosește ca instrument de control și de creștere treptată a tempoului, dar nu permanent (elevul trebuie să-și formeze pulsația interioară).
+- Acordorul ajută la verificarea intonației, dar nu trebuie să înlocuiască auzul (intonația pe violoncel depinde de context: intonația expresivă, intervalele în acorduri).
+- Înregistrarea video a elevului este unul dintre cele mai eficiente mijloace de autoevaluare.
+- Audiția înregistrărilor se face cu sarcini precise, comparativ, nu ca imitație.
+
+## Reprezentanți și contribuțiile lor
+
+### Ioan Cerghit (1926–2015)
+
+1. Scrie _Metode de învățământ_ (bibliografia programei), lucrare de referință în pedagogia românească.
+2. Propune clasificarea metodelor după sursa învățării: comunicare, explorare, acțiune.
+3. Definește metoda, procedeul și relația dintre ele.
+4. Promovează metodele activ-participative.
+5. Tratează strategiile didactice ca sisteme de metode.
+
+### Jerome Bruner (1915–2016)
+
+1. Fundamentează **învățarea prin descoperire**.
+2. Susține rolul structurii disciplinei în învățare.
+3. Descrie reprezentarea acțională, iconică și simbolică, utilă pentru predarea instrumentului (gest – imagine – simbol).
+4. Promovează curriculumul în spirală.
+5. Influențează metodele active.
+
+### Émile Jaques-Dalcroze (1865–1950)
+
+1. Creează **euritmia** (gimnastica ritmică), educația muzicală prin mișcare corporală.
+2. Leagă ritmul muzical de mișcarea corpului.
+3. Dezvoltă solfegiul și improvizația ca parte a metodei.
+4. Influențează pedagogia muzicală și dansul modern.
+5. Metoda lui este folosită în educația muzicală timpurie.
+
+### Shinichi Suzuki (1898–1998)
+
+1. Creează **metoda Suzuki** (educația talentului), pornind de la modelul învățării limbii materne.
+2. Începe studiul instrumentului de la vârste foarte mici, cu implicarea părinților.
+3. Pune accent pe ascultare, imitație și repetiție înaintea citirii notelor.
+4. Folosește un repertoriu comun, gradat, pentru toți elevii (inclusiv la violoncel).
+5. Promovează învățarea în grup și atmosfera pozitivă.
+
+### Carl Orff și Zoltán Kodály
+
+1. Orff creează **Schulwerk**: educație muzicală prin vorbire ritmică, mișcare, cântec și instrumentar specific.
+2. Orff pune accent pe improvizație și creativitate.
+3. Kodály creează metoda bazată pe cântare corală și solmizație relativă.
+4. Kodály folosește cântecul popular ca material de bază.
+5. Metodele lor sunt folosite în educația muzicală de bază din multe țări.
+
+> **De reținut**
+>
+> - Metoda = cale de învățare; procedeul = tehnică în interiorul metodei; mijloacele = resurse materiale; strategia = combinația lor.
+> - Clasificarea lui Cerghit: metode de comunicare (expozitive, conversative, scrise, interioare), de explorare (directă: observare; indirectă: demonstrație, modelare), bazate pe acțiune (reală: exercițiu, proiect; simulată: joc, simulare).
+> - Metode specifice instrumentului: demonstrația (centrală), explicația, conversația euristică, exercițiul, problematizarea, descoperirea, modelarea, audiția, jocul didactic, autoevaluarea.
+> - Eficiența unei metode: situație – metodă – aplicare – rezultat – concluzie.
+> - Mijloace: tradiționale, auxiliare, audio, video, digitale, pianul; clasificare după natură și după funcție (informativ-demonstrative, de exersare, de raționalizare, de evaluare).

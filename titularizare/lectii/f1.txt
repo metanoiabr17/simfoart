@@ -1,0 +1,313 @@
+## Noțiuni de bază: forma muzicală
+
+**Forma muzicală** este modul în care este organizat discursul muzical în timp: felul în care ideile muzicale apar, se repetă, contrastează și se transformă de la începutul până la sfârșitul unei lucrări. Dacă melodia, ritmul și armonia sunt „materialul” muzicii, forma este **arhitectura** ei: ordinea, proporțiile și relațiile dintre părți.
+
+Termenul are două sensuri, pe care e bine să le distingem:
+
+- **forma unei lucrări anume** (felul concret în care este construită, de exemplu, _Lebăda_ de Saint-Saëns);
+- **forma-tip** (o schemă generală, consacrată de tradiție, pe care o urmează multe lucrări: forma de lied, rondoul, forma de sonată, fuga). Formele-tip nu sunt tipare rigide, ci modele istorice: fiecare compozitor mare le respectă și, în același timp, le modifică.
+
+### Principiile de construcție
+
+Orice formă, de la cântecul popular la simfonie, se sprijină pe câteva principii generale:
+
+- **Repetiția**: reluarea identică a unui material. Asigură unitatea și îi permite ascultătorului să recunoască și să memoreze ideile. Fără repetiție, muzica ar fi un șir de idei fără legătură.
+- **Contrastul**: apariția unui material nou, diferit ca melodie, tonalitate, ritm, tempo sau caracter. Aduce varietate și menține interesul. Fără contrast, muzica ar deveni monotonă.
+- **Variația**: reluarea unui material cu modificări, astfel încât să fie în același timp recognoscibil și nou. Este un compromis între repetiție și contrast.
+- **Dezvoltarea** (elaborarea): prelucrarea continuă a unui material prin fragmentare, secvențare, modulație și combinare. Este principiul cel mai „dinamic”, caracteristic formei de sonată.
+- **Revenirea** (repriza): întoarcerea, după un contrast, a materialului de la început. Dă formei senzația de echilibru și de încheiere.
+
+Formele-tip pot fi grupate după principiul care domină: forme bazate pe **repetiție și contrast** (lied, menuet, rondo), pe **variație** (tema cu variațiuni, passacaglia), pe **dezvoltare** (forma de sonată) și pe **imitație** (canonul, invențiunea, fuga).
+
+### Unitățile de construcție
+
+Pentru a înțelege formele mari, trebuie cunoscute unitățile mici din care sunt alcătuite. Ele se compară adesea cu unitățile limbajului: cuvântul, propoziția, fraza.
+
+- **Motivul** este cea mai mică unitate cu sens muzical, de obicei de 1–2 măsuri. Are un profil ritmic și melodic recognoscibil și poate fi repetat, transpus sau transformat. Exemplu celebru: cele patru sunete de la începutul Simfoniei a V-a de Beethoven (scurt–scurt–scurt–lung).
+- **Fraza** (numită și propoziție) este o unitate mai mare, alcătuită din două sau mai multe motive, care se încheie cu o **cadență**. În stilul clasic are de obicei 4 măsuri.
+- **Perioada** este alcătuită de regulă din **două fraze** în relație de **întrebare–răspuns**. Prima frază (antecedentul) se încheie cu o cadență suspensivă, de obicei pe dominantă, care „cere” continuarea. A doua frază (consecventul) se încheie cu o cadență conclusivă, pe tonică, care dă senzația de încheiere.
+
+Perioada are mai multe tipuri:
+
+- **perioada pătrată**, de 8 măsuri (4 + 4), tipică stilului clasic și cântecului popular;
+- **perioada nepătrată**, cu fraze de lungimi neobișnuite (3 + 3, 5 + 5) sau inegale;
+- **perioada cu fraze asemănătoare** (a doua frază începe ca prima și se încheie diferit) și **perioada cu fraze contrastante** (a doua frază aduce alt material);
+- **perioada nemodulantă**, care se încheie în tonalitatea de început, și **perioada modulantă**, care se încheie în altă tonalitate (de obicei la dominantă);
+- **perioada extinsă**, lungită prin repetarea cadenței, prin inserții sau printr-o mică codă;
+- **perioada dublă**, de 16 măsuri, alcătuită din două perioade legate (a doua încheiată conclusiv).
+
+Din perioade se construiesc **secțiunile**, iar din secțiuni formele mari.
+
+### Cadențele
+
+**Cadența** este formula melodico-armonică cu care se încheie o frază, o secțiune sau o lucrare. Ea funcționează ca un semn de punctuație:
+
+- **cadența autentică** (dominantă → tonică, V–I): încheiere fermă, ca un punct. Este **perfectă** când melodia ajunge pe tonică, iar acordurile sunt în poziție fundamentală, și **imperfectă** în celelalte cazuri;
+- **semicadența** (oprire pe dominantă): încheiere suspensivă, ca o virgulă sau un semn de întrebare;
+- **cadența plagală** (subdominantă → tonică, IV–I): încheiere liniștită, ca „Amin”-ul din muzica religioasă;
+- **cadența întreruptă** (dominantă → alt acord decât tonica, de obicei treapta a VI-a): creează surpriză și prelungește discursul.
+
+Recunoașterea cadențelor este primul pas în orice analiză: cadențele arată unde se termină frazele și secțiunile.
+
+### Notarea formelor
+
+Secțiunile mari se notează cu **litere mari** (A, B, C), iar subdiviziunile lor cu **litere mici** (a, b, c). Reluarea variată a unei secțiuni se notează cu apostrof (A', A'') sau cu indice (A₁, A₂). Semnele de repetiție se redau prin ‖: :‖. De exemplu, ‖: a :‖: b a' :‖ înseamnă: secțiunea a, repetată, urmată de secțiunile b și a', repetate împreună.
+
+## Forma de lied
+
+**Forma de lied** își ia numele de la cântec (în germană, _Lied_), pentru că este forma tipică a cântecului. Este cea mai simplă formă muzicală alcătuită din mai multe secțiuni și stă la baza unui număr imens de lucrări: cântece, dansuri, miniaturi instrumentale, mișcări lente, piese pentru începători.
+
+Forma de lied se clasifică după numărul secțiunilor (monopartită, bipartită, tripartită) și după complexitatea lor (simplă sau compusă).
+
+### Forma de lied monopartită
+
+Piesa este alcătuită dintr-o **singură perioadă** (simplă, dublă sau extinsă), notată A. Nu are contrast intern, ci doar relația de întrebare–răspuns dintre fraze. Exemple: multe cântece populare și colinde, piesele foarte scurte pentru copii, unele preludii. Un exemplu clasic este **Preludiul nr. 7 în La major** op. 28 de Chopin, o singură perioadă de 16 măsuri.
+
+### Forma de lied bipartită (A B)
+
+Forma bipartită este alcătuită din **două secțiuni**, de obicei repetate fiecare: ‖: A :‖: B :‖.
+
+**Planul tonal** este elementul cel mai important al formei bipartite baroce:
+
+- în **major**, secțiunea A pornește din tonică și modulează la **dominantă** (de exemplu Sol major → Re major);
+- în **minor**, secțiunea A modulează de obicei la **relativa majoră** (re minor → Fa major) sau la dominanta minoră;
+- secțiunea B pornește din noua tonalitate, trece adesea prin tonalități apropiate și **revine la tonalitatea de bază**.
+
+Secțiunea B are, de obicei, același material ca A (bipartiție „monotematică”), dar în ordine sau tonalitate diferită. Adesea B este mai lungă decât A.
+
+Există două variante:
+
+- **bipartita simplă** (A B), în care B nu readuce începutul lui A;
+- **bipartita cu repriză** (‖: A :‖: B A' :‖), în care, spre sfârșitul secțiunii a doua, revine începutul lui A în tonalitatea de bază. Această variantă este foarte importantă istoric: prin amplificarea ei s-a născut **forma de sonată**.
+
+Forma bipartită este forma aproape tuturor **dansurilor din suita barocă**: allemande, courante, sarabande, gigue, menuet, bourrée, gavotte. În **Suitele pentru violoncel solo** de Bach, toate dansurile sunt bipartite, cu repetiții. Doar preludiile au formă liberă.
+
+### Forma de lied tripartită (A B A)
+
+Forma tripartită este alcătuită din trei secțiuni: o idee principală (A), o secțiune contrastantă (B) și **revenirea** ideii principale (A sau A'). Revenirea îi dă formei senzația de **echilibru și rotunjime**: ascultătorul recunoaște materialul de la început și simte că piesa s-a încheiat.
+
+Fiecare secțiune are trăsături proprii:
+
+- **Secțiunea A** este de obicei o perioadă sau o mică formă de lied și stabilește tonalitatea și caracterul.
+- **Secțiunea B** (mijlocul) aduce **contrastul**: altă tonalitate (dominanta, relativa, omonima, subdominanta), alt material melodic, alt caracter, uneori alt tempo sau altă măsură. Mijlocul poate fi **contrastant** (material nou) sau **de dezvoltare** (prelucrează motive din A, cu modulații). Se încheie adesea pe dominantă, pregătind revenirea.
+- **Secțiunea A** de la sfârșit (**repriza**) poate fi **exactă**, **variată** (ornamentată, cu acompaniament schimbat), **prescurtată** sau **amplificată**, urmată eventual de o **codă**.
+
+Proporțiile sunt importante: într-o tripartită echilibrată, B nu este mult mai lung decât A, iar repriza nu este o simplă repetare mecanică.
+
+Forma tripartită este tipică:
+
+- **mișcărilor lente** din sonate, simfonii și concerte;
+- **pieselor de caracter romantice**: nocturne, romanțe fără cuvinte, impromptu-uri, piese lirice;
+- multor **piese pentru violoncel** din repertoriul școlar.
+
+Exemple din repertoriul de violoncel:
+
+- **Saint-Saëns, _Lebăda_**: melodia cantabilă (A), un mijloc cu modulații (B) și revenirea melodiei (A'), peste figurația continuă a pianului.
+- **Fauré, _Élégie_ op. 24**: o primă secțiune gravă, în do minor, un mijloc mai luminos care crește spre o culminație pasionată și revenirea temei inițiale, în forță, cu o încheiere stinsă.
+- **Schumann, _Visare_ (_Träumerei_)** din _Scene de copii_, cântată foarte des în transcripție pentru violoncel.
+
+### Formele compuse
+
+Când fiecare secțiune a unei forme de lied este ea însăși o formă de lied (de exemplu A = a b a, B = c d c), forma se numește **compusă**.
+
+- **Forma de lied tripartită compusă**, A (a b a) – B (c d c) – A (a b a), este forma menuetului cu trio, a scherzo-ului cu trio, a marșului cu trio și a multor nocturne și valsuri romantice.
+- **Forma de lied bipartită compusă** este mai rară.
+
+Diferența dintre o formă simplă și una compusă se vede din dimensiuni și din faptul că fiecare secțiune are o structură internă completă și se încheie cu o cadență conclusivă în tonalitatea ei.
+
+### Forma strofică
+
+Forma strofică este înrudită cu forma de lied. Aceeași muzică se repetă pentru fiecare strofă a textului: A A A... Este forma cântecului popular, a colindului, a imnului și a multor lieduri (despre tipurile de lied, vezi lecția despre genuri).
+
+## Menuetul
+
+### Origini
+
+**Menuetul** este un dans de origine franceză, cu rădăcini în dansurile populare din regiunea Poitou. Numele este legat de cuvântul francez _menu_ („mic”), adică pașii mici și eleganți ai dansatorilor. Menuetul are **măsura de 3/4**, un tempo moderat și un caracter elegant, ceremonios.
+
+A devenit dansul preferat al curții lui **Ludovic al XIV-lea**, iar **Jean-Baptiste Lully** l-a introdus în balete și opere. Timp de peste un secol, între circa 1650 și 1800, a fost cel mai popular dans de societate din Europa.
+
+### Menuetul în suita barocă
+
+În **suita barocă**, menuetul face parte din dansurile opționale, numite **galanterii**. Acestea se așază între sarabandă și gigă. De obicei apare în **pereche**: Menuetul I – Menuetul II – Menuetul I (da capo). Al doilea menuet este contrastant, adesea în **tonalitatea omonimă** (major ↔ minor) și cu o scriitură mai simplă.
+
+În **Suitele pentru violoncel solo** de Bach, galanteriile sunt:
+
+- **menuete** în Suitele I și II;
+- **bourrée**-uri în Suitele III și IV;
+- **gavote** în Suitele V și VI.
+
+În Suita I (Sol major), Menuetul I este în Sol major, iar Menuetul II în **sol minor**. În Suita a II-a (re minor), Menuetul I este în re minor, iar Menuetul II în **Re major**. Fiecare menuet are formă bipartită: prima secțiune modulează (în Suita I, spre Re major), a doua revine în tonalitatea de bază.
+
+### Menuetul în clasicism
+
+În **ciclul sonatic clasic** (simfonie, cvartet, sonată, divertisment), menuetul devine de obicei **a treia mișcare**, uneori a doua. El aduce o destindere între mișcarea lentă și final. Structura este:
+
+- **Menuetul** propriu-zis (A), de obicei în formă de lied **bipartită cu repriză**: ‖: a :‖: b a' :‖. Prima secțiune poate modula la dominantă; secțiunea b este adesea un mic episod de dezvoltare, iar a' readuce începutul în tonalitatea de bază.
+- **Trio-ul** (B), o secțiune contrastantă, cu aceeași structură internă (‖: c :‖: d c' :‖). Este de obicei mai liniștit, mai transparent, mai cantabil, uneori cu un caracter popular (ländler). Poate fi în aceeași tonalitate, la subdominantă, la dominantă sau în omonimă. Denumirea vine din practica barocă de a scrie al doilea menuet pentru numai trei instrumente (de exemplu două oboaie și un fagot), ca un contrast de timbru cu tutti-ul.
+- Reluarea **Menuetului** (A), indicată prin „Menuetto da capo”. Tradiția este ca reluarea să se cânte **fără repetiții** („da capo senza replica”).
+
+Schema completă: **A (a b a) – B (c d c) – A (a b a)**, adică o **formă de lied tripartită compusă**.
+
+Haydn și Mozart au scris sute de menuete. Haydn introduce umorul (accente pe timpi slabi, pauze neașteptate, fraze neregulate de 5 sau 7 măsuri) și grăbește tempoul spre Allegretto sau chiar Allegro. Mozart folosește menuetul și în serenade și divertismente (_Eine kleine Nachtmusik_).
+
+### Interpretarea menuetului
+
+Interpretul trebuie să păstreze caracterul de dans: primul timp ușor accentuat, timpii doi și trei mai ușori, un tempo care să permită „pasul” dansului, articulația clară. **Hemiola** (gruparea a două măsuri de 3/4 ca și cum ar fi trei măsuri de 2/4, mai ales înaintea cadențelor) este o trăsătură frecventă a menuetului baroc. Trebuie simțită și evidențiată.
+
+## Scherzo-ul
+
+### Termenul
+
+**Scherzo** înseamnă în italiană „glumă”. La început, termenul desemna piese vocale ușoare, de exemplu _Scherzi musicali_ de Monteverdi (1607). În muzica instrumentală, **Haydn** l-a folosit în **cvartetele op. 33** (1781), numite și „cvartetele rusești”, în care mișcările de tip menuet sunt intitulate „Scherzo” sau „Scherzando”.
+
+### Scherzo-ul la Beethoven
+
+**Beethoven** este cel care a impus scherzo-ul ca **înlocuitor al menuetului** în ciclul sonatic. Îl folosește încă din primele sonate pentru pian (op. 2 nr. 2 și nr. 3), apoi în simfonii, cvartete și sonate pentru violoncel.
+
+Caracteristicile scherzo-ului beethovenian sunt:
+
+- măsura de **3/4**, dar un **tempo mult mai rapid** decât al menuetului (Allegro vivace, Presto). Măsura se percepe ca un singur timp, iar măsurile se grupează câte patru sau câte trei (Beethoven notează uneori „ritmo di tre battute”, ca în Simfonia a IX-a);
+- **caracter jucăuș, umoristic, capricios sau dramatic**: accente neașteptate, sincope, contraste bruște de nuanță, pauze, intrări „false”;
+- structura rămâne cea a menuetului, **Scherzo – Trio – Scherzo**, dar secțiunile se amplifică și conțin adesea mici dezvoltări;
+- uneori trio-ul revine de două ori, rezultând schema **A B A B A** (Simfonia a VII-a; **Sonata pentru violoncel și pian op. 69**, a cărei a doua mișcare este un scherzo plin de sincope, cu trio repetat);
+- uneori scherzo-ul se leagă direct de final (Simfonia a V-a) sau trece pe locul al doilea în ciclu (Simfonia a IX-a, unde scherzo-ul conține și un fugato).
+
+Scherzo-ul nu este întotdeauna glumeț. Scherzo-ul Simfoniei a V-a, în do minor, este misterios și amenințător.
+
+### Scherzo-ul romantic
+
+În romantism, scherzo-ul capătă noi înfățișări:
+
+- **Mendelssohn** creează scherzo-ul „fantastic”, ușor și străveziu (_Visul unei nopți de vară_);
+- **Chopin** transformă scherzo-ul într-o **piesă independentă de mari dimensiuni** pentru pian (patru scherzo-uri: op. 20, 31, 39, 54), cu un caracter dramatic și virtuoz, departe de sensul de „glumă”;
+- **Bruckner** și **Mahler** scriu scherzo-uri monumentale, cu elemente de ländler.
+
+## Rondoul
+
+### Principiul
+
+**Rondoul** se bazează pe **revenirea periodică a unei teme principale**, numite **refren** (A), care alternează cu secțiuni contrastante, numite **cuplete** sau episoade (B, C, D...). Refrenul:
+
+- apare de **cel puțin trei ori**;
+- revine de obicei în **tonalitatea de bază**;
+- are un caracter clar, ușor de recunoscut, adesea vioi și dansant.
+
+Cupletele aduc tonalități, teme și caractere diferite. Principiul rondoului combină deci **repetiția** (refrenul) cu **contrastul** (cupletele).
+
+### Originea
+
+Numele vine de la **rondeau**, o formă poetică și muzicală medievală franceză, cu refren (Guillaume de Machaut a scris numeroase rondeau-uri în secolul al XIV-lea). Ideea de refren care revine se regăsește și în dansurile în cerc (hora, rondul), în care toți participanții reiau un refren comun.
+
+### Rondoul baroc francez (rondeau)
+
+Clavecinistii francezi (**François Couperin**, **Jean-Philippe Rameau**) au scris numeroase piese în formă de **rondeau**: un refren scurt, de obicei o perioadă de 8 măsuri, care revine **neschimbat** și alternează cu mai multe cuplete diferite, A B A C A D A... Cupletele sunt de obicei din același material sau din material înrudit și pot fi în tonalități apropiate. Exemple: _Les Barricades mystérieuses_ de Couperin; Rondeau-ul din Suita orchestrală nr. 2 în si minor de Bach; _Gavotte en rondeau_ din Partita a III-a în Mi major pentru vioară solo de Bach.
+
+### Rondoul clasic
+
+În clasicism, rondoul devine forma preferată pentru **finalurile** ciclurilor sonatice (sonate, concerte, simfonii, cvartete), datorită caracterului său vioi, luminos, adesea dansant, care încheie optimist lucrarea.
+
+Trăsăturile rondoului clasic:
+
+- refrenul este de obicei o formă de lied mică (bipartită sau tripartită), în tonalitatea de bază;
+- **cupletele** sunt mai dezvoltate și sunt în tonalități diferite: în major, primul cuplet este de obicei la **dominantă**, al doilea la **subdominantă**, în **omonima minoră** sau în **relativa minoră**; în minor, cupletele sunt de obicei la relativa majoră sau la subdominantă;
+- între cuplete și refren apar **tranziții** (retransmisii), adesea pe dominantă, care pregătesc revenirea refrenului;
+- refrenul poate reveni **variat** (ornamentat, cu alt acompaniament) sau **prescurtat**;
+- lucrarea se încheie adesea cu o **codă**.
+
+Tipurile cele mai frecvente sunt:
+
+- **rondoul cu două cuplete**: **A B A C A** (+ codă). Exemplu: _Für Elise_ de Beethoven, cu refrenul binecunoscut în la minor, un prim cuplet luminos în Fa și Do major și un al doilea cuplet dramatic, pe o pedală în bas;
+- **rondoul cu trei cuplete**: **A B A C A D A**;
+- **rondo-sonata**, descrisă mai jos.
+
+Exemple din repertoriul de violoncel: finalul **Concertului în Re major** de Haydn (Rondo. Allegro), cu un refren dansant în 6/8, potrivit pentru a explica elevului principiul formei; **Rondoul în sol minor op. 94** de Dvořák, pentru violoncel și orchestră (sau pian).
+
+### Rondo-sonata
+
+În finalurile lui Mozart și Beethoven apare o formă hibridă, **rondo-sonata**, care combină revenirea refrenului (rondo) cu planul tonal al formei de sonată:
+
+**A B A – C – A B A** (+ codă)
+
+Planul tonal arată relația cu forma de sonată:
+
+- **A** (refrenul) în tonalitatea de bază, ca tema I a expoziției;
+- **B** (primul cuplet) la **dominantă** (sau la relativa majoră, în minor), ca tema a II-a a expoziției;
+- **A** revine în tonalitatea de bază;
+- **C** este un cuplet central nou, într-o tonalitate depărtată, **sau** o secțiune de **dezvoltare** pe motivele refrenului; corespunde dezvoltării;
+- **A** revine în tonalitatea de bază (ca începutul reprizei);
+- **B** revine, de data aceasta în **tonalitatea de bază**, ca tema a II-a în repriza formei de sonată;
+- **A** final, adesea prescurtat sau inclus în codă.
+
+Exemple: finalul **Sonatei „Patetica”** op. 13 de Beethoven, finalul Concertului pentru vioară de Beethoven, multe finaluri ale concertelor pentru pian și pentru corn de Mozart.
+
+### Rondoul ca piesă independentă
+
+Rondoul apare și ca piesă de sine stătătoare: Mozart, Rondo în la minor K. 511; Beethoven, Rondo-urile op. 51 și _Furia pentru un ban pierdut_ op. 129; în romantism, numeroase rondouri de virtuozitate, inclusiv pentru violoncel.
+
+## Cum analizăm o formă: metodă practică
+
+Când analizezi o piesă (pentru proba scrisă sau la clasă, cu elevul), parcurge următorii pași:
+
+1. Ascultă sau citește lucrarea în întregime și notează **impresia generală**: caracter, tempo, momente de contrast, revenirile pe care le recunoști auditiv.
+2. Identifică **cadențele** importante. Ele delimitează frazele și secțiunile.
+3. Marchează **temele** și **revenirile** lor și notează-le cu litere (A, B, A').
+4. Stabilește **tonalitățile** fiecărei secțiuni și **planul tonal** al întregii piese.
+5. Observă **proporțiile** (numărul de măsuri al fiecărei secțiuni) și eventualele **introduceri, tranziții și code**.
+6. Scrie **schema** formei și precizează **denumirea** ei (lied tripartit simplu, menuet cu trio, rondo cu două cuplete etc.).
+7. Leagă forma de **caracter** și de **interpretare**: repriza unui menuet se cântă fără repetiții; refrenul unui rondo trebuie să-și păstreze caracterul la fiecare revenire; mijlocul unei forme tripartite cere o altă culoare sonoră; repriza nu este o simplă copie, ci un moment de împlinire.
+
+> **Exercițiu de analiză orală (pentru inspecție sau lecție)**
+>
+> Alege un menuet din Suita I de Bach. Arată elevului cele două secțiuni repetate ale Menuetului I, unde modulează prima secțiune (la Re major) și unde revine tonalitatea de bază. Compară apoi cu Menuetul II, în sol minor (omonima), și explică de ce, după Menuetul II, se reia Menuetul I: rezultă forma A – B – A, adică germenele menuetului clasic cu trio.
+
+## Reprezentanți și contribuțiile lor
+
+### François Couperin (1668–1733)
+
+1. Este maestrul **rondeau**-ului francez pentru clavecin.
+2. Scrie patru cărți de piese pentru clavecin, organizate în „ordres” (suite).
+3. Dă pieselor titluri poetice și descriptive.
+4. Scrie tratatul _L'art de toucher le clavecin_ (1716), despre digitație și ornamente.
+5. Codifică ornamentica franceză în tabele precise.
+6. Influențează forma și caracterul miniaturii instrumentale.
+
+### Joseph Haydn (1732–1809)
+
+1. Fixează **menuetul** ca a treia mișcare a simfoniei și a cvartetului.
+2. Introduce umorul și elementele populare în menuet.
+3. Folosește termenul **scherzo** în cvartetele op. 33.
+4. Scrie numeroase finaluri în formă de **rondo**, inclusiv în Concertul în Re major pentru violoncel.
+5. Dezvoltă formele hibride (rondo-sonata, variațiunile duble).
+
+### Wolfgang Amadeus Mozart (1756–1791)
+
+1. Perfecționează **rondo-sonata** în finalurile concertelor pentru pian.
+2. Scrie rondouri independente pentru pian (Rondo în la minor K. 511).
+3. Folosește menuetul în simfonii, divertismente și serenade (_Eine kleine Nachtmusik_).
+4. Echilibrează perfect proporțiile formelor de lied.
+5. Integrează rondoul în opera și concertul cu o mare varietate de caractere.
+
+### Ludwig van Beethoven (1770–1827)
+
+1. Impune **scherzo-ul** în locul menuetului.
+2. Extinde scherzo-ul cu două trio-uri (Simfonia a VII-a).
+3. Folosește rondo-sonata în finalurile sonatelor (Patetica) și concertelor.
+4. Transformă forma de lied tripartită în mișcări lente ample și profunde.
+5. Leagă mișcările prin tranziții (trecerea din scherzo în final în Simfonia a V-a).
+
+### Robert Schumann (1810–1856) și Frédéric Chopin (1810–1849)
+
+1. Schumann cultivă **forma de lied** în ciclurile de miniaturi (_Scene de copii_).
+2. Schumann folosește forma rondo extinsă în piese de caracter.
+3. Chopin transformă **scherzo-ul** în piesă independentă dramatică (4 scherzo-uri).
+4. Chopin folosește forma tripartită în nocturne, cu un B dramatic.
+5. Amândoi dau formelor mici un conținut poetic, romantic.
+
+> **De reținut**
+>
+> - Unitățile: motiv – frază – perioadă (de obicei 4 + 4 măsuri, întrebare – răspuns).
+> - Forma de lied: monopartită (A), bipartită (A B, tipică dansurilor baroce), tripartită (A B A, tipică mișcărilor lente și miniaturilor); compusă (fiecare secțiune e ea însăși formă de lied).
+> - Menuetul: dans în 3/4, moderat; schema A – Trio – A da capo (lied tripartit compus); a III-a mișcare a ciclului clasic.
+> - Scherzo-ul: impus de Beethoven; 3/4 rapid, caracter jucăuș sau dramatic; Scherzo – Trio – Scherzo; la Chopin piesă independentă.
+> - Rondoul: refren care revine între cuplete; rondeau-ul baroc (Couperin), rondoul clasic (finaluri), rondo-sonata A B A C A B A (B în tonalitatea de bază la revenire).

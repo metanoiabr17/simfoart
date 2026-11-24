@@ -1,0 +1,179 @@
+## Avangarda: context și idei
+
+După **al Doilea Război Mondial**, o nouă generație de compozitori consideră că limbajul muzical trebuie reconstruit de la zero. Războiul, Holocaustul și bomba atomică au discreditat tradiția; tinerii compozitori caută o muzică radical nouă, obiectivă, „curățată” de expresia romantică. În același timp, tehnologia (banda magnetică, generatoarele electronice, mai târziu computerul) oferă mijloace sonore noi.
+
+Un loc central de întâlnire au fost **Cursurile de vară pentru muzică nouă de la Darmstadt** (Germania), organizate din 1946, unde au predat sau au studiat Messiaen, Boulez, Stockhausen, Nono, Berio, Ligeti și mulți alții, inclusiv compozitori români. „Muzica nouă” (_Neue Musik_) devine numele generic al acestor căutări.
+
+**Orientările stilistice** principale ale avangardei pot fi grupate astfel:
+
+1. **serialismul integral** (constructivismul riguros);
+2. **muzica concretă și muzica electronică** (sunetul ca material, prelucrat cu mijloace tehnice);
+3. **aleatorismul** (hazardul, indeterminarea);
+4. **muzica stohastică** și alte **sisteme de sinteză** bazate pe matematică;
+5. **sonorismul**, **texturile** și **micropolifonia** (lucrul cu masele sonore și timbrul);
+6. ca reacție, **minimalismul** și noile direcții ale anilor '60–'70.
+
+## Olivier Messiaen (1908–1992): o punte
+
+Compozitor, organist (la biserica Sainte-Trinité din Paris, timp de peste șaizeci de ani) și profesor la Conservatorul din Paris (elevii săi au fost Boulez, Stockhausen, Xenakis), **Messiaen** este punctul de legătură dintre muzica interbelică și avangarda de după 1950. Credința catolică profundă, iubirea pentru natură și interesul pentru culturile extraeuropene definesc creația lui.
+
+Limbajul personal al lui Messiaen, descris de el în cartea _Tehnica limbajului meu muzical_ (1944), cuprinde:
+
+- **modurile cu transpoziție limitată**: scări care, transpuse pe un număr mic de trepte, reproduc aceleași sunete (de exemplu scara de tonuri întregi sau scara alternând ton–semiton), creând o sonoritate „suspendată”, fără tonică;
+- **ritmurile nonretrogradabile**: ritmuri simetrice care sună la fel citite de la început la sfârșit sau invers;
+- **valorile adăugate**: o durată scurtă adăugată unui ritm regulat, care îl face asimetric;
+- **ritmuri indiene** (_deçî-tâla_) și **cântecul păsărilor**, transcris cu precizie în pădure (_Catalogul păsărilor_ pentru pian);
+- **culoarea**: Messiaen avea percepție sinestezică, „vedea” acordurile în culori.
+
+Lucrări: **_Cvartetul pentru sfârșitul timpului_** (_Quatuor pour la fin du temps_, 1941), compus și interpretat pentru prima dată în **lagărul de prizonieri Stalag VIII-A de la Görlitz**, pentru instrumentele disponibile acolo: vioară, clarinet, **violoncel** și pian (mișcarea a cincea, _Laudă eternității lui Iisus_, este un lung solo lent de violoncel cu pian); simfonia **_Turangalîla_** (1948); lucrări pentru orgă; opera _Sfântul Francisc din Assisi_.
+
+Studiul pentru pian **_Mode de valeurs et d'intensités_** (1949) organizează pe lângă înălțimi și duratele, intensitățile și atacurile după scări fixe și a fost punctul de plecare al serialismului integral.
+
+## Serialismul integral (constructivismul)
+
+### Principiul
+
+**Serialismul integral** extinde tehnica dodecafonică a lui Schönberg și Webern (care organiza doar înălțimile sunetelor) la **toți parametrii sunetului**: înălțime, durată, intensitate, mod de atac, timbru, registru. Fiecare parametru este organizat printr-o serie, iar lucrarea rezultă din combinarea lor. Muzica devine o construcție riguroasă, aproape matematică, în care rolul alegerii subiective este redus.
+
+### Reprezentanți
+
+- **Pierre Boulez** (1925–2016), compozitor francez și mare dirijor: _Structures I_ pentru două piane (1952), exemplu de serialism integral strict; **_Le marteau sans maître_** (_Ciocanul fără stăpân_, 1955), pentru voce de alto și șase instrumente, pe poeme de René Char, unde rigoarea serială se combină cu o sonoritate rafinată (inspirată din instrumente extraeuropene); _Pli selon pli_. A fondat la Paris **IRCAM** (Institutul de cercetare și coordonare acustică/muzică, 1977).
+- **Karlheinz Stockhausen** (1928–2007), compozitor german: _Kreuzspiel_, _Gruppen_ pentru trei orchestre (1957), cu orchestre așezate în jurul publicului (spațializarea sunetului); pionier al muzicii electronice (vezi mai jos).
+- **Luigi Nono** (1924–1990), compozitor italian, care a legat serialismul de angajamentul politic și umanist: _Il canto sospeso_ (1956), pe scrisori ale luptătorilor din Rezistență condamnați la moarte.
+
+## Muzica concretă și muzica electronică
+
+### Muzica concretă
+
+În **1948**, inginerul și compozitorul francez **Pierre Schaeffer** (1910–1995), lucrând la radiodifuziunea franceză, a creat **muzica concretă**: compoziții realizate din **sunete înregistrate** (zgomote de tren, de obiecte, voci, sunete de instrumente), prelucrate prin tăiere, montaj, inversare, schimbarea vitezei, buclă (loop), suprapunere. Termenul „concret” arată că materialul sonor real precede compoziția, spre deosebire de muzica tradițională, „abstractă”, care pornește de la notație. Lucrări: _Studii de zgomote_ (1948, inclusiv _Studiul căilor ferate_), _Simfonie pentru un om singur_ (cu Pierre Henry, 1950).
+
+### Muzica electronică
+
+Aproape simultan, la studioul radioului din **Köln**, se dezvoltă **muzica electronică** propriu-zisă, în care sunetele sunt **generate electronic** (cu generatoare de sunete sinusoidale, filtre, modulatoare) și construite după principii seriale. Principalul reprezentant este **Stockhausen**: _Studie I_ și _Studie II_ (1953–1954) și **_Gesang der Jünglinge_** (_Cântecul tinerilor_, 1956), care combină vocea unui copil cu sunete electronice și le distribuie în spațiu prin mai multe difuzoare.
+
+Cele două direcții s-au contopit treptat în **muzica electroacustică**. Mai târziu au apărut sintetizatoarele și muzica asistată de computer.
+
+## Aleatorismul
+
+### Principiul
+
+**Aleatorismul** (de la latinescul _alea_, zar) introduce **hazardul** sau **libertatea interpretului** în compoziție sau în interpretare. El reprezintă, în parte, o reacție la rigoarea totală a serialismului. Există mai multe grade:
+
+- compoziția se realizează prin procedee de hazard (aruncarea zarurilor, a monedelor), dar partitura este fixă;
+- partitura lasă interpretului alegeri: ordinea secțiunilor (**formă mobilă** sau deschisă), durate, înălțimi aproximative;
+- partitura folosește **notație grafică**, desene pe care interpretul le traduce liber în sunete.
+
+### Reprezentanți
+
+- **John Cage** (1912–1992), compozitor american, cea mai radicală figură a aleatorismului, influențat de filozofia zen și de cartea chineză _I Ching_. A inventat **pianul preparat** (șuruburi, gume și alte obiecte puse între coardele pianului, care îl transformă într-un ansamblu de percuție: _Sonate și interludii_, 1946–1948). _Music of Changes_ (1951), compusă cu ajutorul _I Ching_. **_4′33″_** (1952): interpretul nu cântă nimic timp de patru minute și 33 de secunde; „muzica” este alcătuită din sunetele ambientale din sală. Lucrarea pune întrebarea fundamentală despre ce este muzica și rolul tăcerii.
+- În Europa, aleatorismul controlat apare la Boulez (Sonata a III-a pentru pian, cu formă deschisă), Stockhausen (_Klavierstück XI_, în care interpretul alege ordinea fragmentelor) și Witold Lutosławski (aleatorism controlat în texturile orchestrale).
+
+## Muzica stohastică și sistemele de sinteză
+
+### Iannis Xenakis (1922–2001)
+
+Grec născut în România (la Brăila), **Xenakis** a fost inginer și arhitect (a lucrat cu Le Corbusier) și compozitor autodidact, încurajat de Messiaen. El a criticat serialismul, observând că, în lucrările seriale dense, urechea percepe doar mase de sunete, nu serii individuale. A propus ca aceste **mase sonore** să fie organizate cu ajutorul **teoriei probabilităților** și al **statisticii**: sunetele individuale sunt imprevizibile, dar comportamentul global al masei (densitate, registru, mișcare) este controlat. Această muzică se numește **stohastică** (de la grecescul _stochos_, țintă, presupunere).
+
+- **_Metastaseis_** (1953–1954), pentru 61 de instrumente, fiecare instrument de coarde cântând o partidă proprie: glissando-uri masive care formează suprafețe sonore curbe, inspirate din aceleași calcule ca și forma Pavilionului Philips proiectat de el pentru Expoziția Universală de la Bruxelles (1958).
+- _Pithoprakta_, _Achorripsis_; mai târziu, programe pe computer pentru compoziție; lucrări pentru instrumente solo foarte dificile (pentru violoncel solo: _Nomos alpha_, _Kottos_).
+
+### Alte sisteme de sinteză
+
+Termenul de **sisteme muzicale de sinteză** se referă la limbajele elaborate de unii compozitori prin combinarea mai multor surse: moduri, serii, principii matematice, elemente extraeuropene sau folclorice. Messiaen este un exemplu, la fel ca, în muzica românească, teoria modurilor a lui Anatol Vieru, heterofonia lui Ștefan Niculescu sau gândirea algoritmică a lui Aurel Stroe (vezi lecția I.B.4).
+
+## Sonorismul, texturile și micropolifonia
+
+În anii '60, mai mulți compozitori renunță la melodie și armonie în sens tradițional și compun cu **texturi**, **benzi** și **mase sonore**, explorând timbrul și noi tehnici de cântat la instrumente:
+
+- **Krzysztof Penderecki** (1933–2020), polonez: **_Trenodie pentru victimele de la Hiroshima_** (1960), pentru 52 de instrumente de coarde, cu clustere (benzi de sunete apropiate cântate simultan), glissando-uri, sunete cât mai înalte posibil, lovituri pe corpul instrumentului, arcuș dincolo de căluș. Curentul se numește **sonorism**. Mai târziu, Penderecki revine la un stil neoromantic (Concertul nr. 2 pentru violoncel).
+- **György Ligeti** (1923–2006), compozitor de origine maghiară, născut la Târnăveni (Dicsőszentmárton), în Transilvania: **micropolifonia**, adică o țesătură de foarte multe linii canonice atât de dense încât urechea nu le mai distinge individual, ci percepe o textură care se transformă lent (_Atmosphères_, 1961; _Lux aeterna_; _Requiem_; muzica a fost folosită în filmul _2001: Odiseea spațială_). Mai târziu: _Le Grand Macabre_, _Studiile pentru pian_, Concertul pentru violoncel.
+- **Luciano Berio** (1925–2003), italian: seria de 14 **_Sequenze_** pentru instrumente solo, care explorează toate posibilitățile tehnice și expresive ale unui instrument (**_Sequenza XIV_** pentru violoncel, 2002), _Sinfonia_ (1968), cu colaje de citate.
+
+## Minimalismul
+
+În anii '60, în Statele Unite apare **minimalismul** (muzica repetitivă), ca reacție la complexitatea avangardei europene: material muzical redus, **repetiție** de motive scurte, **pulsație** constantă, armonie consonantă, schimbări lente și treptate (procese). Reprezentanți: **La Monte Young**, **Terry Riley** (_In C_, 1964), **Steve Reich** (decalajul treptat al unor bucle identice, _phasing_: _Piano Phase_; _Music for 18 Musicians_), **Philip Glass** (opera _Einstein on the Beach_). În Europa, o direcție înrudită, de inspirație religioasă, este reprezentată de **Arvo Pärt** (stilul _tintinnabuli_: _Fratres_, _Spiegel im Spiegel_, ambele cu versiuni pentru violoncel).
+
+## Reprezentanți și contribuțiile lor
+
+### Olivier Messiaen (1908–1992)
+
+1. Creează **modurile cu transpoziție limitată**.
+2. Folosește **ritmurile nonretrogradabile** și valorile adăugate.
+3. Transcrie și folosește **cântecul păsărilor**.
+4. Deschide serialismul integral prin _Mode de valeurs et d'intensités_ (1949).
+5. Scrie _Cvartetul pentru sfârșitul timpului_ (1941) și simfonia _Turangalîla_.
+6. Formează, ca profesor, generația avangardei: Boulez, Stockhausen, Xenakis.
+
+### Pierre Boulez (1925–2016)
+
+1. Este un teoretician și practician al **serialismului integral** (_Structures I_).
+2. Scrie _Le marteau sans maître_ (1955).
+3. Folosește forma deschisă (Sonata a III-a pentru pian).
+4. Fondează **IRCAM** la Paris (1977).
+5. Este un mare dirijor al muzicii secolului XX.
+
+### Karlheinz Stockhausen (1928–2007)
+
+1. Este pionierul **muzicii electronice** (studioul din Köln).
+2. Scrie _Gesang der Jünglinge_ (1956), îmbinând vocea cu sunete electronice.
+3. Explorează **spațializarea** sunetului (_Gruppen_ pentru trei orchestre).
+4. Folosește forma mobilă (_Klavierstück XI_).
+5. Dezvoltă serialismul la toți parametrii sunetului.
+
+### Pierre Schaeffer (1910–1995)
+
+1. Creează **muzica concretă** (1948).
+2. Folosește sunete înregistrate, prelucrate prin montaj, buclă, inversare.
+3. Scrie _Studii de zgomote_ și, cu Pierre Henry, _Simfonie pentru un om singur_.
+4. Fondează un studio de cercetare la radioul francez.
+5. Elaborează o teorie a obiectelor sonore.
+
+### John Cage (1912–1992)
+
+1. Este principalul reprezentant al **aleatorismului**.
+2. Inventează **pianul preparat**.
+3. Compune folosind procedee de hazard (_I Ching_, _Music of Changes_).
+4. Scrie _4′33″_ (1952), care pune problema tăcerii și a sunetelor ambientale.
+5. Influențează arta conceptuală și happening-ul.
+
+### Iannis Xenakis (1922–2001)
+
+1. Creează **muzica stohastică**, bazată pe teoria probabilităților.
+2. Scrie _Metastaseis_ (1954), cu glissando-uri masive ale coardelor.
+3. Leagă arhitectura de muzică (Pavilionul Philips, 1958).
+4. Folosește computerul în compoziție.
+5. Scrie lucrări foarte dificile pentru violoncel solo (_Nomos alpha_, _Kottos_).
+
+### Krzysztof Penderecki (1933–2020) și György Ligeti (1923–2006)
+
+1. Penderecki dezvoltă **sonorismul** (_Trenodie pentru victimele de la Hiroshima_, 1960).
+2. Penderecki introduce noi tehnici de cântat la coarde și notație grafică.
+3. Ligeti creează **micropolifonia** (_Atmosphères_, 1961).
+4. Ligeti lucrează cu texturi care se transformă lent.
+5. Ligeti scrie Concertul pentru violoncel și _Studiile pentru pian_.
+
+### Luciano Berio (1925–2003) și Luigi Nono (1924–1990)
+
+1. Berio scrie seria de 14 _Sequenze_ pentru instrumente solo (_Sequenza XIV_ pentru violoncel).
+2. Berio folosește colajul de citate (_Sinfonia_, 1968).
+3. Nono leagă serialismul de angajamentul politic și umanist (_Il canto sospeso_).
+4. Nono lucrează cu electronica în timp real.
+5. Amândoi sunt figuri centrale ale avangardei italiene.
+
+### Steve Reich și Philip Glass (minimalismul)
+
+1. Reich folosește decalajul treptat al unor bucle identice (_phasing_).
+2. Reich scrie _Music for 18 Musicians_.
+3. Glass scrie opera _Einstein on the Beach_.
+4. Promovează pulsația constantă, repetiția și armonia consonantă.
+5. Apropie muzica nouă de un public larg.
+
+> **De reținut**
+>
+> - După 1945, avangarda caută un limbaj complet nou; centru: cursurile de la Darmstadt.
+> - Messiaen: moduri cu transpoziție limitată, ritmuri nonretrogradabile, cântecul păsărilor; _Cvartetul pentru sfârșitul timpului_ (1941, cu violoncel); _Mode de valeurs et d'intensités_ (1949) deschide serialismul integral.
+> - Serialismul integral (constructivism): Boulez (_Le marteau sans maître_), Stockhausen, Nono.
+> - Muzica concretă: Pierre Schaeffer (1948). Muzica electronică: Stockhausen (_Gesang der Jünglinge_, 1956).
+> - Aleatorismul: John Cage (pianul preparat, _4′33″_ 1952), forma deschisă, notația grafică; aleatorism controlat la Lutosławski.
+> - Muzica stohastică: Xenakis (_Metastaseis_, 1954), probabilități și statistică aplicate maselor sonore.
+> - Sonorism și micropolifonie: Penderecki (_Trenodie_, 1960), Ligeti (_Atmosphères_). Berio: _Sequenze_. Minimalism: Riley, Reich, Glass; Arvo Pärt.

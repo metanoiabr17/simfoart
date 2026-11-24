@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2C6953">
+<meta name="description" content="Caiet de studiu pentru titularizare — Educație muzicală specializată (violoncel): lecții, flashcards, teste.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Titularizare">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,-apple-system,"Segoe UI",sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Caiet de titularizare</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: caiet de studiu — antet lipicios cu trei file (Programa · Flashcards · Test), conținut pe o coloană de lectură */
+:root{
+  --bg:#EEF1EC; --surface:#FAFBF8; --ink:#1A2320; --muted:#5A6660; --line:#D3D9D1;
+  --accent:#2C6953; --accent-soft:#DCEAE3; --on-accent:#FFFFFF;
+  --rosin:#9A6A1C; --rosin-bg:#F4EAD6;
+  --good:#2B7549; --good-bg:#E1F0E6; --bad:#AC3D35; --bad-bg:#F6E2DF;
+  --f-display:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-text:"Literata",Georgia,"Times New Roman",serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121614; --surface:#1A201D; --ink:#E4E9E3; --muted:#9AA69F; --line:#2B3430;
+  --accent:#72B79A; --accent-soft:#213A30; --on-accent:#0E1A15;
+  --rosin:#DDAA52; --rosin-bg:#2E2617;
+  --good:#6CC08D; --good-bg:#1C3326; --bad:#E58479; --bad-bg:#3A2220; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121614; --surface:#1A201D; --ink:#E4E9E3; --muted:#9AA69F; --line:#2B3430;
+  --accent:#72B79A; --accent-soft:#213A30; --on-accent:#0E1A15;
+  --rosin:#DDAA52; --rosin-bg:#2E2617;
+  --good:#6CC08D; --good-bg:#1C3326; --bad:#E58479; --bad-bg:#3A2220; color-scheme:dark}
+
+body{background:var(--bg);color:var(--ink);font-family:var(--f-display);font-size:15px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:12px}
+.brand{font-weight:700;font-size:17px;letter-spacing:-.01em}
+.brand small{display:block;font-weight:400;font-size:12px;color:var(--muted);letter-spacing:0}
+nav{display:flex;gap:4px;background:var(--bg);padding:3px;border-radius:10px}
+nav button{font:inherit;font-size:14px;font-weight:500;border:0;background:transparent;color:var(--muted);padding:7px 12px;border-radius:8px;cursor:pointer}
+nav button[aria-current="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+main{padding-block:24px 64px}
+button{font-family:inherit}
+button:focus-visible,select:focus-visible,.row:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+h1,h2,h3{text-wrap:balance;margin:0}
+h1{font-size:clamp(24px,5vw,32px);line-height:1.15;letter-spacing:-.02em;font-weight:700}
+h2{font-size:19px;letter-spacing:-.01em}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--rosin)}
+.muted{color:var(--muted)}
+.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+
+.summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-block:18px 28px}
+.summary div{background:var(--surface);padding:14px}
+.summary b{display:block;font-family:var(--f-mono);font-size:20px;font-weight:500}
+.summary span{font-size:12.5px;color:var(--muted)}
+@media (max-width:440px){.summary{grid-template-columns:1fr}}
+
+.domain{margin-bottom:30px}
+.domain-head{display:flex;align-items:baseline;gap:10px;margin-bottom:6px}
+.domain-head .rn{font-family:var(--f-mono);color:var(--accent);font-size:14px}
+.sub{font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:14px 0 4px}
+.list{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center;padding:11px 4px;border-bottom:1px solid var(--line);cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;width:100%;text-align:left;color:inherit;font:inherit}
+.row:hover{background:var(--accent-soft)}
+.row .code{font-family:var(--f-mono);font-size:12.5px;color:var(--muted)}
+.row .t{min-width:0}
+.meter{display:flex;gap:3px;align-items:center}
+.meter i{width:7px;height:7px;border-radius:2px;background:var(--line)}
+.meter i.on{background:var(--accent)}
+.pill{font-size:11.5px;padding:2px 8px;border-radius:99px;background:var(--line);color:var(--muted);white-space:nowrap}
+.pill.read{background:var(--accent-soft);color:var(--accent)}
+.right{display:flex;gap:10px;align-items:center}
+
+.back{border:0;background:none;color:var(--accent);font-size:14px;cursor:pointer;padding:0;margin-bottom:14px}
+.notes{font-family:var(--f-text);font-size:16px;line-height:1.65;max-width:65ch}
+.notes ul{padding-left:1.1em;margin:16px 0}
+.notes li{margin-bottom:9px}
+.notes li::marker{color:var(--accent)}
+.box{border-radius:10px;padding:14px 16px;margin:20px 0;max-width:65ch}
+.box h3{font-family:var(--f-display);font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.box.cello{background:var(--rosin-bg)} .box.cello h3{color:var(--rosin)}
+.box.plan{background:var(--accent-soft)} .box.plan h3{color:var(--accent)}
+.box ol,.box ul{margin:0;padding-left:1.2em;font-family:var(--f-text);font-size:15px}
+.box li{margin-bottom:5px}
+
+.section-title{margin:34px 0 12px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.q{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:12px}
+.q p{margin:0 0 12px;font-weight:500}
+.opts{display:grid;gap:7px}
+.opt{text-align:left;font:inherit;font-size:14.5px;padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt:disabled{cursor:default}
+.opt.ok{background:var(--good-bg);border-color:var(--good);color:var(--ink)}
+.opt.no{background:var(--bad-bg);border-color:var(--bad);color:var(--ink)}
+.expl{margin-top:10px;font-family:var(--f-text);font-size:14.5px;color:var(--muted)}
+.expl b{color:var(--ink);font-family:var(--f-display)}
+
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.btn{font:inherit;font-weight:500;font-size:14.5px;padding:10px 16px;border-radius:9px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn.good{background:var(--good-bg);border-color:var(--good);color:var(--ink)}
+.btn.bad{background:var(--bad-bg);border-color:var(--bad);color:var(--ink)}
+
+.setup{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;gap:14px;margin-top:18px}
+.setup label{display:grid;gap:6px;font-size:13.5px;color:var(--muted)}
+select{font:inherit;font-size:15px;padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:28px 22px;min-height:220px;display:flex;flex-direction:column;justify-content:center;gap:16px;margin-top:16px}
+.card .front{font-size:19px;font-weight:500;line-height:1.35;text-wrap:balance}
+.card .back-side{font-family:var(--f-text);font-size:16px;line-height:1.6;border-top:1px dashed var(--line);padding-top:16px}
+.progress{height:4px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:12px}
+.progress i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.hint{font-size:12.5px;color:var(--muted)}
+.result{font-family:var(--f-mono);font-size:42px;font-weight:500}
+.wrong-list{list-style:none;padding:0;margin:16px 0;display:grid;gap:8px}
+.wrong-list li{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14px}
+details.works{margin:.2em 0 1.6em;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-family:var(--f-display);font-size:.9em}
+details.works>summary{cursor:pointer;padding:10px 14px;font-weight:600;color:var(--accent);list-style:none;display:flex;justify-content:space-between;gap:10px}
+details.works>summary::-webkit-details-marker{display:none}
+details.works>summary::after{content:"+";font-family:var(--f-mono);color:var(--muted)}
+details.works[open]>summary::after{content:"−"}
+details.works[open]>summary{border-bottom:1px solid var(--line)}
+.wl{list-style:none;margin:0;padding:4px 14px 10px;counter-reset:w}
+.wl li{padding:9px 0;border-bottom:1px dashed var(--line);counter-increment:w;margin:0}
+.wl li:last-child{border-bottom:0}
+.wl b{font-weight:600;color:var(--ink)}
+.wl b::before{content:counter(w) ". ";font-family:var(--f-mono);font-weight:500;color:var(--muted);font-size:.85em}
+.wl .yr{font-family:var(--f-mono);font-size:.82em;color:var(--rosin);margin-left:4px;white-space:nowrap}
+.wl dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;margin:6px 0 0;font-size:.92em}
+.wl dt{color:var(--muted);font-size:.85em;text-transform:uppercase;letter-spacing:.05em;padding-top:1px}
+.wl dd{margin:0;min-width:0}
+.wnote{margin:0;padding:10px 14px 12px;color:var(--muted);font-size:.88em;font-family:var(--f-text)}
+.csearch{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 8px}
+.csearch input{flex:1 1 220px;min-width:0;font:inherit;font-size:15px;padding:9px 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.cgroup{margin:22px 0 6px;font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.comp>summary{color:var(--ink)}
+.comp>summary .yrs{font-family:var(--f-mono);font-weight:400;color:var(--muted);font-size:.85em;margin-left:6px}
+.clinks{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 12px}
+.clinks button{font:inherit;font-size:12.5px;border:1px solid var(--line);background:var(--bg);color:var(--accent);border-radius:99px;padding:3px 10px;cursor:pointer}
+.link{border:0;background:none;color:var(--accent);cursor:pointer;padding:0;font:inherit;font-size:13.5px;text-decoration:underline}
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin:18px 0 4px;overflow-x:auto}
+.tabs button{font:inherit;font-size:14px;font-weight:500;border:0;background:none;color:var(--muted);padding:9px 12px;border-bottom:2px solid transparent;cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.lesson-tools{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 10px}
+.fs{display:flex;gap:4px}
+.fs button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:7px;padding:4px 10px;cursor:pointer}
+.toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:6px 0 26px;max-width:66ch}
+.toc h3{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:8px}
+.toc ol{margin:0;padding-left:1.4em;display:grid;gap:2px}
+.toc li::marker{color:var(--muted);font-family:var(--f-mono);font-size:12px}
+.toc button{border:0;background:none;color:var(--accent);font:inherit;font-size:14.5px;cursor:pointer;text-align:left;padding:3px 0}
+.lesson{font-family:var(--f-text);font-size:var(--read,17px);line-height:1.72;max-width:66ch}
+.lesson h2{font-family:var(--f-display);font-size:1.32em;line-height:1.25;margin:2.1em 0 .6em;scroll-margin-top:120px;letter-spacing:-.01em}
+.lesson h2:first-child{margin-top:.4em}
+.lesson h3{font-family:var(--f-display);font-size:1.07em;margin:1.7em 0 .45em}
+.lesson h4{font-family:var(--f-display);font-size:1em;font-weight:600;color:var(--muted);margin:1.3em 0 .35em}
+.lesson p{margin:0 0 1em}
+.lesson ul,.lesson ol{padding-left:1.25em;margin:0 0 1.1em}
+.lesson li{margin-bottom:.45em}
+.lesson li::marker{color:var(--accent)}
+.lesson strong{font-weight:600}
+.callout{background:var(--rosin-bg);border-radius:10px;padding:14px 18px;margin:1.5em 0;font-size:.95em}
+.callout > :last-child{margin-bottom:0}
+.callout li::marker{color:var(--rosin)}
+.loading{color:var(--muted);font-family:var(--f-text);padding:30px 0}
+.continue{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--accent-soft);border-radius:12px;padding:14px 16px;margin:4px 0 26px}
+.continue div{min-width:0}
+.continue small{display:block;color:var(--muted);font-size:12.5px}
+.lesson-end{border-top:1px solid var(--line);margin-top:34px;padding-top:6px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+
+<header>
+  <div class="wrap bar">
+    <div class="brand">Caiet de titularizare<small>Educație muzicală specializată · Anexa 31, 2026</small></div>
+    <nav id="nav">
+      <button data-go="home">Programa</button>
+      <button data-go="cards">Flashcards</button>
+      <button data-go="test">Test</button>
+      <button data-go="comp">Compozitori</button>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="app"></main>
+
+<script>
+const DOM = {I:"Istoria muzicii universale și românești", II:"Forme și genuri muzicale", III:"Didactica specialității"};
+const SEC = {A:"A. Istoria muzicii universale", B:"B. Istoria muzicii românești"};
+
+/* t: titlu, pts: idei-cheie, cello: legătura cu violoncelul, plan: schelet de răspuns, fc: [întrebare, răspuns], qz: [întrebare, [variante], index corect, explicație] */
+const T = [
+{id:"u1",d:"I",s:"A",n:"1",t:"Renașterea muzicală",
+pts:["Aprox. 1400–1600. Estetica umanistă: textul devine centrul expresiei, muzica urmărește sensul cuvântului.",
+"Polifonia vocală a cappella atinge apogeul; procedeul de bază este imitația între voci, cu voci egale ca importanță.",
+"Școala franco-flamandă: Guillaume Dufay, Johannes Ockeghem, Josquin des Prez, Orlando di Lasso. Școala romană: Giovanni Pierluigi da Palestrina.",
+"Missa pe ordinariu: Kyrie, Gloria, Credo, Sanctus–Benedictus, Agnus Dei; adesea pe cantus firmus sau prin parodie. Palestrina (Missa Papae Marcelli) e legat de Conciliul Tridentin și de inteligibilitatea textului.",
+"Motetul: lucrare polifonică pe text latin religios. Madrigalul: text profan italian, „madrigalisme” (pictura sonoră a cuvintelor) — Arcadelt, Marenzio, Gesualdo, Monteverdi.",
+"Chansonul francez (Clément Janequin – piese descriptive), liedul polifonic german (Heinrich Isaac, Ludwig Senfl); Reforma lui Luther aduce coralul protestant.",
+"1501: Ottaviano Petrucci tipărește la Veneția Odhecaton, prima culegere de muzică polifonică tipărită cu caractere mobile."],
+fc:[["Care sunt părțile ordinariului missei?","Kyrie, Gloria, Credo, Sanctus (cu Benedictus) și Agnus Dei."],["Ce sunt madrigalismele?","Procedee de pictură sonoră în madrigal: muzica ilustrează sensul cuvintelor (urcare, suspin, moarte etc.)."],["Ce procedeu definește polifonia renascentistă?","Imitația — reluarea succesivă a aceluiași motiv de către voci egale ca importanță."]],
+qz:[["Cine a tipărit Odhecaton (1501), prima culegere polifonică tipărită?",["Ottaviano Petrucci","Josquin des Prez","Pierre Attaingnant","Orlando di Lasso"],0,"Petrucci, la Veneția, cu tipar cu caractere mobile."],
+["Ce gen renascentist folosește text profan italian?",["Motetul","Madrigalul","Missa","Coralul"],1,"Madrigalul e gen profan italian; motetul și missa sunt religioase."],
+["Compozitorul asociat cu Conciliul Tridentin și Missa Papae Marcelli:",["Dufay","Monteverdi","Palestrina","Janequin"],2,"Palestrina devine modelul polifoniei clare, cu text inteligibil, cerută de Contrareformă."]]},
+
+{id:"u2",d:"I",s:"A",n:"2",t:"Barocul. Johann Sebastian Bach",
+pts:["Aprox. 1600–1750. Basul continuu (basso continuo) și monodia acompaniată, născute în cercul Cameratei florentine; se impune sistemul tonal major–minor.",
+"Principiul contrastului: stile concertato, solo–tutti, forte–piano în trepte (dinamică terasată).",
+"Genuri: opera, oratoriul, cantata, pasiunea; concerto grosso (Corelli), concertul solistic, suita, sonata da chiesa și da camera, fuga, toccata.",
+"Antonio Vivaldi: fixează concertul solistic în trei părți (repede–lent–repede), ritornelul orchestral; Anotimpurile (op. 8).",
+"Jean-Philippe Rameau: Tratatul de armonie (1722), fundamentarea teoretică a armoniei funcționale; opere și tragédies lyriques.",
+"Georg Friedrich Händel: opere italiene la Londra, oratorii (Mesia, 1742), Water Music.",
+"J. S. Bach: sinteza barocului. Clavecinul bine temperat (2 volume, 24 de preludii și fugi în toate tonalitățile), Arta fugii, Ofranda muzicală, Pasiunile după Ioan și Matei, Missa în si minor, Concertele brandenburgice.",
+"Acordajul temperat face posibilă cântarea și modularea în toate cele 24 de tonalități — demonstrată de Clavecinul bine temperat."],
+cello:["Bach: 6 Suite pentru violoncel solo, BWV 1007–1012 (perioada Köthen): preludiu + allemande, courante, sarabande, galanterii, gigue.","Vivaldi: circa 27 de concerte și 9 sonate pentru violoncel — repertoriu de bază la gimnaziu și liceu."],
+fc:[["Ce este basul continuu?","Linia de bas cântată continuu (violoncel, viola da gamba, fagot) plus realizarea armoniei la clavecin/orgă după cifraj."],["Ce conține Clavecinul bine temperat?","Două volume a câte 24 de preludii și fugi, în toate tonalitățile majore și minore."],["Structura concertului vivaldian?","Trei părți: repede–lent–repede; părțile extreme pe principiul ritornelului (tutti alternând cu episoade solistice)."]],
+qz:[["Cine a scris Tratatul de armonie (1722)?",["J. S. Bach","Rameau","Händel","Corelli"],1,"Jean-Philippe Rameau a teoretizat armonia funcțională."],
+["Suitele pentru violoncel solo de Bach sunt catalogate ca:",["BWV 1001–1006","BWV 1007–1012","BWV 1046–1051","BWV 846–893"],1,"BWV 1001–1006 sunt pentru vioară solo; 1046–1051 sunt Brandenburgicele."],
+["Oratoriul Mesia (1742) aparține lui:",["Bach","Vivaldi","Händel","Telemann"],2,"Händel, compozitor german stabilit la Londra."]]},
+
+{id:"u3",d:"I",s:"A",n:"3",t:"Spectacolul vocal-dramatic în secolul al XVIII-lea",
+pts:["Opera seria: subiecte mitologice sau istorice, libretele lui Metastasio, alternanța recitativ secco – arie da capo, virtuozitatea cântăreților (castrații).",
+"Opera buffa se naște din intermezzi comice: Pergolesi, La serva padrona (1733). Personaje din viața de zi cu zi, ansambluri, finaluri ample.",
+"Paris 1752: „Querelle des Bouffons” — disputa dintre adepții operei italiene comice și ai tragediei lirice franceze.",
+"Reforma lui Gluck: Orfeo ed Euridice (1762), prefața la Alceste (1767) — muzica slujește drama, renunțarea la excesele virtuozității.",
+"Forme lirico-dramatice naționale: ballad opera engleză (Opera cerșetorilor, 1728), opéra-comique francez, Singspiel german (Mozart: Răpirea din Serai, Flautul fermecat).",
+"Mozart sintetizează genurile: Nunta lui Figaro, Don Giovanni (dramma giocoso), Così fan tutte."],
+fc:[["Ce este aria da capo?","Arie în formă ABA, în care repriza lui A se ornamenta liber de către solist."],["Ce a cerut reforma lui Gluck?","Subordonarea muzicii dramei, simplitate, eliminarea virtuozității gratuite, uvertura legată de acțiune."],["Ce este Singspielul?","Spectacol german cu dialog vorbit alternând cu numere muzicale (ex. Flautul fermecat)."]],
+qz:[["Lucrarea considerată punctul de pornire al operei buffa:",["Orfeo ed Euridice","La serva padrona","Alceste","Don Giovanni"],1,"Pergolesi, 1733, inițial intermezzo între actele unei opere seria."],
+["Prefața la Alceste (1767), manifest al reformei operei, aparține lui:",["Händel","Mozart","Gluck","Rameau"],2,"Christoph Willibald Gluck."],
+["Singspielul folosește:",["Doar recitative secco","Dialog vorbit între numerele muzicale","Exclusiv coruri","Text latin"],1,"Ca și opéra-comique, Singspielul alternează vorbirea cu muzica."]]},
+
+{id:"u4",d:"I",s:"A",n:"4",t:"Clasicismul vienez",
+pts:["Premise: stilul galant; Domenico Scarlatti (555 de sonate pentru clavecin, bipartite); fiii lui Bach — C. P. E. Bach (stilul sensibil, Empfindsamkeit) și J. C. Bach (Londra, influență asupra lui Mozart).",
+"Școala de la Mannheim (Johann Stamitz): orchestra disciplinată, crescendo-ul orchestral, „racheta Mannheim”, simfonia în patru părți cu menuet.",
+"Repere stilistice: claritate, echilibru, simetrie a frazelor (4+4), melodie acompaniată (bas Alberti), forma de sonată ca principiu central.",
+"Joseph Haydn: peste 100 de simfonii, 68 de cvartete — „părintele” simfoniei și cvartetului; Simfoniile londoneze; oratoriile Creațiunea și Anotimpurile.",
+"W. A. Mozart: 41 de simfonii, 27 de concerte pentru pian, operele mature; perfecțiunea formei și a cantabilității.",
+"Ludwig van Beethoven: 9 simfonii, 32 de sonate pentru pian, 16 cvartete, Fidelio, Missa solemnis; dezvoltarea tematică devine motor; punte spre romantism (Simfonia a IX-a cu cor).",
+"Genurile se stabilizează: camerale (cvartetul), simfonice (simfonia, concertul), vocal-instrumentale (missa, oratoriul), vocal-dramatice (opera)."],
+cello:["Haydn: Concertul în Do major (Hob. VIIb:1) și Re major (Hob. VIIb:2).","Beethoven: 5 sonate pentru violoncel și pian — op. 5 nr. 1–2, op. 69, op. 102 nr. 1–2 — violoncelul devine partener egal pianului.","Luigi Boccherini, violoncelist-compozitor, contemporan cu Haydn: concerte și sonate pentru violoncel."],
+fc:[["Ce a adus Școala de la Mannheim?","Disciplină orchestrală, crescendo, racheta Mannheim, simfonia în 4 părți cu menuet (Johann Stamitz)."],["Câte sonate pentru violoncel și pian a scris Beethoven?","Cinci: op. 5 nr. 1–2, op. 69, op. 102 nr. 1–2."],["Ce este basul Alberti?","Acompaniament în arpegii frânte la mâna stângă, tipic stilului clasic."]],
+qz:[["Fondatorul Școlii de la Mannheim:",["C. P. E. Bach","Johann Stamitz","Domenico Scarlatti","Leopold Mozart"],1,"Johann Stamitz a condus orchestra curții din Mannheim."],
+["Câte cvartete de coarde a scris Beethoven?",["68","16","24","9"],1,"16 cvartete; 68 este numărul lui Haydn."],
+["Sonatele lui Domenico Scarlatti sunt scrise pentru:",["Vioară","Clavecin","Orgă","Violoncel"],1,"555 de sonate pentru clavecin, majoritatea bipartite."]]},
+
+{id:"u5",d:"I",s:"A",n:"5",t:"Romantismul muzical",
+pts:["Premise: Revoluția franceză, literatura romantică, ascensiunea publicului burghez și a concertului public.",
+"Trăsături: subiectivitate, legătura cu literatura și celelalte arte, culoare orchestrală, cromatism, lărgirea formelor și cultul miniaturii (lied, piesa caracteristică).",
+"Programatismul: Berlioz — Simfonia fantastică (1830), cu idée fixe; Liszt creează poemul simfonic.",
+"Virtuozitatea: Paganini (24 de capricii), Liszt; perfecționarea instrumentelor (pianul cu dublu escapament, instrumentele de alamă cu valve).",
+"Schubert (peste 600 de lieduri, ciclurile Frumoasa morăriță și Călătorie de iarnă), Schumann, Chopin (aproape exclusiv pian), Mendelssohn (redescoperirea Pasiunii după Matei, 1829), Brahms (sinteza dintre forma clasică și expresia romantică).",
+"Opera: Verdi (Rigoletto, Traviata, Aida, Otello); Wagner — drama muzicală, leitmotivul, Gesamtkunstwerk, Inelul Nibelungului, Tristan și Isolda, teatrul de la Bayreuth (1876).",
+"Ceaikovski: simfonii, balete (Lacul lebedelor, Spărgătorul de nuci), concerte."],
+cello:["Schumann: Concertul în la minor op. 129. Dvořák: Concertul în si minor op. 104. Saint-Saëns: Concertul nr. 1 op. 33.","Ceaikovski: Variațiuni pe o temă rococo op. 33. Brahms: sonatele op. 38 și op. 99. Chopin: Sonata op. 65. Schubert: Sonata „Arpeggione”."],
+fc:[["Ce este idée fixe?","Tema recurentă din Simfonia fantastică a lui Berlioz, care reprezintă iubita și se transformă de la o parte la alta."],["Ce este leitmotivul?","Motiv asociat unui personaj, obiect sau idee în drama muzicală wagneriană."],["Ce este poemul simfonic?","Lucrare orchestrală într-o singură parte, cu program extramuzical — creat de Liszt."]],
+qz:[["Cine a creat poemul simfonic?",["Berlioz","Liszt","Wagner","Schumann"],1,"Franz Liszt, cu 13 poeme simfonice."],
+["Concertul pentru violoncel op. 129 aparține lui:",["Dvořák","Saint-Saëns","Schumann","Brahms"],2,"Robert Schumann, în la minor (1850)."],
+["Gesamtkunstwerk înseamnă:",["Opera bufă","Operă de artă totală","Simfonie corală","Variațiuni libere"],1,"Ideea wagneriană de unire a muzicii, poeziei și scenei."]]},
+
+{id:"u6",d:"I",s:"A",n:"6",t:"Școlile muzicale naționale în secolul al XIX-lea",
+pts:["Sursa comună: folclorul, istoria și literatura națională, ca reacție la dominația modelelor germane și italiene.",
+"Rusă: Glinka (O viață pentru țar, 1836) e întemeietorul; „Grupul celor cinci”: Balakirev, Cui, Borodin, Musorgski (Boris Godunov), Rimski-Korsakov (Șeherezada).",
+"Cehă: Smetana (Patria mea, cu Vltava; Mireasa vândută), Dvořák (Simfonia „Din Lumea Nouă”), mai târziu Janáček.",
+"Nordică: Grieg (Peer Gynt, Concertul pentru pian), Sibelius (Finlandia, simfonii).",
+"Poloneză: Chopin (mazurci, poloneze), Moniuszko (opera Halka). Ungară: Liszt (Rapsodiile ungare), Erkel.",
+"Spaniolă: Pedrell (teoretician), Albéniz (Iberia), Granados (Goyescas), apoi de Falla.",
+"Românească: aceeași mișcare — folclorul și cântarea bizantină ca surse (vezi I.B.1)."],
+fc:[["Cine formau Grupul celor cinci?","Balakirev, Cui, Borodin, Musorgski și Rimski-Korsakov."],["Întemeietorul școlii naționale ruse?","Mihail Glinka, cu opera O viață pentru țar (1836)."],["Ce cuprinde ciclul Patria mea?","Șase poeme simfonice de Smetana; cel mai cunoscut: Vltava."]],
+qz:[["Opera Boris Godunov aparține lui:",["Borodin","Musorgski","Glinka","Ceaikovski"],1,"Modest Musorgski, membru al Grupului celor cinci."],
+["Muzica de scenă Peer Gynt este scrisă de:",["Sibelius","Grieg","Smetana","Albéniz"],1,"Edvard Grieg, pe piesa lui Ibsen."],
+["Iberia (pentru pian) aparține școlii:",["Cehe","Spaniole","Nordice","Ruse"],1,"Isaac Albéniz."]]},
+
+{id:"u7",d:"I",s:"A",n:"7",t:"Diversitatea stilistică la 1900",
+pts:["Verismul: subiecte din viața oamenilor simpli, dramatism direct — Mascagni (Cavalleria rusticana, 1890), Leoncavallo (Paiațe), Puccini.",
+"Impresionismul: Debussy (Preludiu la După-amiaza unui faun, 1894; Marea; Pelléas și Mélisande), Ravel. Culoare timbrală, scara de tonuri întregi, pentatonica, acorduri paralele, funcționalitate tonală slăbită.",
+"Postromantismul: Bruckner și Mahler (simfonii de mari dimensiuni), Richard Strauss (poeme simfonice, Salomeea, Cavalerul rozelor).",
+"Expresionismul și Noua școală vieneză: Schönberg (atonalism, Pierrot lunaire 1912, apoi dodecafonismul din anii 1920), Berg (Wozzeck), Webern (concizie extremă, punctualism).",
+"Neoclasicismul: revenirea la forme și texturi preclasice și clasice — Stravinsky (Pulcinella, 1920), Grupul celor Șase (Honegger, Milhaud, Poulenc etc.).",
+"César Franck: forma ciclică (Sonata pentru vioară și pian, Simfonia în re minor). Carl Orff: Carmina Burana (1937), Schulwerk — metodă de educație muzicală."],
+cello:["Debussy: Sonata pentru violoncel și pian (1915).","R. Strauss: Don Quijote op. 35 — violoncelul solo reprezintă eroul.","Sonata lui Franck circulă și în transcripție pentru violoncel."],
+fc:[["Ce este dodecafonismul?","Tehnică a lui Schönberg: o serie formată din cele 12 sunete cromatice, folosită în formă originală, inversată, recurentă și recurent-inversată."],["Trei mijloace ale impresionismului?","Scara de tonuri întregi, pentatonica, acordurile paralele (plus culoarea timbrală)."],["Ce este forma ciclică?","Reapariția acelorași teme în mai multe părți ale unei lucrări (Franck)."]],
+qz:[["Cavalleria rusticana (1890) este reprezentativă pentru:",["Impresionism","Verism","Neoclasicism","Expresionism"],1,"Pietro Mascagni, verism italian."],
+["Pierrot lunaire (1912) aparține lui:",["Berg","Webern","Schönberg","Ravel"],2,"Arnold Schönberg, expresionism atonal, Sprechgesang."],
+["În Don Quijote de R. Strauss, eroul este reprezentat de:",["Vioara solo","Violoncelul solo","Corn","Oboi"],1,"Violoncel solo; Sancho Panza e reprezentat de violă."]]},
+
+{id:"u8",d:"I",s:"A",n:"8",t:"Culturi muzicale naționale în secolul XX",
+pts:["Folclorul devine sursă de limbaj nou, nu doar de citate — la Enescu, Bartók, Stravinsky.",
+"Stravinsky: perioada rusă (Pasărea de foc 1910, Petrușka 1911, Ritualul primăverii 1913 — revoluție ritmică), perioada neoclasică, perioada serială.",
+"Béla Bartók: culegeri de folclor cu fonograful (alături de Kodály), inclusiv folclor românesc (Bihor, colinde); Mikrokosmos (153 de piese didactice), Muzica pentru coarde, percuție și celestă, Concertul pentru orchestră, 6 cvartete.",
+"George Enescu — vezi I.B.2: sinteza dintre spiritul folcloric românesc și tradiția europeană.",
+"Alți reprezentanți: Prokofiev și Șostakovici (Rusia), Janáček (Cehia), de Falla (Spania), Kodály (Ungaria)."],
+cello:["Kodály: Sonata pentru violoncel solo op. 8.","Șostakovici: Sonata op. 40 și Concertul nr. 1 op. 107 (pentru Rostropovici). Prokofiev: Simfonia concertantă op. 125."],
+fc:[["Cele trei balete din perioada rusă a lui Stravinsky?","Pasărea de foc (1910), Petrușka (1911), Ritualul primăverii (1913)."],["Ce este Mikrokosmos?","Ciclu didactic de 153 de piese pentru pian de Bartók, de la începător la virtuoz."],["Cu cine a cules Bartók folclor?","Cu Zoltán Kodály, folosind fonograful."]],
+qz:[["Ritualul primăverii (1913) aparține lui:",["Bartók","Stravinsky","Prokofiev","Ravel"],1,"Premiera la Paris a provocat scandal."],
+["Bartók a cules folclor și din:",["România","Portugalia","Irlanda","Grecia"],0,"Inclusiv din Bihor și Hunedoara (colinde românești)."],
+["Concertul pentru violoncel nr. 1 op. 107 de Șostakovici a fost scris pentru:",["Casals","Rostropovici","du Pré","Piatigorski"],1,"Mstislav Rostropovici, 1959."]]},
+
+{id:"u9",d:"I",s:"A",n:"9",t:"Avangarda secolului XX",
+pts:["Olivier Messiaen: moduri cu transpoziție limitată, ritmuri nonretrogradabile, cânt de păsări; Mode de valeurs et d'intensités (1949) deschide serialismul integral.",
+"Serialismul integral: Boulez (Le marteau sans maître), Stockhausen — serializarea înălțimilor, duratelor, intensităților, atacurilor.",
+"Muzica concretă: Pierre Schaeffer (1948), sunete înregistrate și prelucrate. Muzica electronică: Stockhausen (Gesang der Jünglinge, 1956).",
+"Aleatorismul: John Cage (pian preparat, 4′33″ din 1952) — hazardul și indeterminarea.",
+"Muzica stohastică: Iannis Xenakis (Metastaseis, 1954), calcul probabilistic aplicat masei sonore.",
+"Alte direcții: Nono, Berio (seria Sequenze), sonorismul lui Penderecki, micropolifonia lui Ligeti, minimalismul (Reich, Glass)."],
+cello:["Messiaen: Cvartetul pentru sfârșitul timpului (1941), pentru vioară, clarinet, violoncel și pian — partea a V-a, violoncel și pian.","Berio: Sequenza XIV pentru violoncel."],
+fc:[["Ce este muzica stohastică?","Compoziție bazată pe legile probabilității aplicate masei sonore — Xenakis."],["Ce este aleatorismul?","Introducerea hazardului sau a libertății interpretului în compoziție sau execuție — Cage."],["Ce este serialismul integral?","Extinderea principiului serial de la înălțimi la durate, intensități și atacuri."]],
+qz:[["Muzica concretă a fost inițiată de:",["Stockhausen","Pierre Schaeffer","Cage","Boulez"],1,"Pierre Schaeffer, Paris, 1948."],
+["Metastaseis (1954) este o lucrare de:",["Xenakis","Messiaen","Ligeti","Nono"],0,"Xenakis, inginer și arhitect, fondatorul muzicii stohastice."],
+["Cvartetul pentru sfârșitul timpului a fost compus de Messiaen:",["La Paris, în 1913","Într-un lagăr de prizonieri, în 1941","La Darmstadt, în 1950","La Roma, în 1960"],1,"În lagărul Stalag VIII-A de la Görlitz."]]},
+
+{id:"u10",d:"I",s:"A",n:"10",t:"Muzica de divertisment și muzica ușoară",
+pts:["Opereta: Offenbach (Orfeu în infern), Johann Strauss fiul (Liliacul), Lehár (Văduva veselă).",
+"Jazzul: de la New Orleans la swing, bebop, cool, free jazz; bluesul ca rădăcină. Întâlniri cu muzica cultă: Gershwin (Rhapsody in Blue 1924, Porgy and Bess).",
+"Musicalul american: Gershwin, Bernstein (West Side Story, 1957). Rock and roll, pop, industria discului, radioul și televiziunea.",
+"În România: romanța, opereta (Gherase Dendrino), muzica ușoară (Elly Roman, Temistocle Popa), jazzul (Richard Oschanitzky, Johnny Răducanu); Festivalul Cerbul de Aur (Brașov, 1968).",
+"Impactul socio-cultural: lărgirea publicului și a accesului la muzică, dar și riscul kitsch-ului; rolul profesorului este formarea gustului (competența 5 din programă)."],
+fc:[["Rhapsody in Blue — autor și an?","George Gershwin, 1924."],["Trei compozitori de operetă?","Offenbach, Johann Strauss fiul, Franz Lehár."],["Doi muzicieni de jazz români?","Richard Oschanitzky, Johnny Răducanu."]],
+qz:[["West Side Story (1957) este un musical de:",["Gershwin","Bernstein","Lehár","Weill"],1,"Leonard Bernstein."],
+["Liliacul este o operetă de:",["Offenbach","J. Strauss fiul","Lehár","Kálmán"],1,"Johann Strauss fiul, 1874."]]},
+
+{id:"r1",d:"I",s:"B",n:"1",t:"Muzica românească cultă în secolul al XIX-lea",
+pts:["Surse de inspirație: folclorul, muzica bizantină (psaltică) și modelele apusene.",
+"Instituții: conservatoarele de la Iași (1860) și București (1864); Societatea Filarmonică Română (1868, Eduard Wachmann), nucleul orchestrei simfonice.",
+"Compozitori: Alexandru Flechtenmacher, Ioan Andrei Wachmann, Gavriil Musicescu (cor, armonizarea cântării bizantine), George Stephănescu (Simfonia în La, 1869 — prima simfonie românească).",
+"Eduard Caudella (opera Petru Rareș, 1900; profesor de vioară la Iași, primul profesor al lui Enescu), Ciprian Porumbescu (Balada pentru vioară, opereta Crai nou, 1882), Gheorghe Dima (cor, Cluj), Iacob Mureșianu.",
+"Genuri predilecte: corul, liedul și romanța, vodevilul și opereta, primele opere și simfonii."],
+fc:[["Când s-au înființat conservatoarele din Iași și București?","Iași 1860, București 1864."],["Prima simfonie românească?","Simfonia în La a lui George Stephănescu (1869)."],["Cine a fost primul profesor de vioară al lui Enescu?","Eduard Caudella."]],
+qz:[["Opereta Crai nou (1882) aparține lui:",["Caudella","Porumbescu","Musicescu","Dima"],1,"Ciprian Porumbescu."],
+["Societatea Filarmonică Română a fost fondată în 1868 de:",["Eduard Wachmann","George Stephănescu","Gavriil Musicescu","Iacob Mureșianu"],0,"Eduard Wachmann a dirijat primele concerte."]]},
+
+{id:"r2",d:"I",s:"B",n:"2",t:"George Enescu",
+pts:["Născut la 19 august 1881 la Liveni (Botoșani), mort la Paris în 1955. Studii la Viena (Hellmesberger) și Paris (Massenet, Fauré).",
+"Personalitate complexă: violonist de prim rang, dirijor, pianist, compozitor și pedagog (Yehudi Menuhin, Christian Ferras, Arthur Grumiaux).",
+"Creația de tinerețe: Poema română op. 1 (1897), Rapsodiile române op. 11 (1901), Suita I pentru orchestră.",
+"Maturitatea: Sonata a III-a pentru vioară și pian „în caracter popular românesc” op. 25 (1926), opera Oedip (Paris, 1936), Impresii din copilărie op. 28, 3 simfonii, Simfonia de cameră op. 33 (1954).",
+"Limbajul enescian: heterofonia, ornamentica de tip doină, modalismul, variația continuă, sinteza dintre spiritul popular românesc și tradiția europeană — fără citat folcloric direct în lucrările mature.",
+"Importanță: președinte fondator al Societății Compozitorilor Români (1920), Premiul de compoziție George Enescu (din 1913); Festivalul și Concursul Internațional George Enescu (din 1958)."],
+cello:["Simfonia concertantă pentru violoncel și orchestră op. 8 (1901).","Două sonate pentru violoncel și pian op. 26 (1898 și 1935) — a doua, capodoperă a maturității."],
+fc:[["Opera unică a lui Enescu și anul premierei?","Oedip, Opera din Paris, 1936."],["Ce lucrări a scris Enescu pentru violoncel?","Simfonia concertantă op. 8 și cele două sonate pentru violoncel și pian op. 26."],["Ce subtitlu are Sonata a III-a op. 25?","„În caracter popular românesc”."]],
+qz:[["Poema română este opusul:",["op. 1","op. 11","op. 25","op. 33"],0,"Op. 1, 1897, prima lucrare orchestrală importantă."],
+["Profesorii lui Enescu la Paris au fost:",["Massenet și Fauré","d'Indy și Franck","Debussy și Ravel","Brahms și Hellmesberger"],0,"Hellmesberger a fost profesorul de la Viena."],
+["Simfonia de cameră op. 33 (1954) este:",["Prima lucrare a lui Enescu","Ultima lucrare terminată","O operă","O suită pentru pian"],1,"Ultima lucrare finalizată, pentru 12 instrumente."]]},
+
+{id:"r3",d:"I",s:"B",n:"3",t:"Viața muzicală românească în prima jumătate a secolului XX",
+pts:["Instituții: Societatea Compozitorilor Români (1920, președinte Enescu), operele naționale din Cluj și București (1919–1921), Radiodifuziunea Română (1928), Filarmonica „George Enescu” (dirijor George Georgescu).",
+"Viața concertistică: turnee ale marilor interpreți, ansambluri camerale, concursuri, premiul de compoziție Enescu.",
+"Compozitori: Mihail Jora (baletul La piață, lieduri), Paul Constantinescu (opera O noapte furtunoasă 1935, oratoriile bizantine), Sabin Drăgoi (opera Năpasta), Marțian Negrea, Theodor Rogalski (Trei dansuri românești), Dinu Lipatti (Șătrarii), Stan Golestan, Ion Nonna Otescu.",
+"Dimitrie Cuclin (1885–1978), născut la Galați: studii la Paris (Schola Cantorum, cu Vincent d'Indy), autor a 20 de simfonii și al unei ample opere de estetică muzicală.",
+"Genuri: simfonia și poemul simfonic, opera, baletul, muzica de cameră, corul; continuă sinteza dintre folclor, bizantin și modernitatea europeană."],
+fc:[["Ce s-a înființat în 1920?","Societatea Compozitorilor Români, cu Enescu președinte."],["Paul Constantinescu — o operă?","O noapte furtunoasă (1935), după Caragiale."],["Cine a fost Dimitrie Cuclin?","Compozitor și estetician născut la Galați, elev al lui Vincent d'Indy, autor a 20 de simfonii."]],
+qz:[["Opera Năpasta aparține lui:",["Sabin Drăgoi","Mihail Jora","Paul Constantinescu","Marțian Negrea"],0,"Sabin Drăgoi, după Caragiale."],
+["Radiodifuziunea Română a început emisia în:",["1918","1928","1938","1948"],1,"1 noiembrie 1928."]]},
+
+{id:"r4",d:"I",s:"B",n:"4",t:"Muzica românească din a doua jumătate a secolului XX și din secolul XXI",
+pts:["Anii '50: presiunea realismului socialist (programatism, cantate, simfonii festive). Din anii '60: deschiderea către avangardă și sincronizarea cu Europa.",
+"Generația anilor '60: Aurel Stroe (gândire algoritmică, Arcade), Ștefan Niculescu (heterofonia ca principiu, Hétéromorphie, ciclul Sincronie), Anatol Vieru (teoria modurilor), Tiberiu Olah (ciclul inspirat de Brâncuși), Miriam Marbe (Ritual pentru setea pământului), Cornel Țăranu.",
+"Arhaicitatea și ritualul: întoarcerea la straturile vechi ale folclorului și la bizantin, tratate cu mijloace moderne.",
+"Alți creatori: Ion Dumitrescu, Tudor Ciortea, Gheorghe Dumitrescu, Wilhelm Berger, Sigismund Toduță (școala de la Cluj, polifonia), Tudor Jarda, Achim Stoia și Vasile Spătărelu (Iași), Felicia Donceanu, Carmen Petra Basacopol, Doru Popovici.",
+"Secolul XXI: Dan Dediu, Adrian Iorgulescu și generațiile tinere — pluralism stilistic."],
+fc:[["Ce principiu a teoretizat Ștefan Niculescu?","Heterofonia, ca principiu de organizare a texturii."],["Ce lucrare a lui Miriam Marbe evocă arhaicitatea?","Ritual pentru setea pământului."],["Ce compozitori aparțin școlii ieșene?","Achim Stoia, Vasile Spătărelu."]],
+qz:[["Ciclul de lucrări inspirat de Brâncuși aparține lui:",["Tiberiu Olah","Aurel Stroe","Anatol Vieru","Tudor Jarda"],0,"Include Coloana fără sfârșit și Masa tăcerii."],
+["Sigismund Toduță este asociat cu centrul muzical:",["Iași","Cluj","Timișoara","Galați"],1,"Este și autorul lucrării Formele muzicale ale barocului, aflată în bibliografie."]]},
+
+{id:"f1",d:"II",n:"1a",t:"Forme: lied, menuet, scherzo, rondo",
+pts:["Forma de lied: bipartită (AB) sau tripartită (ABA), simplă sau compusă; la baza pieselor lente și a miniaturilor.",
+"Menuetul: dans în 3/4, tempo moderat; structură A – Trio – A (da capo), fiecare secțiune în formă de lied; partea a III-a a simfoniei clasice.",
+"Scherzoul: înlocuiește menuetul la Beethoven; tempo rapid, caracter jucăuș sau dramatic, tot cu trio.",
+"Rondoul: refren (A) care revine alternând cu cuplete — A B A C A; frecvent în finalurile clasice.",
+"Rondo-sonata: A B A C A B A, în care B revine în tonalitatea de bază, ca în repriza formei de sonată."],
+cello:["Exemple pentru clasă: menuetele din Suitele I și II de Bach; finalul în rondo al Concertului în Re major de Haydn."],
+fc:[["Structura menuetului?","Menuet – Trio – Menuet da capo (A B A), fiecare secțiune în formă de lied."],["Schema rondoului?","A B A C A — refren care revine între cuplete."],["Ce este rondo-sonata?","A B A C A B A, cu B reluat în tonalitatea de bază, ca în repriza formei de sonată."]],
+qz:[["Cine a înlocuit menuetul cu scherzoul în simfonie?",["Haydn","Mozart","Beethoven","Stamitz"],2,"Haydn folosise termenul sporadic; Beethoven l-a impus."],
+["Schema A B A C A corespunde:",["Liedului","Rondoului","Variațiunii","Fugii"],1,"Refrenul A alternează cu cupletele B și C."]]},
+
+{id:"f2",d:"II",n:"1b",t:"Forme polifonice: invențiunea și fuga",
+pts:["Invențiunea: piesă polifonică scurtă, bazată pe imitația unui motiv. Bach: 15 invențiuni la două voci și 15 sinfonii la trei voci.",
+"Fuga — expoziția: subiectul (dux) în tonalitatea de bază, răspunsul (comes) la dominantă, real sau tonal, însoțit de contrasubiect.",
+"Desfășurarea (dezvoltarea): intrări ale subiectului în tonalități apropiate, alternând cu divertismente (episoade) construite din motive ale subiectului.",
+"Repriza: revenirea subiectului în tonalitatea de bază, adesea cu stretto (intrări suprapuse) și pedală.",
+"Procedee: augmentare, diminuare, inversare, recurență. Modele: Clavecinul bine temperat, Arta fugii."],
+fc:[["Ce este răspunsul tonal?","Răspuns în care unele intervale ale subiectului sunt modificate pentru a păstra tonalitatea (de obicei treapta V ↔ I)."],["Ce este stretto-ul?","Intrarea subiectului într-o voce înainte ca subiectul din altă voce să se fi terminat."],["Ce este divertismentul în fugă?","Episod fără subiect complet, construit din motive ale acestuia, cu rol modulatoriu."]],
+qz:[["Răspunsul în fugă apare de regulă la:",["Subdominantă","Dominantă","Relativă","Omonimă"],1,"Comes intră la dominantă."],
+["Câte invențiuni la două voci a scris Bach?",["12","15","24","48"],1,"15 invențiuni și 15 sinfonii."]]},
+
+{id:"f3",d:"II",n:"1c",t:"Variațiunea și sonata",
+pts:["Variațiunea: temă urmată de transformări — ornamentale (melodia împodobită) sau de caracter (romantice, libere). Pe bas ostinato: passacaglia și ciaccona.",
+"Forma de sonată: expoziție (tema I în tonalitatea de bază, puntea, tema a II-a în dominantă sau relativă, concluzia), dezvoltare (prelucrare și modulație), repriză (ambele teme în tonalitatea de bază), codă.",
+"Contrastul tematic și tonal din expoziție se rezolvă în repriză.",
+"Ciclul sonatic: 3–4 părți (repede în forma de sonată; lent; menuet/scherzo; final rondo sau sonată) — stă la baza sonatei, simfoniei, cvartetului, concertului.",
+"Concertul clasic: dublă expoziție (orchestră, apoi solist) și cadență."],
+cello:["Forma de sonată în prima parte a sonatelor op. 5 de Beethoven; variațiuni: Ceaikovski, Variațiuni pe o temă rococo; Beethoven, variațiunile pe teme din Flautul fermecat."],
+fc:[["Cele trei secțiuni ale formei de sonată?","Expoziție, dezvoltare, repriză (plus codă)."],["În ce tonalitate apare tema a II-a în repriză?","În tonalitatea de bază."],["Diferența passacaglia – variațiuni pe temă?","Passacaglia se construiește pe un bas ostinato repetat; variațiunea clasică transformă o temă melodică."]],
+qz:[["În expoziția unei sonate în major, tema a II-a apare de regulă la:",["Subdominantă","Dominantă","Omonimă minoră","Tonalitatea de bază"],1,"La dominantă în major, la relativa majoră în minor."],
+["Dubla expoziție caracterizează:",["Fuga","Concertul clasic","Rondoul","Suita"],1,"Întâi orchestra, apoi solistul cu orchestra."]]},
+
+{id:"f4",d:"II",n:"2",t:"Genuri muzicale",
+pts:["Vocale: liedul, romanța, aria, cântecul. Corale: madrigalul, motetul, piesa corală a cappella, prelucrarea folclorică.",
+"Instrumentale: sonata, suita, concertul, simfonia, cvartetul și alte formații camerale, uvertura, poemul simfonic, piesa de caracter.",
+"Vocal-instrumentale: missa, requiemul, cantata, oratoriul, pasiunea.",
+"Opera: seria, buffa, grand opéra, drama muzicală wagneriană, verismul; în secolul XX — opera de cameră, teatrul instrumental.",
+"În creația românească: liedul (Jora), corul (Musicescu, Dima), opera (Oedip; O noapte furtunoasă), simfonia (Enescu, Cuclin, Berger), oratoriul bizantin (Paul Constantinescu).",
+"Distincția: forma este arhitectura (cum e construită lucrarea), genul este categoria (pentru ce și cum e destinată: mijloace, funcție, conținut)."],
+plan:["Definește genul și diferența față de formă.","Clasifică genurile după mijloacele de interpretare.","Pentru fiecare categorie: caracteristici și 1–2 exemple universale + 1 românesc.","Încheie cu evoluția genului în secolul XX."],
+fc:[["Diferența dintre formă și gen?","Forma = arhitectura lucrării; genul = categoria definită de mijloace, funcție și conținut."],["Ce este oratoriul?","Gen vocal-simfonic pe subiect de obicei religios, fără punere în scenă, cu narator, arii și coruri."],["Exemplu de oratoriu bizantin românesc?","Paul Constantinescu — Patimile și Învierea Domnului."]],
+qz:[["Requiemul este un gen:",["Instrumental","Vocal-instrumental","Coral a cappella exclusiv","Dramatic"],1,"Missa pentru morți, pentru soliști, cor și orchestră."],
+["Care este un gen, nu o formă?",["Rondoul","Simfonia","Forma de sonată","Liedul bipartit"],1,"Simfonia e gen; forma de sonată e una dintre formele ei."]]},
+
+{id:"d1",d:"III",n:"1",t:"Curriculumul Național",
+pts:["Terminologie: curriculum nucleu (trunchiul comun) și curriculum la decizia școlii (CDȘ) sau la decizia elevului din oferta școlii (CDEOȘ).",
+"Planul-cadru: disciplinele, numărul de ore pe săptămână, repartizarea pe arii curriculare; pentru profilul artistic include instrumentul principal, instrumentul complementar, teorie-solfegiu-dictat, ansambluri.",
+"Programa școlară: notă de prezentare, competențe generale, competențe specifice cu exemple de activități de învățare, conținuturi, sugestii metodologice (inclusiv de evaluare).",
+"Ciclurile curriculare: achiziții fundamentale (clasa pregătitoare – a II-a), dezvoltare (III–VI), observare și orientare (VII–IX), aprofundare (X), specializare (XI–XII).",
+"Programa este document obligatoriu; manualele și auxiliarele sunt instrumente; profesorul adaptează repertoriul în limitele programei."],
+plan:["Definește curriculumul național și componentele lui.","Explică planul-cadru pe exemplul profilului artistic, specializarea muzică.","Descrie structura programei și corelarea competențe – activități – conținuturi.","Precizează ciclurile curriculare și ce înseamnă pentru clasa ta de violoncel.","Exemplu: un CDȘ propus (ex. ansamblu de violoncele)."],
+cello:["Exemplu de CDȘ: „Ansamblu de violoncele” sau „Muzică de cameră – trio cu pian”, cu programă proprie avizată."],
+fc:[["Care sunt elementele programei școlare?","Notă de prezentare, competențe generale, competențe specifice cu activități de învățare, conținuturi, sugestii metodologice."],["Ciclurile curriculare?","Achiziții fundamentale (CP–II), dezvoltare (III–VI), observare și orientare (VII–IX), aprofundare (X), specializare (XI–XII)."],["Ce înseamnă CDȘ?","Curriculum la decizia școlii: ore stabilite de școală, cu programă proprie."]],
+qz:[["Ciclul de aprofundare corespunde clasei:",["a IX-a","a X-a","a XI-a","a XII-a"],1,"Specializarea cuprinde clasele XI–XII."],
+["Numărul de ore pe disciplină este stabilit de:",["Programa școlară","Planul-cadru","Manual","Planificarea calendaristică"],1,"Planul-cadru."]]},
+
+{id:"d2",d:"III",n:"2",t:"Procesul de învățământ la ora de instrument",
+pts:["Predare–învățare–evaluare formează un tot; la instrument, lecția e individuală, iar evaluarea e continuă, prin audiere directă.",
+"Specificul lecției: relație unu la unu, demonstrație practică a profesorului, corectare imediată, ritm adaptat elevului.",
+"Formarea deprinderilor: poziția corpului și a instrumentului, mâna dreaptă (priză, distribuirea arcușului, lovituri), mâna stângă (poziții, schimbări de poziție, vibrato), intonația, sunetul.",
+"Etapele pregătirii unei lucrări: (1) cunoaștere de ansamblu — audiție, context stilistic, formă; (2) descifrare și lucru tehnic pe fragmente — digitație, arcușuri, tempo lent; (3) unificare și construcția interpretării; (4) finisare, memorare, interpretare în public.",
+"Memoria muzicală: auditivă, vizuală, motrică (kinestezică) și logică (analitică); memorarea sigură le combină și pornește de la analiza formei.",
+"Studiul individual: obiective clare pentru fiecare zi, tempo lent, metronom, jurnal de studiu, înregistrarea propriei cântări.",
+"Pregătirea psihologică pentru scenă: audiții de clasă, simulări de concert, respirație, rutină înainte de urcarea pe scenă. Performanța: olimpiade, concursuri, recitaluri."],
+plan:["Definește procesul de învățământ și relația predare–învățare–evaluare.","Specificul lecției individuale de violoncel.","Alege una dintre temele cerute (ex. etapele pregătirii unei lucrări) și descrie-o pe etape.","Exemplu concret din practica ta: o lucrare, o clasă, ce ai făcut și ce a ieșit.","Concluzie: caracterul formativ-educativ."],
+cello:["Exemplu de etape: Concertul în Do major de Haydn — audiție comparată, analiza formei, lucru pe pasajele în poziția degetului mare, apoi integrarea cadenței.","Exemplu de memorie: memorarea unei sarabande de Bach pornind de la schema armonică."],
+fc:[["Care sunt etapele pregătirii unei lucrări?","Cunoaștere de ansamblu → lucru tehnic pe fragmente → unificare și interpretare → finisare, memorare, prezentare publică."],["Tipurile de memorie muzicală?","Auditivă, vizuală, motrică (kinestezică) și logică (analitică)."],["Mijloace de pregătire psihologică pentru scenă?","Audiții de clasă, simulări de concert, exerciții de respirație, rutină, expunere treptată la public."]],
+qz:[["Memoria cea mai fiabilă pe scenă se bazează pe:",["Doar memoria motrică","Combinarea tipurilor, cu suport analitic","Doar memoria vizuală","Repetări rapide"],1,"Memoria motrică singură cedează sub emoție; analiza dă puncte de sprijin."],
+["Prima etapă în pregătirea unei lucrări noi este:",["Memorarea","Cunoașterea de ansamblu a lucrării","Cântarea în tempo","Concertul"],1,"Audiția și analiza dau imaginea întregului înainte de lucrul pe fragmente."]]},
+
+{id:"d3",d:"III",n:"3",t:"Proiectarea lecției",
+pts:["Proiectarea are trei niveluri: planificarea calendaristică (anuală, semestrială), proiectarea unității de învățare, proiectul de lecție.",
+"Lectura programei: competențe generale → competențe specifice → activități de învățare → conținuturi; planificarea leagă competențele de conținuturi și de timp.",
+"Proiectul de lecție: date de identificare, competențe specifice, obiective operaționale (măsurabile), strategia didactică (metode, mijloace, forme de organizare), evaluarea, desfășurarea pe etape.",
+"Etapele lecției de instrument: moment organizatoric și acordaj, încălzire (game, arpegii, exerciții), verificarea studiului individual, predarea conținutului nou, fixarea, evaluarea și feedbackul, tema pentru acasă.",
+"Învățământul centrat pe elev: punctul de plecare e nivelul și nevoile elevului; obiective personalizate, implicare în alegerea repertoriului."],
+plan:["Niveluri de proiectare.","Lectura programei și corelarea elementelor ei.","Structura proiectului de lecție.","Un proiect concret, pe scurt, pentru o lecție de violoncel: clasa, competențele, obiectivele operaționale, etapele.","Cum se vede centrarea pe elev în acest proiect."],
+cello:["Exemplu de obiectiv operațional: „La sfârșitul lecției elevul va executa gama Re major pe trei octave în detaché, la ♩ = 72, cu intonație corectă în schimbările de poziție.”"],
+fc:[["Cele trei niveluri ale proiectării?","Planificarea calendaristică, proiectarea unității de învățare, proiectul de lecție."],["Ce face un obiectiv operațional bun?","Precizează comportamentul observabil, condițiile și criteriul de reușită (ce, cum, cât de bine)."],["Etapele unei lecții de instrument?","Organizare și acordaj, încălzire, verificarea temei, predare, fixare, evaluare, temă."]],
+qz:[["Obiectivele operaționale trebuie să fie:",["Generale și abstracte","Observabile și măsurabile","Identice cu competențele generale","Stabilite de elev"],1,"Derivate din competențele specifice și verificabile la final de lecție."],
+["Unitatea de învățare este:",["O singură lecție","Un ansamblu de lecții unitar tematic","Anul școlar","Un examen"],1,"Structură didactică unitară, desfășurată pe mai multe ore."]]},
+
+{id:"d4",d:"III",n:"4",t:"Metode și mijloace didactice",
+pts:["Metode expozitive: explicația, expunerea, descrierea. Conversative: conversația euristică, problematizarea.",
+"Metode specifice: demonstrația (profesorul cântă ca model), exercițiul (de la gamă la studiul tehnic), modelarea, audiția, analiza lucrării, învățarea prin descoperire, jocul didactic la vârste mici.",
+"Eficiența metodei se demonstrează prin rezultat: elevul rezolvă problema tehnică sau muzicală în lecție și o poate reproduce acasă.",
+"Mijloace: instrumentul și arcușul, partitura, metronomul, acordorul, oglinda, înregistrări audio-video, aplicații, internet (ediții, interpretări), pianul și corepetitorul.",
+"Clasificare: după natură (materiale, audio, video, digitale), după funcție (demonstrative, de exersare, de evaluare)."],
+plan:["Definește metoda și mijlocul de învățământ.","Clasifică metodele, cu accent pe cele specifice instrumentului.","Arată eficiența prin exemplu: problemă → metodă → rezultat.","Mijloacele de învățământ și clasificarea lor; rolul tehnologiei.","Concluzie: combinarea metodelor."],
+cello:["Exemplu: oglinda pentru drumul drept al arcușului paralel cu călușul; înregistrarea video pentru autoevaluarea poziției mâinii stângi; acordorul ca sprijin în studiul intonației."],
+fc:[["De ce e demonstrația centrală la instrument?","Elevul percepe direct modelul sonor și gestual; explicația singură nu transmite sunetul."],["Ce este problematizarea?","Crearea unei situații-problemă pe care elevul o rezolvă (ex. „găsește digitația care evită schimbarea de coardă”)."],["Clasifică mijloacele de învățământ.","Materiale (instrument, partitură), audio, video, digitale; sau după funcție: demonstrative, de exersare, de evaluare."]],
+qz:[["Care metodă este specifică predării instrumentului?",["Lectura după manual","Demonstrația prin cântare","Dictarea notițelor","Referatul"],1,"Profesorul cântă ca model sonor și gestual."],
+["Oglinda folosită la ora de violoncel este:",["O metodă","Un mijloc de învățământ","O formă de evaluare sumativă","Un obiectiv"],1,"Mijloc de feedback vizual."]]},
+
+{id:"d5",d:"III",n:"5",t:"Selectarea repertoriului",
+pts:["Criterii: accesibilitatea (în raport cu nivelul tehnic și particularitățile psihofizice), gradualitatea, varietatea stilistică, echilibrul tehnic-artistic, cerințele programei și ale examenelor, interesul elevului.",
+"Repertoriul anual echilibrat: game și arpegii, studii, o lucrare barocă, o lucrare clasică sau o parte de concert, o piesă romantică sau modernă, o lucrare românească.",
+"Particularități psihofizice: mărimea instrumentului (1/4, 1/2, 3/4, 4/4), mâna, maturitatea emoțională (o lucrare prea profundă pentru vârstă e greu de interpretat convingător).",
+"Procedee: lucrarea de „consolidare” (ușoară) alături de lucrarea „de progres” (provocare); repertoriul ca răspuns la problemele tehnice ale elevului."],
+plan:["Importanța alegerii repertoriului.","Criteriile de selecție, explicate.","Particularitățile psihofizice ale elevului.","Exemplu: repertoriul pe un an pentru un elev concret (clasa, nivel, lucrări, de ce).","Concluzie."],
+cello:["Studii: Dotzauer, Lee, Duport, Popper (Hohe Schule), Franchomme.","Concerte de nivel mediu: Romberg, Goltermann, Klengel (concertino), Vivaldi și Marcello (sonate); avansat: Haydn Do, Saint-Saëns nr. 1, Boccherini Si bemol, Lalo, Elgar, Dvořák.","Piese: Fauré (Élégie), Popper (Rapsodia ungară), Bruch (Kol Nidrei), lucrări românești."],
+fc:[["Criteriile de selectare a repertoriului?","Accesibilitate, gradualitate, varietate stilistică, echilibru tehnic-artistic, cerințele programei, interesul elevului."],["Ce trebuie să cuprindă un repertoriu anual echilibrat?","Game, studii, baroc, clasic/concert, romantic sau modern, românesc."],["Studii clasice pentru violoncel?","Dotzauer, Lee, Duport, Franchomme, Popper."]],
+qz:[["Principiul alegerii unei lucrări ușor peste nivelul actual al elevului:",["Accesibilitatea","Zona proximei dezvoltări","Varietatea stilistică","Evaluarea sumativă"],1,"Vîgotski: provocare realizabilă cu sprijinul profesorului."],
+["Mărimea instrumentului ține de criteriul:",["Stilistic","Psihofizic","Curricular","Estetic"],1,"Particularitățile fizice ale elevului."]]},
+
+{id:"d6",d:"III",n:"6",t:"Audiția muzicală",
+pts:["Audiția educă sensibilitatea auditivă și afectivă și formează capacitatea de selectare a valorilor.",
+"Locul în lecție: la începutul studiului unei lucrări (imaginea sonoră), pe parcurs (comparații de interpretare), la final (raportarea la model).",
+"Audiția activă are trei momente: pregătirea (context, ce urmărim), audiția propriu-zisă (cu partitura, cu sarcini precise), discuția (comparare, argumentare).",
+"Mediul sonor format din muzică valoroasă stă la baza gustului estetic; audiția de genuri și stiluri diferite formează gândirea critică.",
+"Corelații interdisciplinare: literatura (programul unei lucrări), istoria (contextul), artele plastice (impresionism), teatrul și scenografia (opera)."],
+plan:["Rolul audiției în formarea muzicianului.","Locul audiției în lecție.","Procedeele audiției active, pe trei momente.","Exemplu: o audiție comparată din practica ta.","Corelații interdisciplinare și formarea gustului."],
+cello:["Audiție comparată: Preludiul Suitei I de Bach în versiunile Casals, Rostropovici, Bylsma (pe instrument baroc) — discuție despre tempo, vibrato, articulație.","Concertul lui Elgar: Jacqueline du Pré."],
+fc:[["Cele trei momente ale audiției active?","Pregătirea, audiția cu sarcini precise, discuția și compararea."],["Ce formează audiția comparată?","Gândirea critică și autonomă, capacitatea de argumentare a unei interpretări."],["Exemplu de corelație interdisciplinară la audiție?","Debussy — pictura impresionistă; Berlioz — programul literar al Simfoniei fantastice."]],
+qz:[["Audiția activă presupune:",["Ascultarea de fond, fără sarcini","Sarcini precise de urmărit și discuție","Doar memorarea titlului","Numai audiții de muzică ușoară"],1,"Elevul ascultă orientat și argumentează."],
+["Audiția Suitei de Bach pe violoncel baroc ajută la înțelegerea:",["Practicii interpretative istorice","Dodecafonismului","Verismului","Notației grafice"],0,"Corzi de intestin, arcuș baroc, alt tip de articulație."]]},
+
+{id:"d7",d:"III",n:"7",t:"Creativitatea la ora de instrument",
+pts:["Creativitatea se formează când elevul face alegeri proprii, nu doar reproduce modelul profesorului.",
+"Modalități: improvizația (pe o gamă, pe un bordun, pe o schemă armonică), compunerea unor variațiuni simple, alegerea digitației și a arcușurilor de către elev, interpretări alternative ale aceleiași fraze.",
+"Gândirea critică și reflexivă: elevul își analizează înregistrarea, compară, justifică opțiunile.",
+"Raportul cunoștințe–competențe–particularități: libertatea crește odată cu stăpânirea tehnicii; la începători, creativitatea are forme ludice."],
+plan:["Definește creativitatea și rolul ei în formarea interpretului.","Modalități de dezvoltare, cu exemple.","Legătura cu gândirea critică și autonomă.","Adaptarea la vârstă și nivel.","Exemplu din practica ta."],
+cello:["Exerciții: improvizație pe coarda goală Re ca bordun; trei variante de frazare pentru tema din Élégie de Fauré, alese și argumentate de elev."],
+fc:[["Patru modalități de dezvoltare a creativității la instrument?","Improvizație, variațiuni proprii, digitații și arcușuri alese de elev, interpretări alternative ale frazei."],["Legătura creativitate – tehnică?","Libertatea interpretativă crește odată cu stăpânirea tehnicii."]],
+qz:[["Care activitate dezvoltă cel mai direct creativitatea?",["Copierea exactă a digitației profesorului","Improvizația pe un bordun","Cântarea gamei la metronom","Recitarea biografiei compozitorului"],1,"Elevul produce idei muzicale proprii."]]},
+
+{id:"d8",d:"III",n:"8",t:"Evaluarea",
+pts:["Funcții: diagnostică, prognostică, de reglare a demersului didactic, motivațională.",
+"Tipuri: inițială (la început de an sau de unitate), continuă/formativă (la fiecare lecție), sumativă (examenul semestrial, audiția de final).",
+"Metode tradiționale: proba practică (examen, audiție, recital), proba orală (despre lucrare, stil, formă). Metode complementare: observarea sistematică, portofoliul, autoevaluarea, interevaluarea, proiectul, înregistrarea video.",
+"Instrumente: grila de evaluare cu criterii și descriptori — intonație, ritm și puls, calitatea sunetului, tehnica arcușului, tehnica mâinii stângi, stil și frazare, memorie, prezență scenică.",
+"Eficiența evaluării se vede în reglare: rezultatul conduce la schimbarea repertoriului, a metodelor sau a ritmului de lucru."],
+plan:["Definește evaluarea și funcțiile ei.","Tipuri de evaluare.","Metode și instrumente specifice instrumentului.","Exemplu: o grilă de evaluare pentru examenul semestrial.","Cum ai reglat demersul pe baza unei evaluări."],
+cello:["Grilă de examen (exemplu): intonație 20%, sunet 15%, tehnica arcușului 15%, mâna stângă 15%, ritm 10%, stil și frazare 15%, prezență scenică 10%.","Portofoliu: înregistrări lunare ale aceleiași lucrări — progresul devine vizibil pentru elev și părinți."],
+fc:[["Cele trei tipuri de evaluare după momentul aplicării?","Inițială, continuă (formativă), sumativă."],["Metode complementare de evaluare?","Observarea sistematică, portofoliul, autoevaluarea, interevaluarea, proiectul, înregistrarea video."],["Criterii într-o grilă de evaluare la violoncel?","Intonație, ritm, sunet, tehnica arcușului, mâna stângă, stil și frazare, memorie, prezență scenică."]],
+qz:[["Examenul de la sfârșitul semestrului este o evaluare:",["Inițială","Formativă","Sumativă","Diagnostică exclusiv"],2,"Verifică rezultatele la finalul unei perioade."],
+["Portofoliul este o metodă:",["Tradițională","Complementară","Exclusiv sumativă","Neaplicabilă la instrument"],1,"Metodă complementară, utilă pentru urmărirea progresului."]]},
+
+{id:"d9",d:"III",n:"9",t:"Relația profesor–elev",
+pts:["La instrument, relația este individuală și durează mulți ani — profesorul devine mentor și model artistic.",
+"Caracteristici: autoritate profesională (nu impusă), empatie, comunicare deschisă, încredere, consecvență, exemplu personal.",
+"Tipuri de relații: de comunicare, afective, de cooperare, de conducere; stiluri de conducere: autoritar, democratic, permisiv (laissez-faire).",
+"Stilul democratic, centrat pe elev, dă cele mai bune rezultate pe termen lung; stilul se adaptează vârstei și personalității elevului.",
+"Parteneriatul cu părinții: susținerea studiului acasă, prezența la audiții, așteptări realiste."],
+plan:["Semnificația educațională a relației.","Caracteristicile relației la ora de instrument.","Tipuri de relații și stiluri de conducere.","Exemplu: cum ai adaptat stilul la un elev anume.","Rolul părinților."],
+fc:[["Cele trei stiluri de conducere clasice?","Autoritar, democratic, permisiv (laissez-faire) — după Kurt Lewin."],["De ce e specifică relația la instrument?","Este individuală, de lungă durată, iar profesorul este și model artistic."]],
+qz:[["Stilul de conducere cu cele mai bune rezultate pe termen lung:",["Autoritar","Democratic","Laissez-faire","Indiferent"],1,"Combină exigența cu implicarea elevului în decizii."]]}
+];
+
+/* ---------- stare (salvată în acest browser) ---------- */
+const KEY="caiet-titularizare-v1";
+let S={read:{},box:{},tests:[]};
+try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,JSON.parse(raw));}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+
+const code=t=>t.d==="I"?`I.${t.s}.${t.n}`:`${t.d}.${t.n}`;
+let ALLCARDS=[],ALLQ=[];
+function rebuild(){
+  ALLCARDS=T.flatMap(t=>t.fc.map((c,i)=>({id:t.id+"-"+i,t,q:c[0],a:c[1]})));
+  ALLQ=T.flatMap(t=>t.qz.map((q,i)=>({id:t.id+"-"+i,t,q})));
+}
+rebuild();
+/* întrebări și carduri suplimentare, în fișiere alăturate (date/intrebari-N.json) */
+async function loadExtras(){
+  const files=[1,2,3,4,5].map(n=>`date/intrebari-${n}.json`);
+  const res=await Promise.all(files.map(f=>fetch(f).then(r=>r.ok?r.json():{}).catch(()=>({}))));
+  for(const d of res)for(const id in d){const t=T.find(x=>x.id===id);if(!t)continue;
+    if(d[id].fc)t.fc=t.fc.concat(d[id].fc);if(d[id].qz)t.qz=t.qz.concat(d[id].qz);}
+  rebuild();
+}
+/* catalogul de lucrări (date/lucrari-N.json): [titlu, an, gen, stil, formă, caracter] */
+let COMP=[];
+const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const worksReady=Promise.all([1,2,3,4,5].map(n=>fetch(`date/lucrari-${n}.json`).then(r=>r.ok?r.json():[]).catch(()=>[]))).then(a=>{COMP=a.flat();COMP.forEach(c=>c.key=c.al.map(k=>new RegExp("(^|[^a-z])"+norm(k).replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"($|[^a-z])")));return COMP});
+const EPOCI=["Renaștere","Renaștere și Baroc","Baroc","Secolul al XVIII-lea","Clasicism","Romantism","Școli naționale","1890–1920","Secolul XX","Avangardă","Divertisment și jazz","Violoncel: pedagogi-compozitori","Muzică românească"];
+function worksList(c){
+  const fld=(l,v)=>v&&v!=="—"?`<dt>${l}</dt><dd>${v}</dd>`:"";
+  const items=c.w.map(w=>`<li><b>${w[0]}</b>${w[1]&&w[1]!=="—"?`<span class="yr">${w[1]}</span>`:""}<dl>${fld("Gen",w[2])}${fld("Stil",w[3])}${fld("Formă",w[4])}${fld("Caracter",w[5])}</dl></li>`).join("");
+  return (items?`<ol class="wl">${items}</ol>`:"")+(c.nota?`<p class="wnote">${c.nota}</p>`:"");
+}
+function worksBlock(c){
+  const n=c.w.length;
+  return `<details class="works"><summary><span>Lucrări reprezentative · ${c.n}</span><span class="num">${n?n:"listă incompletă"}</span></summary>${worksList(c)}</details>`;
+}
+async function attachWorks(boxEl){
+  await worksReady;if(!COMP.length||!boxEl.isConnected)return;
+  const h2=[...boxEl.querySelectorAll("h2")].find(h=>/contribuțiile lor/.test(h.textContent));if(!h2)return;
+  const used=new Set();let el=h2.nextElementSibling;
+  while(el&&el.tagName!=="H2"){
+    if(el.tagName==="H3"){
+      const t=norm(el.textContent);
+      const hits=COMP.filter(c=>!used.has(c.n)&&c.key.some(k=>k.test(t)));
+      if(hits.length){
+        let after=el;while(after.nextElementSibling&&!/^H[23]$/.test(after.nextElementSibling.tagName)&&!after.nextElementSibling.classList.contains("callout"))after=after.nextElementSibling;
+        after.insertAdjacentHTML("afterend",hits.map(worksBlock).join(""));
+        hits.forEach(c=>used.add(c.n));
+      }
+    }
+    el=el.nextElementSibling;
+  }
+}
+const box=id=>S.box[id]||0;
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const scopeOk=(t,sc)=>sc==="all"||sc==="weak"||t.d===sc;
+
+let view={name:"home"};
+const app=document.getElementById("app");
+function go(v){view=v;render();window.scrollTo(0,0)}
+
+/* ---------- Programa ---------- */
+function homeView(){
+  const read=T.filter(t=>S.read[t.id]).length;
+  const mastered=ALLCARDS.filter(c=>box(c.id)>=3).length;
+  const last=S.tests.length?S.tests[S.tests.length-1]:null;
+  const nextT=T.find(t=>!S.read[t.id]);
+  let h=`<div class="eyebrow">MO 972 bis / 23.XI.2026 · proba scrisă</div>
+  <h1>Programa, lecție cu lecție</h1>
+  <div class="summary">
+    <div><b>${read}/${T.length}</b><span>lecții parcurse</span></div>
+    <div><b>${mastered}/${ALLCARDS.length}</b><span>flashcards stăpânite</span></div>
+    <div><b>${last?last.score+"/"+last.total:"–"}</b><span>ultimul test</span></div>
+  </div>
+  ${nextT?`<div class="continue"><div><small>${read?"Continuă de unde ai rămas":"Începe cu prima lecție"}</small><b>${code(nextT)} ${nextT.t}</b></div><button class="btn primary" data-topic="${nextT.id}">Citește lecția</button></div>`:""}`;
+  for(const d of ["I","II","III"]){
+    h+=`<section class="domain"><div class="domain-head"><span class="rn">${d}</span><h2>${DOM[d]}</h2></div>`;
+    const ts=T.filter(t=>t.d===d);
+    const groups=d==="I"?["A","B"]:[null];
+    for(const g of groups){
+      if(g)h+=`<div class="sub">${SEC[g]}</div>`;
+      h+=`<div class="list">`;
+      for(const t of ts.filter(t=>!g||t.s===g)){
+        const cs=ALLCARDS.filter(c=>c.t===t);
+        const m=cs.map(c=>`<i class="${box(c.id)>=3?"on":""}"></i>`).join("");
+        h+=`<button class="row" data-topic="${t.id}"><span class="code">${code(t)}</span><span class="t">${t.t}</span>
+        <span class="right"><span class="meter" title="flashcards stăpânite">${m}</span><span class="pill ${S.read[t.id]?"read":""}">${S.read[t.id]?"Citit":"Necitit"}</span></span></button>`;
+      }
+      h+=`</div>`;
+    }
+    h+=`</section>`;
+  }
+  h+=`<p class="hint">Progresul se salvează în acest browser. Temele de didactică au și un schelet de răspuns pentru proba scrisă.</p>`;
+  return h;
+}
+
+/* ---------- Lecții (fișiere lectii/<id>.md) ---------- */
+const LES={};
+let readSize=17;try{readSize=+localStorage.getItem(KEY+"-fs")||17}catch(e){}
+async function loadLesson(id){
+  if(LES[id]!==undefined)return LES[id];
+  try{const r=await fetch(`lectii/${id}.txt`);LES[id]=r.ok?await r.text():null}catch(e){LES[id]=null}
+  return LES[id];
+}
+function inl(s){return s.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/(^|[\s(„>])_(.+?)_(?=[\s.,;:)”!?<]|$)/g,"$1<em>$2</em>")}
+function md(src){
+  const out=[];let para=[],list=null,quote=[];
+  const fp=()=>{if(para.length){out.push(`<p>${inl(para.join(" "))}</p>`);para=[]}};
+  const fl=()=>{if(list){out.push(`<${list.t}>${list.items.map(x=>`<li>${inl(x)}</li>`).join("")}</${list.t}>`);list=null}};
+  const fq=()=>{if(quote.length){out.push(`<aside class="callout">${md(quote.join("\n"))}</aside>`);quote=[]}};
+  for(const l of src.replace(/\r/g,"").split("\n")){
+    if(l.startsWith(">")){fp();fl();quote.push(l.replace(/^>\s?/,""));continue}
+    fq();let m;
+    if(m=l.match(/^(#{2,4})\s+(.*)/)){fp();fl();const n=m[1].length;out.push(`<h${n}>${inl(m[2])}</h${n}>`);continue}
+    if(m=l.match(/^-\s+(.*)/)){fp();if(!list||list.t!=="ul"){fl();list={t:"ul",items:[]}}list.items.push(m[1]);continue}
+    if(m=l.match(/^\d+\.\s+(.*)/)){fp();if(!list||list.t!=="ol"){fl();list={t:"ol",items:[]}}list.items.push(m[1]);continue}
+    if(!l.trim()){fp();fl();continue}
+    if(list){list.items[list.items.length-1]+=" "+l.trim();continue}
+    para.push(l.trim());
+  }
+  fp();fl();fq();return out.join("");
+}
+async function fillLesson(id){
+  const box=document.getElementById("lesson");if(!box)return;
+  const src=await loadLesson(id);
+  if(view.name!=="topic"||view.id!==id||(view.tab||"lectie")!=="lectie")return;
+  if(!src){box.innerHTML=`<p class="loading">Lecția pentru această temă nu este încă disponibilă. Între timp poți folosi fișa de recapitulare.</p>`;return}
+  box.innerHTML=md(src);
+  const hs=[...box.querySelectorAll("h2")];hs.forEach((h,i)=>h.id="s"+i);
+  const words=src.split(/\s+/).length;
+  document.getElementById("toc").innerHTML=hs.length?`<h3>Cuprins · aprox. ${Math.max(1,Math.round(words/180))} min de citit</h3><ol>${hs.map((h,i)=>`<li><button data-scroll="s${i}">${h.textContent}</button></li>`).join("")}</ol>`:"";
+  document.getElementById("toc").hidden=!hs.length;
+  document.getElementById("lesson-end").hidden=false;
+  attachWorks(box);
+}
+
+/* ---------- Compozitori ---------- */
+let compQ="";
+function compListHTML(){
+  const q=norm(compQ.trim());
+  const list=COMP.filter(c=>!q||norm(c.n).includes(q)||c.w.some(w=>norm(w[0]).includes(q)));
+  if(!COMP.length)return `<p class="loading">Se încarcă catalogul…</p>`;
+  if(!list.length)return `<p class="muted">Niciun compozitor sau nicio lucrare nu se potrivește cu „${compQ.replace(/</g,"&lt;")}”.</p>`;
+  let h="";
+  for(const ep of EPOCI){
+    const g=list.filter(c=>c.e===ep);if(!g.length)continue;
+    h+=`<div class="cgroup">${ep} · ${g.length}</div>`;
+    h+=g.map(c=>{
+      const links=(c.l||[]).map(id=>T.find(t=>t.id===id)).filter(Boolean).map(t=>`<button data-topic="${t.id}">${code(t)} ${t.t}</button>`).join("");
+      return `<details class="works comp"${q?" open":""}><summary><span>${c.n}<span class="yrs">${c.a}</span></span><span class="num">${c.w.length||"—"}</span></summary>${worksList(c)}${links?`<div class="clinks">${links}</div>`:""}</details>`;
+    }).join("");
+  }
+  return h;
+}
+function compView(){
+  const total=COMP.reduce((s,c)=>s+c.w.length,0);
+  return `<div class="eyebrow">Catalog de lucrări</div><h1>Compozitori</h1>
+  <p class="muted notes">${COMP.length?`${COMP.length} de compozitori și ${total} de lucrări, fiecare cu anul, genul, stilul, forma și caracterul. Câmpurile pe care nu le-am putut verifica sunt omise.`:"Se încarcă catalogul…"}</p>
+  <div class="csearch"><input id="csearch" type="search" placeholder="Caută un compozitor sau o lucrare" value="${compQ.replace(/"/g,"&quot;")}" aria-label="Caută"></div>
+  <div id="clist">${compListHTML()}</div>`;
+}
+document.addEventListener("input",e=>{if(e.target.id==="csearch"){compQ=e.target.value;const l=document.getElementById("clist");if(l)l.innerHTML=compListHTML()}});
+
+/* întrebări generate din catalog: „Cine a compus…?” */
+function worksQuestions(n){
+  const pool=COMP.filter(c=>c.w.length>=4&&!c.n.includes(","));
+  const out=[];
+  for(let k=0;k<n*3&&out.length<n;k++){
+    const c=pool[Math.floor(Math.random()*pool.length)];const w=c.w[Math.floor(Math.random()*c.w.length)];
+    if(out.some(o=>o.q[0].includes(w[0])))continue;
+    let others=shuffle(pool.filter(x=>x!==c&&x.e===c.e));if(others.length<3)others=others.concat(shuffle(pool.filter(x=>x!==c&&x.e!==c.e)));
+    const opts=shuffle([c,...others.slice(0,3)]);
+    const t=T.find(x=>x.id===(c.l||[])[0])||T[0];
+    const meta=[w[2],w[1]!=="—"?w[1]:""].filter(Boolean).join(", ");
+    out.push({id:"w-"+norm(w[0]).slice(0,40),t,q:[`Cine a compus „${w[0]}”${meta?` (${meta})`:""}?`,opts.map(o=>o.n),opts.indexOf(c),[w[2],w[3],w[4],w[5]].filter(v=>v&&v!=="—").join(" · ")]});
+  }
+  return out;
+}
+
+/* ---------- Temă ---------- */
+function topicView(id){
+  const i=T.findIndex(t=>t.id===id),t=T[i],next=T[i+1],tab=view.tab||"lectie";
+  const tabs=`<div class="tabs" role="tablist">${[["lectie","Lecția completă"],["fisa","Fișă de recapitulare"],["verif",`Verifică-te (${t.qz.length})`]].map(([k,l])=>`<button role="tab" aria-selected="${tab===k}" data-tab="${k}">${l}</button>`).join("")}</div>`;
+  let h=`<button class="back" data-go="home">← Programa</button>
+  <div class="eyebrow">${code(t)} · ${DOM[t.d]}</div><h1>${t.t}</h1>${tabs}`;
+  if(tab==="lectie"){
+    h+=`<div class="lesson-tools"><span class="pill ${S.read[t.id]?"read":""}">${S.read[t.id]?"Lecție parcursă":"Necitită"}</span>
+      <span class="fs"><button data-fs="-1" aria-label="Text mai mic">A−</button><button data-fs="1" aria-label="Text mai mare">A+</button></span></div>
+    <nav class="toc" id="toc" hidden></nav>
+    <article class="lesson" id="lesson" style="--read:${readSize}px"><p class="loading">Se încarcă lecția…</p></article>
+    <div class="lesson-end actions" id="lesson-end" hidden>
+      <button class="btn ${S.read[t.id]?"":"primary"}" data-mark="${t.id}">${S.read[t.id]?"Lecție parcursă ✓":"Am parcurs lecția"}</button>
+      <button class="btn" data-tab="verif">Verifică-te</button>
+      ${next?`<button class="btn" data-topic="${next.id}">Următoarea: ${code(next)} →</button>`:""}
+    </div>`;
+    return h;
+  }
+  if(tab==="verif"){
+    t.qz.forEach((q,qi)=>{h+=qBlock(q,`tq-${t.id}-${qi}`)});
+    h+=`<div class="actions"><button class="btn" data-cards-topic="${t.id}">Flashcards din temă</button>${next?`<button class="btn" data-topic="${next.id}">Următoarea: ${code(next)} →</button>`:""}</div>`;
+    return h;
+  }
+  h+=`<div class="notes"><ul>${t.pts.map(p=>`<li>${p}</li>`).join("")}</ul></div>`;
+  if(t.cello)h+=`<div class="box cello"><h3>La violoncel</h3><ul>${t.cello.map(c=>`<li>${c}</li>`).join("")}</ul></div>`;
+  if(t.plan)h+=`<div class="box plan"><h3>Schelet de răspuns la proba scrisă</h3><ol>${t.plan.map(c=>`<li>${c}</li>`).join("")}</ol></div>`;
+  h+=`<div class="actions">
+    <button class="btn ${S.read[t.id]?"":"primary"}" data-mark="${t.id}">${S.read[t.id]?"Marcată ca citită ✓":"Marchează ca citită"}</button>
+    <button class="btn" data-cards-topic="${t.id}">Flashcards din temă</button>
+    ${next?`<button class="btn" data-topic="${next.id}">Următoarea: ${code(next)} →</button>`:""}
+  </div>`;
+  return h;
+}
+function qBlock(q,key,order){
+  order=order||shuffle(q[1].map((_,i)=>i));
+  return `<div class="q" data-key="${key}" data-correct="${q[2]}"><p>${q[0]}</p><div class="opts">${order.map(o=>`<button class="opt" data-opt="${o}">${q[1][o]}</button>`).join("")}</div><div class="expl" hidden></div></div>`;
+}
+function answer(qEl,opt,q){
+  const correct=+qEl.dataset.correct;
+  qEl.querySelectorAll(".opt").forEach(b=>{b.disabled=true;const o=+b.dataset.opt;if(o===correct)b.classList.add("ok");else if(o===opt)b.classList.add("no")});
+  const ex=qEl.querySelector(".expl");ex.hidden=false;
+  ex.innerHTML=`<b>${opt===correct?"Corect.":"Răspunsul corect: "+q[1][correct]+"."}</b> ${q[3]}`;
+  return opt===correct;
+}
+
+/* ---------- Flashcards ---------- */
+let cs=null;
+function scopeSelect(id,withWeak){
+  return `<select id="${id}"><option value="all">Toată programa</option><option value="I">I. Istoria muzicii</option><option value="II">II. Forme și genuri</option><option value="III">III. Didactica specialității</option>${withWeak?`<option value="weak">Doar ce nu știu încă</option>`:""}</select>`;
+}
+function startCards(scope,topicId){
+  let pool=ALLCARDS.filter(c=>topicId?c.t.id===topicId:scopeOk(c.t,scope));
+  if(scope==="weak")pool=pool.filter(c=>box(c.id)<3);
+  pool=shuffle(pool).sort((a,b)=>box(a.id)-box(b.id)).slice(0,topicId?99:15);
+  cs={deck:pool,i:0,flip:false,known:0};go({name:"cards"});
+}
+function cardsView(){
+  if(!cs){
+    const due=ALLCARDS.filter(c=>box(c.id)<3).length;
+    return `<div class="eyebrow">Repetiție cu cutii Leitner</div><h1>Flashcards</h1>
+    <p class="muted notes">Cardurile pe care nu le știi revin mai des. Un card e „stăpânit” după trei răspunsuri corecte la rând. Mai ai <span class="num">${due}</span> din ${ALLCARDS.length} de consolidat.</p>
+    <div class="setup"><label for="cscope">Ce repeți</label>${scopeSelect("cscope",true)}<div><button class="btn primary" data-start-cards>Începe (15 carduri)</button></div></div>`;
+  }
+  if(!cs.deck.length)return `<h1>Nimic de repetat aici</h1><p class="muted">Toate cardurile din această selecție sunt stăpânite.</p><div class="actions"><button class="btn" data-reset-cards>Altă selecție</button></div>`;
+  if(cs.i>=cs.deck.length)return `<div class="eyebrow">Sesiune încheiată</div><div class="result">${cs.known}/${cs.deck.length}</div><p class="muted">carduri știute din prima.</p><div class="actions"><button class="btn primary" data-reset-cards>Altă sesiune</button><button class="btn" data-go="home">Înapoi la programă</button></div>`;
+  const c=cs.deck[cs.i];
+  return `<button class="back" data-reset-cards>← Alege altă selecție</button>
+  <div class="hint num">${cs.i+1} / ${cs.deck.length} · ${code(c.t)} ${c.t.t}</div>
+  <div class="progress"><i style="width:${cs.i/cs.deck.length*100}%"></i></div>
+  <div class="card"><div class="front">${c.q}</div>${cs.flip?`<div class="back-side">${c.a}</div>`:""}</div>
+  <div class="actions">${cs.flip?`<button class="btn bad" data-know="0">Încă nu (1)</button><button class="btn good" data-know="1">Știu (2)</button>`:`<button class="btn primary" data-flip>Arată răspunsul (spațiu)</button>`}</div>`;
+}
+
+/* ---------- Test ---------- */
+let ts=null;
+function testView(){
+  if(!ts){
+    const hist=S.tests.slice(-5).reverse();
+    return `<div class="eyebrow">Grilă</div><h1>Test de verificare</h1>
+    <p class="muted notes">Întrebări alese la întâmplare, cu explicație după fiecare răspuns. La final vezi temele de recitit.</p>
+    <div class="setup"><label for="tscope">Din ce domeniu</label>${scopeSelect("tscope",false).replace("</select>",`<option value="works">Lucrări: cine a compus?</option></select>`)}
+    <label for="tcount">Număr de întrebări</label><select id="tcount"><option>10</option><option>20</option><option value="999">Toate</option></select>
+    <div><button class="btn primary" data-start-test>Începe testul</button></div></div>
+    ${hist.length?`<div class="section-title"><h2>Ultimele teste</h2></div><ul class="wrong-list">${hist.map(x=>`<li><span class="num">${x.score}/${x.total}</span> · ${x.scope} · <span class="muted">${x.date}</span></li>`).join("")}</ul>`:""}`;
+  }
+  if(ts.i>=ts.qs.length){
+    const wrongT=[...new Set(ts.wrong.map(w=>w.t))];
+    return `<div class="eyebrow">Rezultat</div><div class="result">${ts.score}/${ts.qs.length}</div>
+    <p class="muted">${ts.score===ts.qs.length?"Toate corecte.":"Teme de recitit:"}</p>
+    ${wrongT.length?`<ul class="wrong-list">${wrongT.map(t=>`<li><span class="num muted">${code(t)}</span> ${t.t} — <button class="link" data-topic="${t.id}">deschide tema</button></li>`).join("")}</ul>`:""}
+    <div class="actions"><button class="btn primary" data-reset-test>Test nou</button></div>`;
+  }
+  const x=ts.qs[ts.i];
+  return `<button class="back" data-reset-test>← Renunță</button>
+  <div class="hint num">Întrebarea ${ts.i+1} / ${ts.qs.length} · scor ${ts.score} · ${code(x.t)}</div>
+  <div class="progress"><i style="width:${ts.i/ts.qs.length*100}%"></i></div>
+  <div style="margin-top:16px">${qBlock(x.q,"test")}</div>
+  <div class="actions" id="tnext" hidden><button class="btn primary" data-next-q>${ts.i+1<ts.qs.length?"Următoarea":"Vezi rezultatul"}</button></div>`;
+}
+
+/* ---------- randare & evenimente ---------- */
+function render(){
+  document.querySelectorAll("#nav button").forEach(b=>b.setAttribute("aria-current",String(b.dataset.go===(view.name==="topic"?"home":view.name))));
+  app.innerHTML=view.name==="topic"?topicView(view.id):view.name==="cards"?cardsView():view.name==="test"?testView():view.name==="comp"?compView():homeView();
+  if(view.name==="topic"&&(view.tab||"lectie")==="lectie")fillLesson(view.id);
+}
+document.addEventListener("click",e=>{
+  const el=e.target.closest("button");if(!el)return;const d=el.dataset;
+  if(d.go){if(d.go==="cards"&&view.name!=="cards")cs=null;if(d.go==="test"&&view.name!=="test")ts=null;go({name:d.go});return}
+  if(d.topic){go({name:"topic",id:d.topic});return}
+  if(d.mark){S.read[d.mark]=!S.read[d.mark];save();
+    const b=document.querySelectorAll(`[data-mark="${d.mark}"]`);b.forEach(x=>{x.textContent=S.read[d.mark]?(view.tab&&view.tab!=="lectie"?"Marcată ca citită ✓":"Lecție parcursă ✓"):"Am parcurs lecția";x.classList.toggle("primary",!S.read[d.mark])});
+    const p=document.querySelector(".lesson-tools .pill");if(p){p.textContent=S.read[d.mark]?"Lecție parcursă":"Necitită";p.classList.toggle("read",!!S.read[d.mark])}
+    if(!document.getElementById("lesson"))render();return}
+  if(d.tab){view.tab=d.tab;render();window.scrollTo(0,0);return}
+  if(d.scroll){const s=document.getElementById(d.scroll);if(s)s.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});return}
+  if(d.fs){readSize=Math.min(22,Math.max(14,readSize+ +d.fs));try{localStorage.setItem(KEY+"-fs",readSize)}catch(e){}const a=document.getElementById("lesson");if(a)a.style.setProperty("--read",readSize+"px");return}
+  if("cardsTopic" in d){startCards("all",d.cardsTopic);return}
+  if("startCards" in d){startCards(document.getElementById("cscope").value);return}
+  if("resetCards" in d){cs=null;render();return}
+  if("flip" in d){cs.flip=true;render();return}
+  if("know" in d){knowCard(d.know==="1");return}
+  if("startTest" in d){
+    const sc=document.getElementById("tscope").value,n=+document.getElementById("tcount").value;
+    const qs=sc==="works"?worksQuestions(Math.min(n,60)):shuffle(ALLQ.filter(q=>scopeOk(q.t,sc))).slice(0,n);
+    if(!qs.length)return;
+    ts={qs,i:0,score:0,wrong:[],scope:sc==="all"?"Toată programa":sc==="works"?"Lucrări și compozitori":"Domeniul "+sc};go({name:"test"});return}
+  if("resetTest" in d){ts=null;render();return}
+  if("nextQ" in d){ts.i++;if(ts.i>=ts.qs.length){S.tests.push({score:ts.score,total:ts.qs.length,scope:ts.scope,date:new Date().toLocaleDateString("ro-RO")});S.tests=S.tests.slice(-20);save()}render();window.scrollTo(0,0);return}
+  if("opt" in d){
+    const qEl=el.closest(".q");const key=qEl.dataset.key;
+    if(key==="test"){const x=ts.qs[ts.i];const ok=answer(qEl,+d.opt,x.q);if(ok)ts.score++;else ts.wrong.push(x);document.getElementById("tnext").hidden=false}
+    else{const[,tid,qi]=key.split("-");const t=T.find(t=>t.id===tid);answer(qEl,+d.opt,t.qz[+qi])}
+  }
+});
+function knowCard(ok){
+  const c=cs.deck[cs.i];
+  S.box[c.id]=ok?Math.min(box(c.id)+1,4):0;if(ok)cs.known++;save();
+  cs.i++;cs.flip=false;render();
+}
+document.addEventListener("keydown",e=>{
+  if(view.name!=="cards"||!cs||cs.i>=cs.deck.length||!cs.deck.length)return;
+  if(e.target.tagName==="SELECT")return;
+  if(e.key===" "&&!cs.flip){e.preventDefault();cs.flip=true;render()}
+  else if(cs.flip&&(e.key==="1"||e.key==="2"))knowCard(e.key==="2");
+});
+render();
+worksReady.then(()=>{if(view.name==="comp")render()});
+loadExtras().then(()=>{
+  const reading=view.name==="topic"&&(view.tab||"lectie")==="lectie";
+  if(reading){const t=T.find(x=>x.id===view.id),b=document.querySelector('[data-tab="verif"]');if(t&&b)b.textContent=`Verifică-te (${t.qz.length})`;return}
+  if(view.name==="cards"&&cs)return;if(view.name==="test"&&ts)return;
+  render();
+});
+</script>
+
+<script>if("serviceWorker" in navigator){addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}</script>
+</body>
+</html>

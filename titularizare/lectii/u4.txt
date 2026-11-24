@@ -1,0 +1,211 @@
+## Clasicismul muzical: termen și limite
+
+Prin **clasicism muzical** (sau clasicism vienez) se înțelege stilul dominant în muzica europeană aproximativ între **1750 și 1827**: de la moartea lui Bach până la moartea lui Beethoven. Centrul vieții muzicale este **Viena**, unde au trăit și creat cei trei mari compozitori ai epocii: **Joseph Haydn, Wolfgang Amadeus Mozart și Ludwig van Beethoven**. De aceea se vorbește despre „clasicii vienezi”.
+
+Cuvântul „clasic” are aici două sensuri: pe de o parte, stilul urmărește idealul antic de echilibru, proporție și claritate; pe de altă parte, operele acestor compozitori au devenit „clasice”, adică modele de valoare permanentă.
+
+## Contextul istoric și cultural
+
+Clasicismul coincide cu **Iluminismul** (epoca luminilor), care pune accent pe rațiune, pe natural, pe educație și pe ideea de progres. Este epoca enciclopediștilor francezi, a „despotismului luminat” (Iosif al II-lea în Austria, Frederic cel Mare în Prusia) și, la sfârșitul ei, a **Revoluției franceze** (1789) și a războaielor napoleoniene.
+
+Viața muzicală se schimbă:
+
+- **Burghezia** devine un public tot mai important, alături de aristocrație.
+- Apare **concertul public cu bilet**: la Paris funcționează din 1725 _Concert spirituel_, iar la Londra, Viena și Leipzig se organizează serii de concerte publice.
+- Se dezvoltă **editarea muzicală** și muzica pentru amatori; **pianul** (pianoforte) înlocuiește treptat clavecinul.
+- Muzicianul trece de la statutul de servitor al unei curți (Haydn la familia Esterházy) la cel de artist independent (Mozart după 1781, Beethoven).
+
+## Premisele apariției stilului clasic
+
+Stilul clasic nu apare brusc. El se formează între 1720 și 1770, din mai multe surse.
+
+### Stilul galant și stilul sensibil
+
+Ca reacție la complexitatea polifonică a barocului târziu, apare **stilul galant**: muzică ușoară, elegantă, cu o melodie ornamentată în vocea de sus și un acompaniament simplu. În spațiul german, mai ales în nordul Germaniei, se dezvoltă **stilul sensibil** (_empfindsamer Stil_), care caută expresia sentimentelor intime, cu schimbări bruște de dispoziție, pauze și ornamente expresive.
+
+### Domenico Scarlatti (1685–1757)
+
+Fiul lui Alessandro Scarlatti, născut la Napoli, Domenico a petrecut cea mai mare parte a vieții la curțile Portugaliei și Spaniei, ca profesor de clavecin al prințesei Maria Barbara. A scris **555 de sonate pentru clavecin**, dintre care prima culegere tipărită se numește _Essercizi per gravicembalo_ (1738). Sonatele sunt de obicei într-o singură mișcare, **bipartite** (două secțiuni, fiecare repetată), cu modulație la dominantă în prima parte și revenire în tonalitatea de bază în a doua, ceea ce anticipează forma de sonată. Scarlatti inovează tehnica instrumentului (încrucișarea mâinilor, sunete repetate rapid, salturi mari, acorduri cu clustere disonante) și preia ritmuri și sonorități ale muzicii populare spaniole, cum ar fi imitarea chitarei.
+
+### Fiii lui Johann Sebastian Bach
+
+- **Wilhelm Friedemann Bach** (1710–1784), organist, cel mai apropiat de stilul tatălui.
+- **Carl Philipp Emanuel Bach** (1714–1788), clavecinist la curtea lui Frederic cel Mare la Berlin, apoi director muzical la Hamburg. Principalul reprezentant al **stilului sensibil**. Tratatul său _Încercare asupra adevăratului mod de a cânta la clavir_ (1753) a fost studiat de Haydn și Beethoven. A scris numeroase sonate pentru clavir, simfonii și concerte. Haydn și Mozart l-au considerat un maestru.
+- **Johann Christian Bach** (1735–1782), mezinul, numit „Bach-ul londonez”. A studiat în Italia, apoi s-a stabilit la Londra, unde a organizat cu Carl Friedrich Abel o serie de concerte publice. Stilul său cantabil și elegant l-a influențat direct pe Mozart, pe care l-a cunoscut copil, în 1764.
+
+### Școala de la Mannheim
+
+La curtea principelui elector Carl Theodor, la **Mannheim**, a funcționat în jurul anului 1750 cea mai bună orchestră a Europei. Fondatorul școlii este violonistul și compozitorul ceh **Johann Stamitz** (1717–1757), urmat de Christian Cannabich, Franz Xaver Richter și Anton Filtz.
+
+Caracteristicile școlii de la Mannheim:
+
+- o **disciplină orchestrală** fără precedent: arcușuri unitare, intonație îngrijită, precizie de ansamblu;
+- **crescendo-ul orchestral** amplu, gradat (spre deosebire de dinamica terasată barocă), care producea un efect spectaculos asupra publicului;
+- efecte caracteristice, cum ar fi **„racheta Mannheim”** (o linie melodică ce urcă rapid pe arpegiul unui acord) și „suspinul” (apogiatura descendentă);
+- **simfonia în patru mișcări**, cu menuetul introdus ca a treia mișcare;
+- abandonarea treptată a basului continuu și emanciparea suflătorilor (clarineții apar în orchestra de la Mannheim).
+
+## Repere stilistice ale clasicismului
+
+- **Melodia** devine elementul principal: cantabilă, clară, construită din **fraze simetrice** (de obicei de 4 + 4 măsuri), cu întrebare și răspuns.
+- **Armonia** este clară, funcțională, cu ritm armonic mai lent decât în baroc. Acompaniamentul tipic pentru pian este **basul Alberti** (acorduri desfăcute în arpegii, la mâna stângă).
+- **Omofonia** (melodie acompaniată) înlocuiește polifonia ca textură principală; contrapunctul revine însă în secțiunile de dezvoltare și în finalurile lui Mozart și Beethoven.
+- **Contrastul** apare în interiorul aceleiași mișcări (temă energică și temă cantabilă), spre deosebire de unitatea de afect din baroc.
+- **Forma de sonată** devine principiul de construcție dominant, aplicat în prima mișcare a sonatelor, simfoniilor, cvartetelor și concertelor (vezi lecția despre forme).
+- **Dinamica** se diversifică: crescendo, decrescendo, sforzando.
+- **Orchestra clasică** se stabilizează: coarde, câte două flaute, oboaie, clarinete, fagoturi, corni, trompete și timpani. Dispare basul continuu.
+
+## Evoluția genurilor muzicale
+
+### Genurile camerale
+
+- **Cvartetul de coarde** (două viori, violă, violoncel) devine genul cameral cel mai prestigios, „o conversație între patru oameni inteligenți” (expresia îi aparține lui Goethe). Haydn îl fixează; Mozart și Beethoven îl duc la apogeu.
+- **Trio-ul cu pian** (pian, vioară, violoncel), **cvintetul**, **sonata pentru pian** și **sonata pentru pian și un alt instrument**. La început, în sonata „pentru pian cu acompaniament de vioară”, instrumentul de coarde avea un rol secundar; treptat devine partener egal.
+
+### Genurile simfonice
+
+- **Simfonia**, care se naște din uvertura italiană, ajunge la forma în patru mișcări: Allegro (adesea cu introducere lentă), mișcare lentă, menuet (la Beethoven scherzo) și final rapid.
+- **Concertul solistic**, în trei mișcări, cu dubla expoziție și cadența solistului în prima mișcare.
+- **Uvertura** de operă și uvertura de concert.
+
+### Genurile vocal-instrumentale și vocal-dramatice
+
+- **Missa** și **Requiemul** (Requiemul lui Mozart, 1791, rămas neterminat și completat de elevul său Franz Xaver Süssmayr), **oratoriul** (Haydn: _Creațiunea_, 1798, și _Anotimpurile_, 1801).
+- **Opera**: opera seria, opera buffa, Singspiel-ul, reforma lui Gluck (vezi lecția precedentă) și sinteza mozartiană.
+
+## Joseph Haydn (1732–1809)
+
+### Viața
+
+Haydn s-a născut la Rohrau, în Austria Inferioară, într-o familie modestă. A fost corist la catedrala Sfântul Ștefan din Viena și s-a format în mare parte singur, studiind lucrările lui C. P. E. Bach. Din **1761** a intrat în serviciul familiei princiare **Esterházy**, la Eisenstadt și apoi la palatul Eszterháza, unde a rămas aproape trei decenii, ca vicecapelmaistru și apoi capelmaistru. Dispunea de o orchestră proprie și de un teatru de operă. Despre această perioadă spunea: „Eram izolat de lume, nimeni nu mă putea încurca, așa că am fost obligat să devin original.”
+
+După 1790 este liber și călătorește de două ori la **Londra** (1791–1792 și 1794–1795), invitat de impresarul Johann Peter Salomon, unde are un succes imens și pentru care scrie cele 12 **Simfonii londoneze**. Ultimii ani îi petrece la Viena, unde scrie marile misse și oratoriile.
+
+### Creația
+
+- **Simfonii**: 104 numerotate. Printre cele cunoscute: nr. 45 „Adio” (în care muzicienii părăsesc pe rând scena, o aluzie către prinț că orchestra are nevoie de concediu), nr. 94 „Surpriza”, nr. 100 „Militara”, nr. 101 „Ceasornicul”, nr. 104 „Londra”. Haydn este numit **„părintele simfoniei”**: a fixat ciclul în patru mișcări, cu introducere lentă, și a dezvoltat tehnica prelucrării tematice.
+- **Cvartete de coarde**: 68. Cvartetele op. 33 (1781) au fost anunțate de Haydn ca scrise „într-un mod cu totul nou și special”: toate cele patru instrumente participă la prelucrarea motivelor. Cvartetul op. 76 nr. 3 „Împăratul” conține tema imnului imperial austriac, preluată mai târziu ca imn al Germaniei.
+- **Sonate pentru pian** (peste 60), trio-uri, concerte (pentru trompetă, pentru violoncel).
+- **Oratorii**: _Creațiunea_ și _Anotimpurile_; misse; opere (scrise pentru teatrul de la Eszterháza).
+
+Haydn a fost profesor al lui Beethoven și prieten apropiat al lui Mozart, căruia acesta i-a dedicat șase cvartete.
+
+## Wolfgang Amadeus Mozart (1756–1791)
+
+### Viața
+
+Mozart s-a născut la **Salzburg**, fiul violonistului și pedagogului Leopold Mozart. Copil-minune, a cântat de la șase ani la curțile Europei (München, Viena, Paris, Londra), împreună cu sora sa Nannerl. Călătoriile, mai ales cele în Italia, l-au pus în contact cu toate stilurile epocii. A fost angajat la curtea arhiepiscopului de Salzburg, dar, după un conflict cu arhiepiscopul Colloredo, s-a stabilit în **1781 la Viena** ca muzician independent: pianist, profesor, compozitor. A murit la 35 de ani, în timp ce lucra la Requiem.
+
+### Creația
+
+Mozart a scris peste 600 de lucrări, catalogate de Ludwig von Köchel (de aici abrevierea **K.** sau KV).
+
+- **Simfonii**: 41, dintre care ultimele trei au fost compuse în 1788 în doar câteva săptămâni: nr. 39 în Mi bemol major, nr. 40 în sol minor, nr. 41 în Do major „Jupiter”, cu un final ce combină forma de sonată cu fugato-ul.
+- **Concerte pentru pian**: 27. Mozart este cel care a dat concertului pentru pian forma clasică, cu un dialog real între solist și orchestră. De asemenea, 5 concerte pentru vioară, Concertul pentru clarinet, concertele pentru corn, Simfonia concertantă pentru vioară și violă.
+- **Muzică de cameră**: cvartetele dedicate lui Haydn, cvintetele de coarde, Cvintetul cu clarinet, sonate pentru vioară și pian.
+- **Sonate pentru pian**, variațiuni, fantezii.
+- **Opere** (vezi lecția despre spectacolul vocal-dramatic): _Răpirea din Serai_, _Nunta lui Figaro_, _Don Giovanni_, _Così fan tutte_, _Flautul fermecat_, _La clemenza di Tito_.
+- **Muzică religioasă**: Missa încoronării, Missa în do minor, **Requiem** (neterminat).
+
+Muzica lui Mozart se caracterizează prin perfecțiunea formei, melodica de o mare frumusețe, inspirată din arta vocală, claritatea și echilibrul, dar și prin profunzimea expresiei, cu umbre dramatice sub aparența seninătății.
+
+## Ludwig van Beethoven (1770–1827)
+
+### Viața
+
+Beethoven s-a născut la **Bonn**, într-o familie de muzicieni ai curții. În **1792** s-a mutat la **Viena** pentru a studia cu Haydn (și ulterior cu Albrechtsberger și Salieri). S-a impus mai întâi ca pianist virtuoz și improvizator. Spre 1800 apar primele semne ale **surzeniei**, care va deveni totală în ultimii ani. În 1802 scrie **Testamentul de la Heiligenstadt**, o scrisoare către frații săi în care mărturisește disperarea și hotărârea de a trăi pentru artă. Beethoven a trăit din concerte, editarea lucrărilor și pensii acordate de aristocrați admiratori, fiind primul mare compozitor cu adevărat independent.
+
+### Cele trei perioade de creație
+
+1. **Perioada de formare** (până în jurul anului 1802), în care pornește de la modelele lui Haydn și Mozart: primele două simfonii, primele concerte pentru pian, sonatele pentru pian până la „Patetica” (op. 13) și „Sonata lunii” (op. 27 nr. 2), cvartetele op. 18.
+2. **Perioada de maturitate, „eroică”** (aprox. 1803–1814): **Simfonia a III-a „Eroica”** (inițial dedicată lui Napoleon), Simfoniile a V-a, a VI-a „Pastorala”, a VII-a și a VIII-a, Concertul pentru vioară, Concertele pentru pian nr. 4 și 5 („Împăratul”), sonatele „Waldstein” și „Appassionata”, cvartetele „Razumovski” op. 59, opera **_Fidelio_** (versiunea finală 1814).
+3. **Perioada târzie** (aprox. 1815–1827): ultimele cinci sonate pentru pian (inclusiv „Hammerklavier” op. 106), **Missa solemnis**, **Simfonia a IX-a** (1824), al cărei final introduce soliști vocali și cor pe _Oda bucuriei_ de Schiller, ultimele cvartete și _Marea fugă_.
+
+### Importanța lui Beethoven
+
+Beethoven duce formele clasice la limita lor:
+
+- **Dezvoltarea tematică** devine motorul formei: lucrări întregi se nasc din celule motivice scurte (motivul de patru note din Simfonia a V-a).
+- Secțiunile de dezvoltare și codele se amplifică.
+- **Scherzo-ul** înlocuiește menuetul.
+- Mișcările unui ciclu se leagă între ele, iar finalul devine punctul culminant al lucrării.
+- Muzica exprimă idei (lupta, eroismul, fraternitatea universală) și stări subiective.
+
+Prin toate acestea, Beethoven încheie clasicismul și deschide **romantismul**.
+
+> **Repertoriu pentru violoncel din epoca clasică**
+>
+> - **Luigi Boccherini** (1743–1805), violoncelist și compozitor italian stabilit la Madrid, contemporan cu Haydn: concerte pentru violoncel (cel mai cunoscut, în Si bemol major), sonate, peste o sută de cvintete de coarde cu două violoncele.
+> - **Haydn**: Concertul în Do major (Hob. VIIb:1, descoperit abia în 1961 la Praga) și Concertul în Re major (Hob. VIIb:2, 1783).
+> - **Beethoven**: cinci **sonate pentru pian și violoncel**: op. 5 nr. 1 și 2 (1796), op. 69 în La major (1808), op. 102 nr. 1 și 2 (1815); trei serii de variațiuni pentru pian și violoncel (două pe teme din _Flautul fermecat_ de Mozart, una pe o temă din _Iuda Macabeul_ de Händel); **Concertul triplu** op. 56 pentru pian, vioară, violoncel și orchestră. Sonatele op. 5 sunt considerate primele sonate în care violoncelul devine partener egal pianului; op. 102 nr. 2 se încheie cu o fugă.
+
+## Reprezentanți și contribuțiile lor
+
+### Domenico Scarlatti (1685–1757)
+
+1. Scrie **555 de sonate** pentru clavecin, majoritatea într-o singură mișcare.
+2. Folosește structura **bipartită** cu modulație la dominantă, care anticipează forma de sonată.
+3. Lărgește tehnica instrumentului: încrucișarea mâinilor, note repetate, salturi mari.
+4. Introduce elemente ale muzicii populare spaniole (imitarea chitarei, ritmuri de dans).
+5. Folosește disonanțe îndrăznețe (acorduri cu sunete alăturate) pentru efecte de culoare.
+
+### Carl Philipp Emanuel Bach (1714–1788)
+
+1. Este principalul reprezentant al **stilului sensibil** (_Empfindsamkeit_).
+2. Scrie tratatul _Încercare asupra adevăratului mod de a cânta la clavir_ (1753), studiat de Haydn și Beethoven.
+3. Dezvoltă **sonata pentru clavir** ca gen expresiv, cu contraste bruște.
+4. Scrie simfonii pentru coarde cu un dramatism neobișnuit.
+5. Folosește fantezia liberă, fără măsură, ca mijloc de expresie personală.
+6. Face legătura dintre stilul tatălui său și clasicismul vienez.
+
+### Johann Christian Bach (1735–1782)
+
+1. Aduce la Londra stilul italian cantabil, numindu-se „Bach-ul londonez”.
+2. Organizează, cu C. F. Abel, una dintre primele **serii de concerte publice** cu abonament.
+3. Contribuie la formarea concertului pentru pian.
+4. Influențează direct pe Mozart copil, pe care îl cunoaște în 1764.
+5. Scrie simfonii și opere în stilul galant.
+
+### Johann Stamitz (1717–1757) și Școala de la Mannheim
+
+1. Creează la Mannheim cea mai disciplinată orchestră a epocii.
+2. Introduce **crescendo-ul orchestral** gradat.
+3. Folosește efecte tipice: „racheta Mannheim”, „suspinul”, tremolo-ul.
+4. Fixează **simfonia în patru mișcări**, cu menuet.
+5. Contribuie la renunțarea la basul continuu și la emanciparea suflătorilor (clarineții).
+6. Influențează simfonismul lui Haydn și Mozart.
+
+### Joseph Haydn (1732–1809)
+
+1. Fixează **simfonia clasică** (104 simfonii) și este numit „părintele simfoniei”.
+2. Fixează **cvartetul de coarde** (68 de cvartete), cu toate instrumentele participând la discurs (op. 33).
+3. Dezvoltă **prelucrarea tematică**: lucrări întregi construite din motive scurte.
+4. Introduce introducerea lentă și umorul muzical (simfoniile „Surpriza”, „Adio”).
+5. Scrie oratoriile _Creațiunea_ și _Anotimpurile_.
+6. Este profesorul lui Beethoven și prietenul lui Mozart.
+
+### Wolfgang Amadeus Mozart (1756–1791)
+
+1. Duce **concertul pentru pian** la forma clasică (27 de concerte), cu dialog real între solist și orchestră.
+2. Scrie 41 de simfonii, culminând cu ultimele trei (nr. 39, 40, 41 „Jupiter”).
+3. Îmbină forma de sonată cu contrapunctul (finalul Simfoniei „Jupiter”).
+4. Creează capodoperele operei clasice.
+5. Scrie muzică de cameră de vârf (cvartetele dedicate lui Haydn, cvintetele).
+6. Unește echilibrul formal clasic cu o profunzime expresivă care anunță romantismul.
+
+### Ludwig van Beethoven (1770–1827)
+
+1. Amplifică formele clasice: dezvoltări și code extinse (Simfonia a III-a „Eroica”).
+2. Face din **dezvoltarea motivică** motorul formei (Simfonia a V-a).
+3. Înlocuiește menuetul cu **scherzo-ul**.
+4. Introduce vocile și corul în simfonie (Simfonia a IX-a, 1824).
+5. Duce sonata pentru pian (32), cvartetul (16) și sonata pentru violoncel (5) la noi dimensiuni expresive.
+6. Este primul compozitor independent și modelul romanticilor.
+
+> **De reținut**
+>
+> - Clasicismul vienez: aprox. 1750–1827; Haydn, Mozart, Beethoven; context: Iluminismul, concertul public, ascensiunea pianului.
+> - Premise: stilul galant și stilul sensibil; Domenico Scarlatti (555 de sonate bipartite pentru clavecin); fiii lui Bach (C. P. E. – stilul sensibil, J. C. – „Bach-ul londonez”); Școala de la Mannheim (Johann Stamitz: disciplină orchestrală, crescendo, „racheta”, simfonia în patru mișcări cu menuet).
+> - Stil: melodie cantabilă, fraze simetrice, omofonie, bas Alberti, contrast tematic, forma de sonată, orchestra clasică.
+> - Genuri: cvartetul, sonata, simfonia, concertul, missa, oratoriul, opera.
+> - Haydn: 104 simfonii, 68 de cvartete, oratoriile _Creațiunea_ și _Anotimpurile_. Mozart: 41 de simfonii, 27 de concerte pentru pian, opere, Requiem. Beethoven: 9 simfonii, 32 de sonate pentru pian, 16 cvartete, _Fidelio_, Missa solemnis; trei perioade; punte spre romantism.

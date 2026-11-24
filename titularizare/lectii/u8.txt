@@ -1,0 +1,154 @@
+## Folclorul în muzica secolului XX: o schimbare de perspectivă
+
+Școlile naționale ale secolului al XIX-lea foloseau folclorul mai ales ca sursă de melodii, prelucrate cu mijloacele armoniei romantice occidentale: o melodie populară era armonizată în major sau minor, cu acorduri tonale. În secolul XX, compozitorii descoperă că **folclorul autentic**, mai ales cel țărănesc, arhaic, are o logică proprie, foarte diferită de cea a muzicii culte apusene: moduri vechi, pentatonism, ritmuri asimetrice (aksak), heterofonie, ornamentică bogată, parlando rubato, cântare liberă.
+
+Aceste particularități au devenit o sursă de **înnoire a limbajului**. Compozitori precum **George Enescu**, **Béla Bartók** și **Igor Stravinsky** nu se mai mulțumesc să citeze melodii populare, ci extrag din folclor principii de construcție (ritmice, modale, armonice, formale) care stau la baza unui stil personal și modern. Folclorul nu mai este un „decor” național, ci un **limbaj**.
+
+În paralel, apare **etnomuzicologia** științifică: culegerea de teren cu **fonograful**, transcrierea exactă și studiul comparat al muzicii populare. Bartók, Kodály și românul Constantin Brăiloiu au fost printre fondatorii ei.
+
+## Igor Stravinsky (1882–1971)
+
+### Viața
+
+Născut lângă Sankt Petersburg, fiu al unui cântăreț de operă, Stravinsky a studiat dreptul și, în particular, compoziția cu **Rimski-Korsakov**. Lansat de impresarul **Serghei Diaghilev** și de compania lui de balet (_Baletele Ruse_ de la Paris), a devenit una dintre figurile centrale ale muzicii secolului. A trăit în Elveția și Franța, iar din 1939 în **Statele Unite**. Creația sa trece prin trei perioade stilistice foarte diferite.
+
+### Perioada rusă (aprox. 1910–1920)
+
+Lucrările din această perioadă se inspiră din folclorul și ritualurile rusești și sunt scrise mai ales pentru baletele lui Diaghilev:
+
+- **_Pasărea de foc_** (1910), încă în tradiția lui Rimski-Korsakov, cu o orchestrație strălucitoare;
+- **_Petrușka_** (1911), povestea unei păpuși de bâlci; celebrul „acord Petrușka” suprapune două acorduri majore aflate la distanță de triton (Do major și Fa diez major), ceea ce creează **bitonalitate**;
+- **_Ritualul primăverii_** (_Le sacre du printemps_, 1913), „tablouri din Rusia păgână” care evocă un sacrificiu ritual. Premiera de la Paris (29 mai 1913) a provocat un scandal celebru în sală. Noutatea principală este **ritmul**: accente asimetrice, neregulate, măsuri schimbate continuu, ostinato-uri, polirtmie, folosirea orchestrei ca instrument de percuție. Lucrarea a schimbat istoria ritmului în muzica occidentală.
+- _Nunta_ (_Les noces_), _Povestea soldatului_ (1918, pentru un ansamblu mic și narator).
+
+### Perioada neoclasică (aprox. 1920–1951)
+
+Începând cu baletul **_Pulcinella_** (1920), Stravinsky revine la formele și stilurile secolelor al XVII-lea și al XVIII-lea (vezi lecția precedentă): _Octetul_, opera-oratoriu _Oedipus Rex_, **_Simfonia psalmilor_** (1930), Concertul pentru vioară, Simfonia în Do, opera _Carierea unui libertin_ (1951).
+
+### Perioada serială (după 1951)
+
+După moartea lui Schönberg, Stravinsky adoptă, într-un mod personal, **tehnica serială**, influențat de muzica lui Webern: _Canticum sacrum_, baletul _Agon_, _Threni_, _Requiem Canticles_.
+
+Prin cele trei perioade, Stravinsky ilustrează pluralismul stilistic al secolului XX și ideea că un compozitor poate folosi orice limbaj, păstrându-și personalitatea.
+
+## Béla Bartók (1881–1945)
+
+### Viața
+
+Bartók s-a născut la **Nagyszentmiklós**, astăzi **Sânnicolau Mare** (județul Timiș, România), pe atunci în Regatul Ungariei. A studiat pian și compoziție la Academia de Muzică din Budapesta, unde a devenit apoi profesor de pian. Din **1905**, împreună cu prietenul său **Zoltán Kodály**, a început culegerea sistematică a **folclorului țărănesc**, folosind **fonograful** și transcriind melodiile cu exactitate. A cules zeci de mii de melodii maghiare, slovace, **românești**, arabe și turcești. În **1940**, din cauza nazismului, a emigrat în Statele Unite, unde a trăit dificil și a murit, la New York, în 1945.
+
+### Bartók și folclorul românesc
+
+Bartók a cules muzică populară românească mai ales din **Bihor**, Hunedoara, Maramureș și Banat. A publicat volumul _Cântece populare românești din comitatul Bihor_ (1913) și studii despre **colindele** românești și despre muzica populară din Maramureș. A scris lucrări pe teme românești: **_Dansuri populare românești_** (1915, pentru pian, apoi orchestrate și transcrise pentru vioară, ce se cântă frecvent și la violoncel), **_Colinde_** pentru pian (1915), Sonatina pentru pian.
+
+### Limbajul muzical
+
+Bartók a creat un stil sintetic, în care se întâlnesc:
+
+- **modurile populare** și scările ce combină modurile (polimodalism), pentatonica;
+- **ritmurile asimetrice** din folclorul bulgar și românesc (de exemplu măsuri de 7/8, 5/8, 9/8 cu grupări inegale);
+- o **armonie** disonantă, construită uneori din cvarte și secunde, acorduri-ciorchine (clustere);
+- un **pianism percutant**, care tratează pianul ca instrument de percuție (_Allegro barbaro_, 1911);
+- **contrapunctul** riguros și forme construite pe proporții (cercetătorii au evidențiat folosirea **secțiunii de aur** și a șirului lui Fibonacci în structura unor lucrări);
+- „**muzica nopții**”: pagini lente, misterioase, cu sunete ale naturii nocturne.
+
+### Creația
+
+- Opera într-un act **_Castelul prințului Barbă-Albastră_**, baletele _Prințul cioplit în lemn_ și _Mandarinul miraculos_.
+- **Cele 6 cvartete de coarde**, considerate cel mai important ciclu de cvartete al secolului XX, comparabil cu al lui Beethoven.
+- **_Muzica pentru coarde, percuție și celestă_** (1936) și Sonata pentru două piane și percuție (1937).
+- **_Concertul pentru orchestră_** (1943), scris în America, în care fiecare grup de instrumente este tratat solistic.
+- Trei concerte pentru pian, două pentru vioară, Concertul pentru violă (neterminat).
+- **_Mikrokosmos_** (1926–1939): **153 de piese pentru pian**, în șase volume, ordonate progresiv, de la exerciții pentru începători la piese de concert. Este, în același timp, o metodă de pian și o enciclopedie a limbajului modern.
+- _Pentru copii_ (piese ușoare pe melodii populare), 44 de duete pentru două viori, Rapsodiile pentru vioară și pian (cu versiune pentru violoncel a Rapsodiei nr. 1).
+
+## Zoltán Kodály (1882–1967)
+
+Colaboratorul lui Bartók, Kodály a avut un stil mai tradițional, mai liric. Lucrări: _Psalmus Hungaricus_ (1923), opera _Háry János_, _Dansurile din Galánta_. Pentru violoncel a scris **Sonata pentru violoncel solo op. 8** (1915), o lucrare de mare virtuozitate, cu scordatură (coardele grave acordate un semiton mai jos), și Duo-ul pentru vioară și violoncel op. 7.
+
+Kodály a creat și o **metodă de educație muzicală** (cunoscută ca metoda Kodály), bazată pe cântarea corală, solmizația relativă și folosirea cântecului popular în școală, răspândită astăzi în toată lumea.
+
+## Alți compozitori ai culturilor naționale în secolul XX
+
+### Rusia sovietică
+
+- **Serghei Prokofiev** (1891–1953): _Simfonia clasică_, baletele _Romeo și Julieta_ și _Cenușăreasa_, basmul simfonic **_Petrică și lupul_** (1936), destinat copiilor, opera _Război și pace_, concerte pentru pian și vioară, sonate pentru pian. Pentru violoncel: **Sonata op. 119** și **Simfonia concertantă op. 125**, ambele scrise pentru Mstislav Rostropovici.
+- **Dmitri Șostakovici** (1906–1975): **15 simfonii** (Simfonia a V-a; Simfonia a VII-a „Leningrad”, scrisă în timpul asediului orașului), **15 cvartete**, opera _Lady Macbeth din districtul Mțensk_ (condamnată oficial în 1936). Viața și creația lui au fost marcate de presiunea regimului sovietic. Pentru violoncel: **Sonata în re minor op. 40** (1934) și **două concerte**, primul (op. 107, 1959) scris pentru Rostropovici.
+
+### Cehia, Spania, Polonia, Anglia, America
+
+- **Leoš Janáček** (1854–1928): muzica pornește de la intonațiile vorbirii moraviene; operele _Jenůfa_, _Kátia Kabanová_, _Vulpița vicleană_, _Sinfonietta_.
+- **Manuel de Falla** (1876–1946), principalul compozitor spaniol: baletele **_Dragostea vrăjitoare_** (cu _Dansul ritual al focului_) și _Pălăria în trei colțuri_, _Nopți în grădinile Spaniei_ pentru pian și orchestră, _Șapte cântece populare spaniole_ (cântate des și în transcripție pentru violoncel și pian).
+- **Karol Szymanowski** (1882–1937), în Polonia; **Benjamin Britten** (1913–1976), în Anglia, autor al operei _Peter Grimes_ și, pentru Rostropovici, al _Simfoniei pentru violoncel și orchestră_, al Sonatei și al celor trei suite pentru violoncel solo; **Charles Ives** și **Aaron Copland**, în Statele Unite.
+
+## George Enescu în acest context
+
+În aceeași generație cu Bartók (amândoi s-au născut în 1881) și cu Stravinsky, **George Enescu** realizează sinteza dintre spiritul muzicii populare românești și tradiția europeană. La fel ca Bartók, el nu citează folclorul, ci îl transformă în principii de limbaj: heterofonie, variație continuă, ornamentica de tip doină, modalism. Personalitatea și creația lui sunt tratate în lecția I.B.2.
+
+## Reprezentanți și contribuțiile lor
+
+### Igor Stravinsky (1882–1971)
+
+1. Revoluționează **ritmul**, prin accente asimetrice și măsuri schimbătoare (_Ritualul primăverii_, 1913).
+2. Folosește **bitonalitatea** (acordul „Petrușka”).
+3. Transformă folclorul și ritualul rusesc în limbaj modern (perioada rusă).
+4. Deschide **neoclasicismul** (_Pulcinella_, _Simfonia psalmilor_).
+5. Adoptă tehnica serială în ultima perioadă.
+6. Ilustrează pluralismul stilistic al secolului XX.
+
+### Béla Bartók (1881–1945)
+
+1. Este unul dintre fondatorii **etnomuzicologiei** științifice, cu culegeri la fonograf.
+2. Culege și publică folclor românesc (Bihor, colinde, Maramureș).
+3. Creează un limbaj din modurile, ritmurile asimetrice și ornamentica populară.
+4. Scrie cele 6 cvartete, cel mai important ciclu de cvartete al secolului XX.
+5. Scrie _Muzica pentru coarde, percuție și celestă_ și _Concertul pentru orchestră_.
+6. Creează _Mikrokosmos_, metodă de pian și enciclopedie a limbajului modern.
+
+### Zoltán Kodály (1882–1967)
+
+1. Culege folclor maghiar împreună cu Bartók.
+2. Scrie _Psalmus Hungaricus_ și opera _Háry János_.
+3. Scrie Sonata pentru violoncel solo op. 8, cu scordatură.
+4. Creează **metoda Kodály** de educație muzicală.
+5. Promovează cântarea corală în școală.
+
+### Serghei Prokofiev (1891–1953)
+
+1. Scrie _Simfonia clasică_ (1917), lucrare neoclasică timpurie.
+2. Scrie baletele _Romeo și Julieta_ și _Cenușăreasa_.
+3. Compune basmul simfonic _Petrică și lupul_, pentru educația copiilor.
+4. Scrie concerte și sonate pentru pian de mare virtuozitate.
+5. Scrie pentru Rostropovici Sonata op. 119 și Simfonia concertantă op. 125.
+
+### Dmitri Șostakovici (1906–1975)
+
+1. Scrie 15 simfonii, mărturie a epocii sovietice (Simfonia a VII-a „Leningrad”).
+2. Scrie 15 cvartete, jurnal intim al compozitorului.
+3. Îmbină ironia, grotescul și tragicul.
+4. Scrie Sonata pentru violoncel op. 40 și două concerte pentru violoncel.
+5. Opera sa este marcată de presiunea regimului (condamnarea operei _Lady Macbeth_ în 1936).
+
+### Manuel de Falla (1876–1946) și Leoš Janáček (1854–1928)
+
+1. De Falla este principalul compozitor spaniol al secolului XX.
+2. De Falla scrie baletele _Dragostea vrăjitoare_ și _Pălăria în trei colțuri_.
+3. De Falla scrie _Șapte cântece populare spaniole_.
+4. Janáček construiește melodia pe intonațiile vorbirii moraviene.
+5. Janáček scrie operele _Jenůfa_ și _Kátia Kabanová_ și _Sinfonietta_.
+
+### Benjamin Britten (1913–1976)
+
+1. Readuce opera engleză în prim-plan (_Peter Grimes_, 1945).
+2. Scrie pentru Rostropovici Sonata, cele trei suite pentru violoncel solo și Simfonia pentru violoncel.
+3. Scrie _Ghidul tânărului pentru orchestră_, lucrare educativă pe o temă de Purcell.
+4. Scrie _War Requiem_ (1962).
+5. Fondează festivalul de la Aldeburgh.
+
+> **De reținut**
+>
+> - În secolul XX, folclorul autentic (țărănesc, arhaic) devine sursă de limbaj nou, nu doar de citate. Apare etnomuzicologia (fonograful; Bartók, Kodály, Brăiloiu).
+> - Stravinsky: perioada rusă (_Pasărea de foc_ 1910, _Petrușka_ 1911, _Ritualul primăverii_ 1913 – revoluția ritmului), perioada neoclasică (_Pulcinella_ 1920, _Simfonia psalmilor_), perioada serială.
+> - Bartók (născut la Sânnicolau Mare): culegeri de folclor maghiar, slovac, românesc (Bihor, colinde); _Dansuri populare românești_; 6 cvartete; _Muzica pentru coarde, percuție și celestă_; _Concertul pentru orchestră_; _Mikrokosmos_ (153 de piese).
+> - Kodály: _Psalmus Hungaricus_, Sonata pentru violoncel solo op. 8, metoda Kodály.
+> - Alții: Prokofiev, Șostakovici (sonate și concerte pentru violoncel pentru Rostropovici), Janáček, de Falla, Britten.

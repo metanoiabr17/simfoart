@@ -1,0 +1,183 @@
+## Proiectarea didactică: definiție și rol
+
+**Proiectarea didactică** este activitatea de **organizare anticipată** a procesului de învățământ: profesorul stabilește dinainte ce urmărește (competențe, obiective), cu ce conținuturi, prin ce activități, metode și mijloace, în cât timp și cum va verifica rezultatele. Ea transformă prevederile programei în activitate concretă la clasă.
+
+Proiectarea răspunde la patru întrebări fundamentale (sintetizate de pedagogul Ioan Jinga):
+
+1. **Ce voi face?** (obiectivele, competențele)
+2. **Cu ce voi face?** (resursele: conținuturi, timp, mijloace, particularitățile elevului)
+3. **Cum voi face?** (strategia: metode, procedee, forme de organizare)
+4. **Cum voi ști dacă am realizat ce mi-am propus?** (evaluarea)
+
+La instrument, proiectarea are o dimensiune particulară: ea este în mare măsură **individuală**, pentru fiecare elev în parte, deoarece fiecare are un nivel, un ritm și un repertoriu diferit.
+
+## Nivelurile proiectării
+
+### Proiectarea pe termen lung: planificarea calendaristică
+
+**Planificarea calendaristică** (anuală, defalcată pe semestre sau module) este un document în care profesorul:
+
+- citește programa și extrage **competențele specifice** ale anului;
+- le asociază **conținuturile** corespunzătoare;
+- împarte conținuturile în **unități de învățare**;
+- stabilește **numărul de ore** și **perioada** (săptămânile) pentru fiecare unitate.
+
+Rubricile tipice: unitatea de învățare, competențele specifice vizate, conținuturile, numărul de ore, săptămâna, observații.
+
+### Proiectarea pe termen mediu: proiectul unității de învățare
+
+**Unitatea de învățare** este o structură didactică unitară din punct de vedere tematic, care se desfășoară pe mai multe ore, are competențe precise și se încheie cu o evaluare. La instrument, o unitate de învățare poate fi, de exemplu, „Pozițiile intermediare și schimbările de poziție”, „Studiul unei lucrări baroce” sau „Pregătirea examenului semestrial”.
+
+Proiectul unității cuprinde, pentru fiecare activitate: conținuturile (detalieri), competențele specifice, activitățile de învățare, resursele (materiale, procedurale, de timp) și evaluarea.
+
+### Proiectarea pe termen scurt: proiectul de lecție
+
+**Proiectul de lecție** (proiectul didactic) detaliază desfășurarea unei singure ore. Deși, în practica obișnuită, profesorul experimentat nu scrie proiecte pentru fiecare lecție, proiectul este obligatoriu la inspecții, la examenele de definitivat și grad, și reprezintă un exercițiu esențial de gândire didactică.
+
+## Cunoașterea programei școlare
+
+Înainte de orice proiectare, profesorul trebuie să cunoască **structura programei** (vezi lecția III.1): nota de prezentare, competențele generale, competențele specifice cu exemple de activități de învățare, conținuturile, sugestiile metodologice. Esențială este **corelarea** elementelor:
+
+- fiecare **competență specifică** derivă dintr-o competență generală;
+- fiecare competență specifică se formează prin anumite **activități de învățare**;
+- activitățile folosesc anumite **conținuturi**;
+- iar **evaluarea** verifică realizarea competențelor.
+
+Programa nu este o listă de lucrări: profesorul alege repertoriul concret, dar trebuie să poată justifica faptul că repertoriul ales servește competențele din programă.
+
+## Structura proiectului de lecție
+
+Un proiect de lecție de instrument cuprinde de obicei:
+
+### Partea introductivă
+
+- **Date de identificare**: școala, profesorul, data, clasa, elevul, disciplina (Instrument principal – violoncel).
+- **Unitatea de învățare** și **subiectul lecției**.
+- **Tipul lecției** (de predare, consolidare, evaluare, mixtă).
+- **Competențele specifice** din programă vizate.
+- **Obiectivele operaționale**.
+- **Strategia didactică**:
+- **metode și procedee** (demonstrația, explicația, conversația, exercițiul, problematizarea, audiția etc.);
+- **mijloace de învățământ** (instrumentul, partitura, metronomul, acordorul, oglinda, înregistrări, pianul);
+- **forme de organizare** (individuală; uneori pe grupe, în ansamblu);
+- **resurse de timp** (50 de minute, distribuite pe etape).
+- **Metode și instrumente de evaluare**.
+- **Bibliografia** (programa, metodici, partituri).
+
+### Desfășurarea lecției
+
+Desfășurarea se prezintă de obicei sub formă de tabel, cu coloanele: etapele lecției, timpul, conținutul (activitatea profesorului și activitatea elevului), metodele și mijloacele, evaluarea.
+
+## Obiectivele operaționale
+
+**Obiectivul operațional** este formularea precisă a ceea ce va **ști sau va face elevul la sfârșitul lecției**, într-o formă **observabilă și măsurabilă**. Obiectivele operaționale derivă din competențele specifice și se formulează după modelul propus de Robert Mager, care cere trei elemente:
+
+1. **comportamentul observabil**, exprimat printr-un verb de acțiune (a executa, a interpreta, a identifica, a diferenția, a demonstra), nu prin verbe vagi (a ști, a înțelege, a cunoaște);
+2. **condițiile** în care se manifestă comportamentul (cu sau fără partitură, la ce tempo, cu ce mijloace);
+3. **criteriul de reușită** (nivelul minim acceptabil: fără greșeli de intonație, în tempo, de trei ori consecutiv).
+
+**Exemple corecte pentru o lecție de violoncel**:
+
+- O1: „Elevul va executa gama Re major pe trei octave, în détaché, la ♩ = 72, cu intonația corectă în cel puțin trei dintre cele patru schimbări de poziție.”
+- O2: „Elevul va diferenția prin sunet lovitura martelé de détaché în studiul nr. 5 de Dotzauer, la cererea profesorului.”
+- O3: „Elevul va identifica secțiunile formei (A B A) ale piesei studiate și va explica, în cuvinte proprii, contrastul de caracter dintre ele.”
+- O4: „Elevul va interpreta măsurile 1–16 din Sarabanda Suitei I de Bach, respectând frazarea stabilită și nuanțele, fără întreruperi.”
+
+**Exemplu greșit**: „Elevul să cunoască gama Re major” (verb neobservabil, fără condiții, fără criteriu).
+
+## Proiectarea lecției prin prisma competențelor
+
+Într-un învățământ centrat pe competențe, proiectarea pornește de la **ce trebuie să poată face elevul**, nu de la **ce trebuie predat**. Întrebarea nu este „ce lucrare predau azi?”, ci „ce capacitate formez azi și cu ce lucrare o formez cel mai bine pentru acest elev?”. Activitățile de învățare se aleg astfel încât elevul să fie **activ**: să cânte, să asculte, să compare, să descopere, să-și evalueze cântarea.
+
+## Etapele (evenimentele) lecției de instrument
+
+O lecție mixtă de violoncel, de 50 de minute, poate avea următoarele etape (adaptate după evenimentele instruirii descrise de Robert Gagné):
+
+1. **Moment organizatoric** (2–3 min): pregătirea instrumentului, acordajul (cu participarea elevului, pentru formarea auzului), crearea unei atmosfere favorabile.
+2. **Încălzirea și exercițiile tehnice** (8–10 min): game, arpegii, exerciții de arcuș și de mână stângă legate de dificultățile lucrărilor în studiu.
+3. **Verificarea studiului individual** (10 min): elevul cântă ce a avut de pregătit; profesorul apreciază, corectează, întreabă cum a studiat.
+4. **Anunțarea obiectivelor** și captarea atenției (1–2 min): ce vom lucra azi și de ce.
+5. **Predarea conținutului nou** (10–15 min): o nouă secțiune a lucrării sau o nouă problemă tehnică, prin demonstrație, explicație, exercițiu, problematizare.
+6. **Fixarea (consolidarea)** (5–8 min): elevul reia de mai multe ori, cu variante, până la stăpânire.
+7. **Evaluarea și feedbackul** (3–5 min): aprecierea verbală, eventual nota, autoevaluarea elevului.
+8. **Tema pentru acasă** (2 min): ce, cum și cât de studiat, notate în caietul elevului sau jurnalul de studiu.
+
+Etapele nu sunt rigide: profesorul le adaptează în funcție de elev și de tipul lecției.
+
+## Strategii didactice conforme cu etapele predării
+
+**Strategia didactică** este combinația dintre metode, procedee, mijloace și forme de organizare, aleasă pentru a atinge obiectivele. Pentru diferitele aspecte ale lecției de instrument:
+
+- **Predarea tehnicii instrumentale**: demonstrația, explicația (a mecanismului mișcării), exercițiul gradat, procedeele de izolare (pe mâini separate, pe coarde goale), oglinda și înregistrarea video, analogiile (greutatea brațului „ca o pânză care atârnă”).
+- **Predarea textului muzical**: citirea și analiza (forma, frazele, tonalitățile), conversația euristică, problematizarea („ce digitație ar permite să păstrezi aceeași coardă?”), legătura tehnică–interpretare (arcușul se alege în funcție de frază, nu invers).
+- **Predarea conținuturilor teoretice** (stil, formă, compozitor): expunerea scurtă, audiția, conversația, lectura.
+- **Formarea interpretării**: audiția comparată, modelarea, discuția despre caracter și imagini, încercarea mai multor variante de frazare.
+
+## Învățământul centrat pe elev
+
+Un **învățământ centrat pe elev** pune pe primul loc nevoile, interesele, ritmul și stilul de învățare ale elevului. La instrument, aceasta înseamnă:
+
+- **diagnosticarea** nivelului real al elevului (evaluarea inițială);
+- obiective **personalizate**;
+- **implicarea elevului** în alegerea repertoriului și a soluțiilor tehnice;
+- dezvoltarea **autonomiei** (elevul învață să-și organizeze studiul și să se autoevalueze);
+- **feedback** constructiv și încurajator;
+- respectarea **personalității interpretative** a elevului.
+
+## Model de proiect de lecție (schiță)
+
+**Clasa**: a VIII-a, violoncel. **Unitatea de învățare**: Lucrarea barocă – Sonata în mi minor de Vivaldi. **Subiectul**: mișcarea I (Largo), frazarea și sunetul cantabil. **Tipul lecției**: mixtă.
+
+**Competență specifică vizată** (din programă, formulare generică): interpretarea expresivă a unei lucrări, cu respectarea stilului.
+
+**Obiective operaționale**: O1 – să execute gama mi minor melodică pe două octave, legato, câte două note pe arcuș, cu intonație corectă; O2 – să realizeze un sunet cantabil, cu distribuirea arcușului pe frază, în măsurile 1–8; O3 – să identifice culminațiile frazelor și să le realizeze prin nuanță; O4 – să interpreteze măsurile 1–12 fără întrerupere, cu frazarea stabilită.
+
+**Strategia**: metode – demonstrația, explicația, conversația euristică, exercițiul, audiția; mijloace – violoncel, partitură, metronom, înregistrare de referință, pian; formă de organizare – individuală.
+
+**Desfășurare**: acordaj (2 min) → gama mi minor și exerciții de legato pe coarde goale cu distribuirea arcușului (8 min) → verificarea temei: studiul Dotzauer (10 min) → audiția începutului Largo-ului și discuție despre caracter (5 min) → lucrul pe fraze: distribuția arcușului, culminațiile, vibrato expresiv (15 min) → cântarea măsurilor 1–12 cu pianul (5 min) → apreciere, autoevaluare, tema (5 min).
+
+**Evaluarea**: observare sistematică, apreciere verbală, autoevaluarea elevului.
+
+## Reprezentanți și contribuțiile lor
+
+### Robert F. Mager (1923–2020)
+
+1. Fundamentează metoda **operaționalizării obiectivelor** (_Preparing Instructional Objectives_, 1962).
+2. Cere ca obiectivul să precizeze comportamentul observabil, condițiile și criteriul de reușită.
+3. Combate formulările vagi (a ști, a înțelege).
+4. Leagă obiectivele de evaluare.
+5. Modelul lui este folosit în proiectarea didactică românească.
+
+### Robert Gagné (1916–2002)
+
+1. Descrie cele **nouă evenimente ale instruirii**, baza etapelor lecției.
+2. Leagă fiecare etapă a lecției de un proces intern al învățării.
+3. Fundamentează ierarhia condițiilor învățării.
+4. Contribuie la designul instrucțional sistematic.
+5. Influențează structura proiectelor didactice.
+
+### Ioan Jinga și Miron Ionescu (pedagogi români)
+
+1. Jinga formulează cele **patru întrebări ale proiectării** didactice (ce, cu ce, cum, cum voi ști).
+2. Miron Ionescu scrie _Didactica modernă_ și _Previziune și control în procesul didactic_ (bibliografia programei).
+3. Ionescu tratează proiectarea, strategiile și evaluarea în perspectivă modernă.
+4. Amândoi contribuie la formarea teoretică a profesorilor români.
+5. Lucrările lor stau la baza manualelor de pedagogie folosite în formarea inițială.
+
+### Gabriela Cristea și Ion Radu
+
+1. Gabriela Cristea scrie _Managementul lecției_ (bibliografie), despre organizarea și conducerea lecției.
+2. Ion Radu (coautor la _Didactica modernă_) tratează lecția ca sistem.
+3. Abordează tipurile de lecții și variantele lor.
+4. Oferă modele de structurare a lecției pe etape.
+5. Leagă proiectarea de evaluare și reglare.
+
+> **De reținut**
+>
+> - Proiectarea = organizarea anticipată; patru întrebări: ce, cu ce, cum, cum voi ști.
+> - Niveluri: planificarea calendaristică (anuală/semestrială) → proiectul unității de învățare → proiectul de lecție.
+> - Corelarea programei: competențe generale → specifice → activități → conținuturi → evaluare.
+> - Proiectul de lecție: date de identificare, unitate, subiect, tip, competențe, obiective operaționale, strategie (metode, mijloace, forme, timp), evaluare, desfășurare pe etape.
+> - Obiectivul operațional (Mager): comportament observabil + condiții + criteriu.
+> - Etapele lecției de instrument: organizare și acordaj, încălzire, verificarea studiului, anunțarea obiectivelor, predare, fixare, evaluare, temă.
+> - Centrarea pe elev: diagnostic, obiective personalizate, implicare, autonomie, feedback.

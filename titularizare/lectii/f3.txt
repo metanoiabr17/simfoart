@@ -1,0 +1,323 @@
+## Variațiunea: principiul și forma
+
+### Variația ca principiu
+
+**Variația** este unul dintre principiile fundamentale ale muzicii: reluarea unui material cu modificări, astfel încât să rămână recognoscibil și să pară totodată nou. Ea există în toate culturile muzicale. În muzica populară și lăutărească, fiecare repetare a unei melodii este de fapt o **variantă**: interpretul ornamentează, schimbă ritmul, adaugă sau omite sunete. În muzica cultă, variația a dat naștere unei forme de sine stătătoare, **tema cu variațiuni**, dar ea acționează și în interiorul altor forme: repriza variată a unei forme de lied, refrenul ornamentat al unui rondo, dezvoltarea unei sonate.
+
+### Tema cu variațiuni
+
+Ca **formă**, **tema cu variațiuni** este alcătuită din:
+
+- o **temă**, de obicei scurtă, simplă și clară, ușor de memorat, adesea o formă de lied bipartită sau tripartită de 16–32 de măsuri. Tema poate fi originală sau împrumutată (o melodie populară, o arie de operă, o temă a altui compozitor);
+- un șir de **variațiuni**, adică variante ale temei care păstrează anumite elemente (structura, armonia, conturul melodic, basul) și le schimbă pe altele;
+- eventual o **introducere** și, de obicei, o **codă** sau un **final** mai amplu, uneori o fugă.
+
+Schema: **(Introducere) – Temă – Var. 1 – Var. 2 – Var. 3 – ... – Var. n – (Final / Codă)**, notată și **A – A1 – A2 – A3 – ... – An**.
+
+### Ce se poate varia
+
+Practic, orice element muzical poate fi variat:
+
+- **melodia**: ornamentare (adăugarea de note de trecere, broderii, figurații), simplificare, mutarea melodiei în altă voce sau în alt registru;
+- **ritmul**: valori mai mici (variațiuni în triolete, șaisprezecimi, „variațiuni de diminuare”), sincope, ritmuri punctate, schimbarea măsurii (din 2/4 în 6/8 sau în 3/4);
+- **armonia**: reharmonizare, cromatizare, schimbarea tonalității;
+- **modul**: o variațiune în minor într-o temă majoră (numită **minore**) sau în major într-o temă minoră (**maggiore**);
+- **tempoul și caracterul**: o variațiune lentă (Adagio) înaintea finalului, un marș, un vals, o variațiune grotescă sau eroică;
+- **textura**: transformarea unei teme omofone într-o variațiune polifonică (canon, fugato) sau invers;
+- **timbrul** (instrumentația): în variațiunile orchestrale, tema trece de la un instrument la altul;
+- **registrul** și **dinamica**.
+
+## Tipuri de variațiuni
+
+### Primele variațiuni: diferencias și variațiunile englezești
+
+Primele cicluri de variațiuni instrumentale apar în secolul al XVI-lea:
+
+- în Spania, **diferencias** pentru vihuela (Luis de Narváez, 1538) și pentru claviatură (Antonio de Cabezón);
+- în Anglia, variațiunile **virginaliștilor** (William Byrd, John Bull, Orlando Gibbons) pe teme de cântece și dansuri populare.
+
+### Variațiuni pe bas ostinato (barocul)
+
+În baroc, tipul cel mai important este variațiunea pe un **bas ostinato** (din italianul _ostinato_, „încăpățânat”): o formulă de bas, de obicei de 4 sau 8 măsuri, se repetă neschimbată, iar deasupra ei vocile superioare se schimbă continuu. Unitatea este dată de bas și de armonie, iar varietatea de melodie și de figurații.
+
+- **Passacaglia**: tema se află de obicei în bas, cel puțin la început, într-o măsură ternară, cu un caracter grav. Exemple: _Passacaglia în do minor_ pentru orgă de Bach (20 de variațiuni pe un bas de 8 măsuri, urmate de o fugă pe aceeași temă); finalul **Simfoniei a IV-a** de Brahms (o passacaglia pe o temă de 8 măsuri, cu 30 de variațiuni și codă); _Passacaglia_ pentru vioară și violoncel de Händel–Halvorsen, foarte cântată în duet.
+- **Ciaccona** (chaconne): de obicei o succesiune de **acorduri** care se repetă, tot în măsură ternară; tema poate migra și în vocile superioare. Exemplul cel mai cunoscut este **Ciaccona** din Partita a II-a în re minor pentru vioară solo de Bach, un ciclu monumental de variațiuni pe o progresie de 4 măsuri, cu o secțiune centrală în Re major.
+- **Ground**-ul englez și **lamento**-ul pe bas cromatic descendent. Exemplu: aria Didonei, _When I am laid in earth_, din opera _Dido și Aeneas_ de Purcell.
+- **La Folia**, o temă cu bas și armonie fixe, de origine iberică, pe care au scris variațiuni numeroși compozitori. Exemple: **Corelli**, Sonata pentru vioară op. 5 nr. 12; **Marin Marais**, _Couplets de Folies_ pentru viola da gamba, strămoașa violoncelului.
+
+Distincția dintre passacaglia și ciaccona nu era riguroasă la compozitorii vremii, iar termenii erau adesea folosiți unul în locul altuia.
+
+### Variațiuni ornamentale (formale, „clasice”)
+
+În clasicism, tema este de obicei o **melodie acompaniată**, în formă de lied, cu fraze clare. Variațiunile păstrează **structura** temei (numărul de măsuri, forma, cadențele) și **armonia** ei, schimbând mai ales **melodia**, prin ornamentare și figurații. De aceea se numesc variațiuni **ornamentale** sau **formale**: tema rămâne mereu „vizibilă” în spatele variațiunii.
+
+Un ciclu clasic tipic urmează o logică de intensificare:
+
+- primele variațiuni folosesc valori din ce în ce mai mici (optimi, triolete, șaisprezecimi), adesea alternând mâna dreaptă cu mâna stângă sau instrumentele între ele;
+- la mijloc apare o variațiune **minore** (în omonima minoră), cu un caracter mai grav, uneori cromatic;
+- înaintea finalului apare de obicei o variațiune **lentă** (Adagio), expresivă și bogat ornamentată;
+- ultima variațiune este rapidă, strălucitoare, adesea în altă măsură, urmată de o **codă**.
+
+Exemple:
+
+- **Mozart**, cele 12 variațiuni pe „_Ah, vous dirai-je, maman_” K. 265;
+- **Mozart**, prima mișcare a Sonatei pentru pian în La major K. 331 (cea cu _Rondo alla turca_);
+- **Haydn**, mișcarea lentă din Simfonia „Surpriza” (nr. 94) și mișcarea lentă din Cvartetul „Imperial” op. 76 nr. 3, cu variațiuni pe imnul compus de el.
+
+### Variațiuni de caracter (libere, romantice)
+
+În romantism, variațiunile devin tot mai **libere**. Fiecare variațiune are un **caracter propriu**, adesea foarte diferit de cel al temei, iar structura și armonia temei pot fi modificate profund. Variațiunile pot deveni piese independente (un marș, un vals, un nocturn, un fugato), legate de temă doar prin câteva motive, prin contur sau prin bas.
+
+Primul mare exemplu este târziu-beethovenian: **Variațiunile Diabelli** op. 120 (33 de variațiuni pe un vals de Anton Diabelli), în care tema devine pretextul unei explorări aproape nelimitate.
+
+Alte exemple:
+
+- **Schumann**, _Studii simfonice_ op. 13;
+- **Brahms**, _Variațiuni și fugă pe o temă de Händel_ op. 24 și _Variațiuni pe o temă de Haydn_ op. 56;
+- **Ceaikovski**, **_Variațiuni pe o temă rococo_** op. 33 pentru violoncel și orchestră: o temă în stil „secolul al XVIII-lea”, urmată de variațiuni tot mai virtuoze și mai romantice, cu o variațiune lentă în minor;
+- **Richard Strauss**, _Don Quijote_, „variațiuni fantastice pe o temă cu caracter cavaleresc”, cu violoncel solo în rolul lui Don Quijote;
+- **Elgar**, _Variațiunile Enigma_, fiecare variațiune fiind un portret muzical al unui prieten;
+- **Rahmaninov**, _Rapsodie pe o temă de Paganini_ (24 de variațiuni).
+
+### Variațiunile în secolul XX
+
+În secolul XX, variațiunea rămâne una dintre formele preferate, deoarece se potrivește cu tehnicile noi:
+
+- în **serialism**, întreaga lucrare este o variație continuă a seriei: **Schönberg**, _Variațiuni pentru orchestră_ op. 31; **Webern**, _Variațiuni pentru pian_ op. 27 și _Variațiuni pentru orchestră_ op. 30;
+- **Enescu** folosește **variația continuă** (heterofonică) ca principiu, nu ca formă: materialul se transformă permanent, fără reveniri identice (Sonata a III-a pentru pian și vioară, Simfonia de cameră). Ca formă propriu-zisă, a scris _Variațiuni pentru două piane_ op. 5;
+- compozitorii români de după 1960 folosesc heterofonia (Niculescu) și variația continuă ca principii de construcție.
+
+### Alte tipuri
+
+- **Variațiunile duble**: două teme, de obicei una în major și una în minor, variate alternativ (A B A1 B1 A2...). Haydn le folosește frecvent (de exemplu în _Variațiunile în fa minor_ pentru pian).
+- **Variațiunile pe o temă populară** sau **pe o arie de operă**, foarte la modă în secolul al XIX-lea, mai ales ca piese de virtuozitate, inclusiv pentru violoncel (Romberg, Servais, Popper).
+- **Fantezia pe teme**, mai liberă, în care temele sunt citate și ornamentate fără o structură de variațiuni.
+
+> **Variațiuni în repertoriul de violoncel**
+>
+> - **Beethoven** a scris trei seturi de variațiuni pentru pian și violoncel: pe tema _Ein Mädchen oder Weibchen_ și pe tema _Bei Männern, welche Liebe fühlen_ (ambele din _Flautul fermecat_ de Mozart) și pe tema „_See the conqu'ring hero comes_” din oratoriul _Iuda Macabeul_ de Händel.
+> - **Ceaikovski**, _Variațiuni pe o temă rococo_ op. 33.
+> - **Paganini**, _Variațiuni pe o singură coardă_, pe o temă din opera _Moise_ de Rossini, cântate și în transcripție pentru violoncel.
+> - **Marin Marais**, _Couplets de Folies_ (în transcripție).
+> - Numeroase variațiuni de **Romberg**, **Servais** și **Popper**.
+
+## Sonata: termeni
+
+Cuvântul **sonată** (din italianul _sonare_, „a suna, a cânta la un instrument”, spre deosebire de _cantata_, de la _cantare_, „a cânta cu vocea”) are două sensuri diferite, care trebuie distinse cu grijă în analiză:
+
+1. **Genul** sonată, adică **ciclul sonatic**: o lucrare instrumentală în mai multe **mișcări** (părți), pentru unul sau două instrumente (sonata pentru pian, sonata pentru violoncel și pian). Același ciclu stă la baza simfoniei, a cvartetului, a concertului.
+2. **Forma de sonată**, numită și formă de **allegro de sonată**: o formă precisă, folosită de obicei în **prima mișcare** a ciclului sonatic, dar și în mișcările lente, în finaluri și în uverturi.
+
+O sonată (genul) conține deci, de obicei, o mișcare în forma de sonată, dar și mișcări în alte forme (lied, menuet, rondo, variațiuni).
+
+## Forma de sonată
+
+### Origini
+
+Forma de sonată s-a format treptat, în secolul al XVIII-lea, din **forma bipartită cu repriză** a dansurilor și a sonatelor baroce (‖: A :‖: B A' :‖). Etapele au fost:
+
+- amplificarea secțiunilor;
+- apariția unei **a doua teme**, contrastante, în tonalitatea dominantei;
+- transformarea începutului secțiunii a doua într-o **dezvoltare**;
+- readucerea întregului material în tonalitatea de bază, în **repriză**.
+
+La acest proces au contribuit **Domenico Scarlatti** (sonatele pentru clavecin), fiii lui Bach (mai ales **Carl Philipp Emanuel Bach**), școala de la **Mannheim** și compozitorii stilului galant. Forma ajunge la maturitate la **Haydn**, **Mozart** și **Beethoven**. Denumirea și descrierea sistematică i-au dat-o abia teoreticienii secolului al XIX-lea (**Adolph Bernhard Marx**, **Carl Czerny**), pe baza lucrărilor clasicilor.
+
+### Principiul
+
+Esența formei de sonată este **conflictul și rezolvarea lui**:
+
+- în expoziție, două grupuri tematice sunt prezentate în **două tonalități diferite**, ceea ce creează o tensiune tonală;
+- dezvoltarea intensifică această tensiune;
+- repriza o rezolvă, readucând totul în **tonalitatea de bază**.
+
+Forma de sonată este de aceea considerată forma cea mai „dramatică” a muzicii instrumentale: ea are un parcurs, ca o acțiune cu expunere, intrigă, punct culminant și deznodământ.
+
+### Structura
+
+Forma de sonată are trei secțiuni principale, eventual precedate de o **introducere** și urmate de o **codă**.
+
+**Introducerea** (facultativă) este de obicei **lentă** (Adagio, Largo, Grave) și are un caracter solemn sau misterios. Pregătește intrarea temei I, adesea pe o dominantă. Exemple: Haydn, simfoniile londoneze; Beethoven, Simfoniile I, II, IV și VII și Sonata „Patetica”. La violoncel: ambele **sonate op. 5** de Beethoven încep cu o amplă introducere lentă.
+
+#### 1. Expoziția
+
+Expoziția prezintă materialul tematic și este de obicei repetată (‖: :‖). Ea cuprinde patru elemente:
+
+- **Tema I** (grupul tematic principal), în **tonalitatea de bază**. Este adesea energică, ritmică, afirmativă, construită din motive scurte, potrivite pentru dezvoltare.
+- **Puntea** (tranziția), care **modulează** spre tonalitatea temei a doua. Poate porni de la motivele temei I sau poate aduce material nou. Se încheie de obicei cu o semicadență pe dominanta noii tonalități, adesea urmată de o scurtă pauză, „cezura mediană”.
+- **Tema a II-a** (grupul tematic secundar), într-o **tonalitate nouă**: în major, de obicei la **dominantă** (Do major → Sol major); în minor, de obicei la **relativa majoră** (do minor → Mi bemol major). Are adesea un caracter contrastant, mai cantabil, mai liric. Acest lucru nu e obligatoriu: la Haydn, tema a II-a poate deriva din tema I (sonata **monotematică**), iar la Beethoven poate fi la fel de dramatică.
+- **Concluzia** (tema de încheiere, codetta), una sau mai multe idei scurte, cu formule cadențiale, care confirmă noua tonalitate și încheie expoziția.
+
+#### 2. Dezvoltarea
+
+Dezvoltarea (elaborarea) este secțiunea cea mai instabilă și mai dramatică. Procedeele ei sunt:
+
+- **fragmentarea** temelor în motive;
+- **secvențarea** (repetarea unui motiv pe trepte diferite);
+- **modulația** prin numeroase tonalități, adesea îndepărtate;
+- **combinarea** motivelor din teme diferite;
+- **imitația** și episoadele polifonice (fugato);
+- schimbarea caracterului unei teme (o temă lirică poate deveni dramatică).
+
+Uneori apare chiar o **temă nouă** (de exemplu în dezvoltarea Simfoniei „Eroica” de Beethoven). Haydn folosește uneori o **falsă repriză**: tema I apare în altă tonalitate decât cea de bază, ca o „păcăleală”, iar dezvoltarea continuă.
+
+La sfârșit, o **retransmisie** pregătește revenirea în tonalitatea de bază, de obicei pe **pedala dominantei**, cu o creștere a tensiunii.
+
+#### 3. Repriza
+
+Repriza readuce materialul expoziției, cu o diferență esențială: **tema a II-a revine în tonalitatea de bază** sau în omonima ei. Puntea este modificată pentru a **nu mai modula**. Astfel, conflictul tonal din expoziție este **rezolvat**.
+
+Repriza poate prezenta și alte modificări:
+
+- teme ornamentate sau reorchestrate;
+- secțiuni scurtate sau amplificate;
+- în unele cazuri, **repriza la subdominantă**: tema I revine în tonalitatea subdominantei, ca la Mozart în Sonata pentru pian în Do major K. 545 și la Schubert;
+- **repriza inversată**, în care tema a II-a revine înaintea temei I (la unii romantici).
+
+#### Coda
+
+Coda, încheierea, confirmă tonalitatea de bază. La Haydn și Mozart este de obicei scurtă. La **Beethoven** devine adesea o **a doua dezvoltare**, de dimensiuni mari (Simfonia „Eroica”, Simfonia a V-a), care aduce încheierea dramatică a întregii mișcări.
+
+> **Schema sintetică a formei de sonată**
+>
+> - Introducere (facultativă, lentă).
+> - Expoziție ‖: tema I (tonica) – puntea (modulantă) – tema a II-a (dominantă / relativa majoră) – concluzia :‖
+> - Dezvoltare: prelucrare, fragmentare, modulații, retransmisie pe dominantă.
+> - Repriză: tema I (tonica) – puntea (nemodulantă) – tema a II-a (tonica) – concluzia (tonica).
+> - Codă.
+
+### Variante ale formei de sonată
+
+- **Sonata fără dezvoltare** (forma de sonatină sau „forma de uvertură”): expoziția este urmată direct de repriză, eventual cu o scurtă legătură. Este frecventă în mișcările lente și în uverturile de operă (Mozart, uvertura la _Nunta lui Figaro_).
+- **Sonatina**, ca gen: o sonată mică, cu teme simple, dezvoltare scurtă sau absentă, destinată adesea studiului (Clementi, Kuhlau, Diabelli). Este o etapă importantă în pregătirea elevilor, inclusiv în repertoriul de violoncel.
+- **Forma de sonată în concert**, cu **dubla expoziție**: întâi orchestra expune temele (de obicei toate în tonalitatea de bază), apoi intră solistul și reia expoziția, cu modulația obișnuită și cu figurații virtuoze. Spre sfârșitul reprizei, orchestra se oprește pe un acord de cvartsextă și solistul cântă **cadența**. Aceasta era la început improvizată, apoi a fost scrisă de compozitor sau de marii interpreți. Mendelssohn (Concertul pentru vioară) și apoi romanticii renunță adesea la dubla expoziție, iar solistul intră de la început.
+- **Rondo-sonata** (vezi lecția despre rondo).
+- **Sonata monotematică** (Haydn): tema a II-a derivă din prima, iar contrastul este doar tonal.
+- **Forma de sonată cu trei teme** sau cu trei tonalități în expoziție (Schubert, Brahms).
+
+### Forma de sonată în repertoriul de violoncel
+
+- **Beethoven, Sonata op. 69** în La major: prima mișcare începe cu tema I expusă de violoncelul singur, preluată apoi de pian. Arată egalitatea celor două instrumente.
+- **Brahms, Sonata op. 38** în mi minor: prima mișcare în forma de sonată, cu o temă I gravă, în registrul grav al violoncelului.
+- Primele mișcări ale concertelor de **Haydn** (Do major, Re major) urmează forma de sonată cu dublă expoziție.
+
+## Ciclul sonatic
+
+### Originile
+
+Ciclul sonatic s-a format din mai multe surse baroce:
+
+- **sonata da chiesa** („de biserică”), de obicei în patru mișcări, cu alternanța lent–repede–lent–repede, cu scriitură serioasă, adesea fugată;
+- **sonata da camera** („de cameră”), o succesiune de dansuri, practic o suită. Cele două tipuri au fost fixate de **Arcangelo Corelli**: în Sonatele pentru vioară op. 5 (1700), primele șase sunt da chiesa, ultimele șase da camera;
+- **uvertura italiană** (sinfonia de operă), în trei secțiuni, repede–lent–repede, din care s-a născut simfonia;
+- **concertul baroc** în trei mișcări (Vivaldi).
+
+### Ciclul sonatic clasic
+
+În clasicism, ciclul se stabilizează astfel:
+
+1. **Mișcarea I**: rapidă (Allegro), în **formă de sonată**, eventual cu introducere lentă. Este mișcarea cea mai complexă și mai dramatică, centrul de greutate al lucrării.
+2. **Mișcarea a II-a**: lentă (Adagio, Andante, Largo), cantabilă, lirică. Poate fi în formă de lied tripartită, temă cu variațiuni, sonată fără dezvoltare sau rondo. Este de obicei într-o tonalitate înrudită, cel mai des la **subdominantă**.
+3. **Mișcarea a III-a**: **menuet** sau, de la Beethoven, **scherzo**, cu trio. Este în tonalitatea de bază și aduce elementul de dans, de destindere. În sonatele pentru unul sau două instrumente lipsește adesea.
+4. **Mișcarea a IV-a (finalul)**: rapidă, vioaie, în formă de **rondo**, rondo-sonată, sonată sau variațiuni. Readuce tonalitatea de bază și încheie luminos lucrarea.
+
+Ciclurile se deosebesc după gen:
+
+- **sonata** pentru un instrument sau pentru două instrumente are de obicei trei mișcări (repede–lent–repede) sau patru;
+- **simfonia** și **cvartetul** au de obicei patru mișcări;
+- **concertul** are trei mișcări, fără menuet.
+
+Există și excepții. Beethoven scrie sonate în două mișcări: cele două **sonate pentru violoncel op. 5**, cu introducere lentă amplă, Allegro în forma de sonată și final rondo. Brahms încheie Sonata pentru violoncel op. 38 cu o fugă, după un menuet.
+
+### Unitatea ciclului
+
+Mișcările unui ciclu sonatic sunt unite prin:
+
+- **planul tonal** (mișcările extreme în tonalitatea de bază, mișcarea lentă într-o tonalitate înrudită);
+- **contrastul de tempo și de caracter**, care creează o „dramaturgie” a întregului;
+- uneori prin **legături tematice** între mișcări.
+
+### Ciclul sonatic după clasicism
+
+- **Beethoven** lărgește ciclul și leagă mișcările prin tranziții (trecerea din scherzo în final în Simfonia a V-a). Mută centrul de greutate spre **final** (Simfonia a IX-a, cu cor) și uneori schimbă numărul și ordinea mișcărilor (cvartetele târzii, cu cinci, șase sau șapte mișcări).
+- Romanticii folosesc **forma ciclică**: aceleași teme revin, transformate, în mai multe mișcări. Exemple: Berlioz, _Simfonia fantastică_, cu „ideea fixă”; **César Franck**, Sonata pentru vioară și pian și Simfonia în re minor.
+- **Liszt** condensează ciclul într-o **singură mișcare** (Sonata în si minor pentru pian, concertele pentru pian): cele patru mișcări devin secțiuni ale unei forme de sonată uriașe.
+- În secolul XX, ciclul sonatic se păstrează, dar cu limbaje noi: Bartók, Prokofiev (Sonata pentru violoncel op. 119), Șostakovici (Sonata pentru violoncel op. 40), Enescu (sonatele pentru violoncel și pian op. 26).
+
+## Analiza formei de sonată: exemplu de raționament
+
+Pentru prima mișcare a unei sonate clasice:
+
+1. Identifică **introducerea** (dacă există) și **semnul de repetiție** al expoziției.
+2. Găsește **tema I** și tonalitatea ei. Observă unde începe **modulația** (puntea) și cum se încheie (semicadență, cezură).
+3. Găsește **tema a II-a**, tonalitatea ei și **contrastul** de caracter față de tema I.
+4. Delimitează **concluzia** și sfârșitul expoziției.
+5. În **dezvoltare**, notează ce motive sunt prelucrate, prin ce procedee și prin ce tonalități se trece. Identifică retransmisia (pedala de dominantă).
+6. În **repriză**, verifică faptul că tema a II-a apare în tonalitatea de bază și observă cum a fost modificată puntea.
+7. Observă **coda** și eventualele elemente noi.
+8. Scrie **schema** completă, cu numerele de măsuri și tonalitățile.
+
+Pentru interpret, această analiză are consecințe directe:
+
+- tema a II-a cere un alt caracter sonor decât tema I (alt vibrato, altă greutate a arcușului, altă culoare);
+- dezvoltarea cere tensiune și direcție;
+- retransmisia trebuie construită ca o așteptare;
+- repriza nu se cântă identic cu expoziția, pentru că sensul ei este acela de **rezolvare**.
+
+## Reprezentanți și contribuțiile lor
+
+### Johann Sebastian Bach (1685–1750)
+
+1. Scrie **Ciaccona** din Partita în re minor pentru vioară solo, culmea variațiunii pe bas.
+2. Scrie **_Variațiunile Goldberg_** (30 de variațiuni pe basul unei arii).
+3. Scrie **Passacaglia în do minor** pentru orgă.
+4. Folosește forma bipartită cu repriză în dansurile suitelor, precursoare a formei de sonată.
+5. Scrie sonate da chiesa pentru vioară și clavecin și pentru viola da gamba și clavecin.
+
+### Joseph Haydn (1732–1809)
+
+1. Este principalul creator al **formei de sonată** clasice în simfonie și cvartet.
+2. Folosește adesea **sonata monotematică**.
+3. Dezvoltă **variațiunile duble** (două teme variate alternativ).
+4. Fixează **ciclul sonatic** în patru mișcări.
+5. Folosește introducerea lentă și codele în simfoniile londoneze.
+
+### Wolfgang Amadeus Mozart (1756–1791)
+
+1. Echilibrează perfect forma de sonată, cu teme cantabile contrastante.
+2. Fixează **dubla expoziție** în concertul pentru pian.
+3. Scrie variațiuni ornamentale exemplare (_Ah, vous dirai-je, maman_).
+4. Folosește variațiunile ca prima mișcare a sonatei K. 331.
+5. Îmbină forma de sonată cu polifonia (finalul Simfoniei „Jupiter”).
+
+### Ludwig van Beethoven (1770–1827)
+
+1. Amplifică **dezvoltarea** și **coda** în forma de sonată.
+2. Face din dezvoltarea motivică motorul formei.
+3. Transformă variațiunea în variațiune de caracter (_Variațiunile Diabelli_, Simfonia „Eroica”).
+4. Leagă mișcările ciclului și mută centrul de greutate spre final.
+5. Scrie sonate pentru violoncel și pian care fixează ciclul sonatic pentru acest duo.
+6. Scrie trei seturi de variațiuni pentru pian și violoncel.
+
+### Johannes Brahms (1833–1897)
+
+1. Duce variațiunea romantică la apogeu (_Variațiuni pe o temă de Händel_, _de Haydn_, _de Paganini_).
+2. Readuce passacaglia în simfonie (finalul Simfoniei a IV-a).
+3. Folosește forma de sonată clasică cu un conținut romantic dens.
+4. Scrie două sonate pentru violoncel, una dintre ele încheiată cu o fugă (op. 38).
+5. Este modelul tradiției formale în a doua jumătate a secolului al XIX-lea.
+
+### Franz Liszt (1811–1886) și César Franck (1822–1890)
+
+1. Liszt condensează ciclul sonatic într-o singură mișcare (Sonata în si minor).
+2. Liszt folosește transformarea tematică în locul dezvoltării clasice.
+3. Franck folosește **forma ciclică**.
+4. Franck scrie Sonata pentru vioară și pian, cu canon în final.
+5. Amândoi influențează concepția despre unitatea ciclului în romantismul târziu.
+
+> **De reținut**
+>
+> - Tema cu variațiuni: temă simplă + variațiuni (A A1 A2 ... An). Tipuri: pe bas ostinato (passacaglia, ciaccona), ornamentale (clasice, păstrează structura și armonia), de caracter (romantice, libere).
+> - Forma de sonată: expoziție (tema I în tonica, punte, tema a II-a la dominantă/relativă, concluzie) – dezvoltare (prelucrare, modulații, retransmisie) – repriză (ambele teme în tonica) – codă; eventual introducere lentă.
+> - Variante: sonata fără dezvoltare, dubla expoziție în concert (cu cadență), rondo-sonata, sonata monotematică.
+> - Ciclul sonatic: I Allegro în formă de sonată, II lent, III menuet/scherzo, IV final rapid (rondo/sonată). Sonata: 3–4 mișcări; simfonia și cvartetul: 4; concertul: 3.

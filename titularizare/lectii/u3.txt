@@ -1,0 +1,171 @@
+## Opera în secolul al XVIII-lea: o privire de ansamblu
+
+În secolul al XVIII-lea, opera este cel mai prestigios și cel mai popular gen muzical. La curțile europene ea reprezintă puterea și strălucirea monarhului, iar în teatrele publice ale Italiei, Londrei, Parisului și Vienei atrage un public numeros. Pe parcursul secolului, spectacolul vocal-dramatic parcurge un drum de la **opera seria**, solemnă și convențională, la **opera buffa**, vioaie și apropiată de viața reală, apoi la **reforma lui Gluck** și la nașterea **formelor lirico-dramatice naționale** (ballad opera engleză, opéra-comique francez, Singspiel german). Mozart încheie secolul printr-o sinteză a tuturor acestor tradiții.
+
+## Opera seria
+
+### Origini și libretiști
+
+Opera seria (operă serioasă) se formează la sfârșitul secolului al XVII-lea, mai ales la **Napoli**, prin activitatea lui **Alessandro Scarlatti**, și domină scenele europene până după 1750. Libretele sunt scrise în italiană, inclusiv la Londra, Viena sau Dresda. Doi poeți îi fixează regulile: **Apostolo Zeno** și mai ales **Pietro Metastasio** (1698–1782), poet al curții imperiale de la Viena. Libretele lui Metastasio au fost puse pe muzică de zeci de ori, de compozitori diferiți (de exemplu _Artaserse_ sau _La clemenza di Tito_).
+
+### Caracteristici
+
+- **Subiectele** sunt mitologice sau din istoria antică, cu eroi nobili, conflicte între dragoste și datorie și, de obicei, un final fericit, în care un monarh generos iartă și împacă.
+- **Structura**: trei acte; alternanța regulată dintre **recitativ** și **arie**. Acțiunea avansează în recitative, iar ariile opresc timpul pentru a exprima un singur afect.
+- **Recitativul secco** este însoțit doar de basul continuu (clavecin și violoncel), cu o declamație rapidă, apropiată de vorbire. **Recitativul accompagnato** (acompaniat de orchestră) este rezervat momentelor dramatice importante.
+- **Aria da capo** este forma dominantă: secțiunea A, secțiunea B contrastantă, apoi reluarea secțiunii A („da capo”), pe care solistul o ornamenta liber, demonstrându-și virtuozitatea.
+- **Cântăreții** sunt vedetele spectacolului, în special **castrații**, cu voci înalte și puternice și o tehnică impresionantă (cel mai celebru: Farinelli). Ariile erau scrise pe măsura cântăreților și ierarhia rolurilor era strictă.
+- **Corul și ansamblurile** au un rol mic.
+- Spectacolul începe cu o **sinfonia** (uvertură italiană) în trei secțiuni: repede – lent – repede. Ea va sta la originea simfoniei clasice.
+
+Compozitori reprezentativi: Alessandro Scarlatti, Johann Adolf Hasse (cel mai apreciat autor de operă seria la mijlocul secolului, activ la Dresda), Nicola Porpora, Leonardo Vinci și, la Londra, **Georg Friedrich Händel** (_Giulio Cesare_, _Rodelinda_, _Alcina_).
+
+### Critica operei seria
+
+Pe măsură ce secolul înaintează, convențiile operei seria sunt tot mai criticate: acțiune statică, arii lungi repetitive, capriciile cântăreților care modificau muzica după plac. Scriitorul italian Benedetto Marcello satirizează aceste obiceiuri în pamfletul _Il teatro alla moda_ (1720).
+
+## Opera buffa
+
+### Originile: intermezzo-ul comic
+
+În pauzele dintre actele unei opere seria se obișnuia prezentarea unor scurte scene comice, cu puține personaje, numite **intermezzi**. Cel mai celebru intermezzo este **_La serva padrona_** („Servitoarea stăpână”, 1733) de **Giovanni Battista Pergolesi**: o servitoare isteață (Serpina) reușește să se căsătorească cu stăpânul ei, un burlac morocănos (Uberto). Lucrarea are doar două roluri cântate și unul mut și a devenit modelul genului comic.
+
+### Caracteristici
+
+- **Subiecte** din viața cotidiană: servitori, negustori, tutori bătrâni și pupile tinere, intrigi amoroase, deghizări. Personajele provin în parte din _commedia dell'arte_.
+- Uneori se folosește **dialectul** (la Napoli, unde genul s-a dezvoltat).
+- **Voci**: rolurile comice sunt adesea scrise pentru **bas** (basso buffo), cu un stil de cântat rapid, silabic (_patter_). Castrații sunt practic absenți.
+- **Melodii simple**, apropiate de cântecul popular, fraze scurte și simetrice, ritmuri vii.
+- **Ansamblurile** (duete, terțete, cvartete) devin importante, iar la sfârșitul actelor apare **finalul de ansamblu**, o succesiune de scene legate, în care acțiunea continuă și se complică, cu toate personajele pe scenă. Finalul de ansamblu este una dintre marile inovații ale operei buffa.
+
+Compozitori: Pergolesi, Baldassare Galuppi (în colaborare cu dramaturgul Carlo Goldoni), Niccolò Piccinni (_La buona figliuola_, 1760), **Giovanni Paisiello** (_Bărbierul din Sevilla_, 1782) și **Domenico Cimarosa** (_Căsătoria secretă_, 1792).
+
+Stilul operei buffa (melodie clară, frazare simetrică, acompaniament simplu, contrastele rapide) a influențat direct formarea stilului clasic instrumental.
+
+## Cearta bufonilor (Querelle des Bouffons)
+
+În 1752, o trupă italiană prezintă la Paris _La serva padrona_. Spectacolul declanșează o polemică celebră, numită **Querelle des Bouffons** („Cearta bufonilor”), care a durat aproximativ doi ani. De o parte erau susținătorii tradiției franceze a tragediei lirice (Lully, Rameau), apreciată de curtea regală; de cealaltă, admiratorii operei italiene comice, considerată mai naturală și mai melodioasă. Printre aceștia se aflau enciclopediștii, în special **Jean-Jacques Rousseau**, care a scris și o operă scurtă în stil simplu, _Le devin du village_ (_Ghicitorul satului_, 1752), și un pamflet împotriva muzicii franceze, _Lettre sur la musique française_ (1753).
+
+Disputa arată schimbarea gustului: publicul cere naturalețe, simplitate și sentiment în locul fastului convențional. Ea a contribuit la dezvoltarea **opéra-comique**-ului francez.
+
+## Reforma lui Gluck
+
+### Christoph Willibald Gluck (1714–1787)
+
+Gluck, compozitor de origine germană (născut în Palatinatul Superior, astăzi Bavaria), a scris în prima parte a carierei opere seria convenționale pe libretele lui Metastasio. La Viena, în colaborare cu libretistul **Ranieri de' Calzabigi**, a inițiat o **reformă a operei**.
+
+Lucrările reformei:
+
+- **_Orfeo ed Euridice_** (Viena, 1762), primul rezultat al colaborării cu Calzabigi;
+- **_Alceste_** (Viena, 1767), a cărei **prefață** (dedicație) este manifestul reformei;
+- _Paride ed Elena_ (1770);
+- la Paris, unde se mută: _Iphigénie en Aulide_ (1774), versiunile franceze ale lui _Orfeo_ și _Alceste_, _Iphigénie en Tauride_ (1779).
+
+### Principiile reformei
+
+În prefața la _Alceste_, Gluck afirmă că muzica trebuie să servească poezia și drama, nu vanitatea cântăreților. Concret:
+
+1. **Eliminarea abuzurilor virtuozității**: ariile nu mai sunt pretexte pentru ornamente și cadențe gratuite, iar cântăreții nu mai au voie să schimbe muzica.
+2. **Renunțarea la aria da capo** rigidă, care repeta textul fără justificare dramatică.
+3. **Diminuarea contrastului dintre recitativ și arie**: recitativul secco este înlocuit cu recitativul acompaniat de orchestră, astfel încât acțiunea curge continuu.
+4. **Uvertura pregătește atmosfera** dramei și este legată de acțiune, nu o piesă independentă.
+5. **Rolul sporit al corului și al baletului**, integrate în acțiune, în tradiția tragediei antice și a tragediei lirice franceze.
+6. **Simplitate, naturalețe, adevăr al expresiei**: subiecte puține, conflicte clare, emoție directă.
+
+La Paris, sosirea lui Gluck a declanșat o nouă dispută, între „gluckiști” și „piccinniști” (adepții italianului Piccinni), dovadă că reforma era discutată intens. Influența lui Gluck s-a exercitat asupra lui Mozart (_Idomeneo_), apoi asupra lui Berlioz și Wagner.
+
+## Formele lirico-dramatice naționale
+
+Alături de opera italiană, care domina toată Europa, în secolul al XVIII-lea se nasc genuri de teatru muzical în limbile naționale, cu **dialog vorbit** alternând cu numere muzicale, subiecte populare și melodii simple.
+
+### Ballad opera (Anglia)
+
+**_The Beggar's Opera_** („Opera cerșetorilor”, Londra, 1728), pe textul lui John Gay, cu muzica aranjată de Johann Christoph Pepusch, folosește melodii populare și cântece cunoscute, cu texte noi, satirice. Personajele sunt hoți, cerșetori și femei de moravuri ușoare, într-o parodie a operei seria și a politicii vremii. Succesul enorm a afectat chiar compania de operă italiană a lui Händel. Lucrarea a inspirat, în secolul XX, _Opera de trei parale_ de Kurt Weill și Bertolt Brecht.
+
+### Opéra-comique (Franța)
+
+**Opéra-comique**-ul se dezvoltă din spectacolele bâlciurilor pariziene și se maturizează după Cearta bufonilor. Combină dialogul vorbit cu ariete și cântece (vodeviluri), subiecte sentimentale sau comice din viața oamenilor simpli. Autori: Egidio Duni, François-André Danican Philidor, Pierre-Alexandre Monsigny și mai ales **André-Ernest-Modeste Grétry** (_Richard Inimă de Leu_, 1784). Termenul „comique” nu înseamnă neapărat comic: îl definește prezența dialogului vorbit.
+
+### Singspiel (spațiul german)
+
+**Singspiel**-ul (de la _singen_ – a cânta și _Spiel_ – joc, piesă) este teatru muzical în limba germană, cu dialog vorbit și cântece (_Lieder_) simple, uneori pe teme fantastice sau exotice. Se dezvoltă la Leipzig (Johann Adam Hiller) și la Viena, unde împăratul Iosif al II-lea înființează un teatru național german. Capodoperele genului sunt ale lui Mozart: **_Răpirea din Serai_** (1782) și **_Flautul fermecat_** (1791, pe libretul lui Emanuel Schikaneder). Singspielul deschide drumul operei romantice germane (Weber, _Freischütz_, 1821).
+
+## Mozart: sinteza secolului
+
+**Wolfgang Amadeus Mozart** (1756–1791) a scris în toate genurile vocal-dramatice ale epocii și le-a dus la perfecțiune:
+
+- **opera seria**: _Idomeneo_ (1781), în care se simte influența lui Gluck, și _La clemenza di Tito_ (1791, pe un libret după Metastasio);
+- **opera buffa**, pe libretele lui **Lorenzo da Ponte**: _Nunta lui Figaro_ (1786, după comedia lui Beaumarchais), _Don Giovanni_ (Praga, 1787, numită de autori _dramma giocoso_, deoarece îmbină comicul cu tragicul) și _Così fan tutte_ (1790);
+- **Singspiel-ul**: _Răpirea din Serai_ și _Flautul fermecat_.
+
+Mozart aduce în operă profunzimea psihologică a personajelor, diferențiate prin muzică chiar și atunci când cântă simultan, și dezvoltă extraordinar **finalurile de ansamblu**, în care fiecare personaj își păstrează caracterul. Orchestra devine un participant activ la dramă. Prin Mozart, operele secolului al XVIII-lea depășesc convențiile genurilor și devin teatru muzical viu.
+
+## Reprezentanți și contribuțiile lor
+
+### Alessandro Scarlatti (1660–1725)
+
+1. Este figura centrală a **școlii napolitane** de operă.
+2. Fixează structura operei seria, bazată pe alternanța recitativ – arie.
+3. Impune **aria da capo** ca formă dominantă a ariei.
+4. Stabilește **uvertura italiană** (sinfonia) în trei secțiuni: repede – lent – repede, strămoșul simfoniei.
+5. Folosește recitativul acompaniat pentru momentele dramatice.
+6. Scrie sute de cantate de cameră și este tatăl lui Domenico Scarlatti.
+
+### Pietro Metastasio (1698–1782), libretist
+
+1. Fixează modelul literar al **libretului de operă seria**.
+2. Scrie libretele puse pe muzică de zeci de ori de compozitori diferiți (_Artaserse_, _La clemenza di Tito_).
+3. Organizează acțiunea în trei acte, cu ieșirea personajului după aria sa.
+4. Promovează idealul monarhului luminat și generos.
+5. Influența lui domină scenele lirice europene timp de aproape un secol.
+
+### Giovanni Battista Pergolesi (1710–1736)
+
+1. Scrie **_La serva padrona_** (1733), modelul operei buffa.
+2. Introduce personaje din viața cotidiană, cu un comic direct și vioi.
+3. Folosește melodii simple, fraze scurte și simetrice, apropiate de stilul clasic.
+4. Lucrarea lui declanșează la Paris **Cearta bufonilor** (1752).
+5. Scrie și _Stabat Mater_, una dintre cele mai cunoscute lucrări religioase ale secolului.
+
+### Giovanni Paisiello (1740–1816) și Domenico Cimarosa (1749–1801)
+
+1. Paisiello scrie _Bărbierul din Sevilla_ (1782), după Beaumarchais, înaintea lui Rossini.
+2. Cimarosa scrie _Căsătoria secretă_ (1792), una dintre cele mai cântate opere buffa.
+3. Dezvoltă **finalurile de ansamblu** ale operei buffa.
+4. Lucrează la curți străine (Sankt Petersburg, Viena), răspândind stilul napolitan în Europa.
+5. Rafinează rolul de **basso buffo** și ansamblurile comice.
+
+### Christoph Willibald Gluck (1714–1787)
+
+1. Inițiază **reforma operei** împreună cu libretistul Ranieri de' Calzabigi.
+2. Scrie _Orfeo ed Euridice_ (1762), prima operă a reformei.
+3. Formulează principiile reformei în **prefața la _Alceste_** (1767).
+4. Elimină abuzurile virtuozității și reduce contrastul dintre recitativ și arie.
+5. Integrează corul și baletul în acțiune și leagă uvertura de dramă.
+6. La Paris (_Iphigénie en Tauride_, 1779) influențează opera franceză și, mai târziu, pe Berlioz și Wagner.
+
+### André-Ernest-Modeste Grétry (1741–1813) și Johann Adam Hiller (1728–1804)
+
+1. Grétry este principalul autor de **opéra-comique** francez (_Richard Inimă de Leu_, 1784).
+2. Grétry folosește cântece simple, declamație firească și subiecte sentimentale.
+3. Hiller dezvoltă la Leipzig **Singspiel-ul** german, cu lieduri simple.
+4. Amândoi contribuie la crearea unui teatru muzical în limba națională, pentru publicul burghez.
+5. Pregătesc opera romantică franceză și germană.
+
+### Wolfgang Amadeus Mozart (1756–1791)
+
+1. Scrie capodopere în toate genurile: opera seria, opera buffa, Singspiel.
+2. Colaborează cu **Lorenzo da Ponte**: _Nunta lui Figaro_, _Don Giovanni_, _Così fan tutte_.
+3. Creează personaje cu profunzime psihologică, diferențiate prin muzică.
+4. Duce **finalul de ansamblu** la culme, cu acțiune continuă și caractere distincte.
+5. Dă orchestrei un rol dramatic activ.
+6. Ridică Singspiel-ul la nivel de operă (_Flautul fermecat_), deschizând drumul operei germane.
+
+> **De reținut**
+>
+> - Opera seria: libretele lui Metastasio, subiecte mitologice și istorice, alternanța recitativ secco – arie da capo, castrații, uvertura italiană (repede – lent – repede). Reprezentanți: A. Scarlatti, Hasse, Händel.
+> - Opera buffa: pornește de la intermezzo; _La serva padrona_ de Pergolesi (1733); personaje din viața cotidiană, basso buffo, ansambluri și finaluri de ansamblu; Paisiello, Cimarosa.
+> - Querelle des Bouffons (Paris, 1752–1754): opera italiană comică împotriva tragediei lirice franceze; Rousseau.
+> - Reforma lui Gluck (cu Calzabigi): _Orfeo ed Euridice_ (1762), prefața la _Alceste_ (1767); muzica servește drama, fără abuzuri virtuoze, recitativ acompaniat, cor și balet integrate.
+> - Forme naționale cu dialog vorbit: ballad opera (_The Beggar's Opera_, 1728), opéra-comique (Grétry), Singspiel (Mozart: _Răpirea din Serai_, _Flautul fermecat_).
+> - Mozart: sinteza tuturor genurilor; operele pe libretele lui Da Ponte.

@@ -1,0 +1,478 @@
+## Gen și formă: o distincție necesară
+
+În analiza muzicală se folosesc doi termeni care nu trebuie confundați:
+
+- **Forma** este **arhitectura** unei lucrări, adică felul în care sunt organizate și cum se succed părțile ei (lied, rondo, sonată, fugă, variațiuni). Forma răspunde la întrebarea: **cum este construită** lucrarea?
+- **Genul** este **categoria** din care face parte o lucrare, definită prin mai multe criterii. Genul răspunde la întrebarea: **ce fel de lucrare** este și **pentru ce** a fost scrisă?
+
+Criteriile care definesc un gen sunt:
+
+- **mijloacele de interpretare**: voce, cor, instrument solo, ansamblu cameral, orchestră, combinații ale acestora;
+- **destinația și funcția**: religioasă (liturgică), de concert, de scenă, de dans, didactică, de divertisment, ceremonială;
+- **conținutul și caracterul**: liric, dramatic, epic, comic, sacru;
+- **prezența unui text** sau a unui **program** extramuzical;
+- **dimensiunea** și **numărul de părți**;
+- **tradiția istorică**: genurile se nasc, evoluează și uneori dispar odată cu contextul social care le-a creat.
+
+Genul și forma se intersectează. Un gen poate folosi mai multe forme: o **simfonie** (gen) are de obicei o primă mișcare în **formă de sonată**, o mișcare lentă în **formă de lied** sau de **variațiuni**, un **scherzo** cu trio și un final în **rondo**. Invers, aceeași formă apare în genuri diferite: forma de sonată se întâlnește în sonată, simfonie, cvartet, concert și uvertură.
+
+Unele denumiri desemnează atât un gen, cât și o formă: **fuga**, **rondoul**, **variațiunile**, **menuetul**. Pentru a evita confuzia, la examen precizează în ce sens folosești termenul. Exemplu: „Rondoul în sol minor op. 94 de Dvořák este o piesă concertantă (gen) în formă de rondo (formă)”.
+
+Clasificarea cea mai folosită a genurilor are în vedere **mijloacele de interpretare**:
+
+- genuri **vocale**;
+- genuri **corale**;
+- genuri **instrumentale** (solistice, camerale, simfonice și concertante);
+- genuri **vocal-instrumentale** (vocal-simfonice);
+- genul **dramatic** (opera și formele înrudite: opereta, baletul, muzica de scenă).
+
+## Genurile vocale
+
+Genurile vocale sunt destinate unei voci soliste (rar mai multor voci soliste), cu sau fără acompaniament. Legătura dintre muzică și text este esențială.
+
+### Cântecul
+
+**Cântecul** este genul vocal cel mai vechi și cel mai răspândit. Există cântec popular, cântec de autor, cântec de masă, cântec pentru copii. Forma lui obișnuită este cea **strofică**: aceeași melodie se repetă pentru fiecare strofă, uneori cu un refren.
+
+### Liedul
+
+**Liedul** (în germană, „cântec”) este cântecul cult, pe un text poetic de valoare, cu acompaniament de pian (mai rar de orchestră). A atins apogeul în romantismul german și austriac.
+
+Trăsăturile liedului:
+
+- **poezia** are un rol hotărâtor: compozitorul pornește de la sensul și de la ritmul versului (Goethe, Schiller, Heine, Müller, Rückert, Eichendorff);
+- **pianul este un partener egal** al vocii: creează atmosfera (torsul roții de tors în _Margareta la roata de tors_, galopul calului în _Regele ielelor_ de Schubert), comentează textul, are preludii și postludii proprii;
+- **expresia** este concentrată, intimă, adesea lirică.
+
+După relația dintre muzică și strofele textului, liedul poate fi:
+
+- **strofic**: aceeași muzică pentru toate strofele (Schubert, _Trandafirul sălbatic_);
+- **strofic variat**: aceeași muzică, dar cu modificări în anumite strofe, când textul o cere (de exemplu, o strofă trece în minor);
+- **compus continuu** (_durchkomponiert_): muzica urmează textul pas cu pas, fără repetări, ca în baladele dramatice (Schubert, _Regele ielelor_).
+
+Liedurile se pot grupa în **cicluri** legate printr-o poveste sau printr-o idee comună: Beethoven, _Către iubita depărtată_ (primul ciclu de lieduri important); Schubert, _Frumoasa morăriță_ și _Călătorie de iarnă_; Schumann, _Dichterliebe_ (_Iubirea poetului_) și _Frauenliebe und -leben_; Mahler, _Cântecele unui călător_ și _Cântec despre pământ_ (lieduri cu orchestră).
+
+Variante naționale ale liedului: **mélodie**-ul francez (Fauré, Debussy, Ravel), romanța rusă (Glinka, Ceaikovski, Rahmaninov), liedul românesc (**Mihail Jora**, considerat creatorul liedului românesc modern, apoi Paul Constantinescu, Anatol Vieru, Pascal Bentoiu și alții).
+
+### Romanța
+
+**Romanța** este un cântec liric, sentimental, cu o melodie expresivă și un acompaniament simplu. A fost foarte populară în saloanele secolului al XIX-lea. În Țările Române, romanța a fost unul dintre primele genuri vocale culte, cultivat de Alexandru Flechtenmacher, Eduard Wachmann, Ioan Andrei Wachmann și mulți alții. Termenul a fost preluat și în muzica instrumentală: **romanța fără cuvinte** (Mendelssohn) și romanța pentru instrument și pian (inclusiv pentru violoncel).
+
+### Aria și recitativul
+
+**Aria** este o piesă solistică dintr-o operă, oratoriu sau cantată, în care un personaj își exprimă sentimentele. Acțiunea se oprește, iar muzica se concentrează asupra unei stări. Tipurile principale sunt:
+
+- **aria da capo** (baroc): formă **A B A'**. Secțiunea B contrastează, iar reluarea lui A este ornamentată liber de cântăreț, ca o demonstrație de virtuozitate și gust;
+- **cavatina**: arie de intrare a unui personaj, de obicei mai simplă, fără repetarea secțiunilor;
+- **cabaletta**: secțiunea rapidă, strălucitoare, care încheie scena de arie în opera italiană a secolului al XIX-lea. Scena completă: recitativ – cantabile lent – tempo di mezzo – cabaletta;
+- **arioso**: un stil intermediar între recitativ și arie;
+- **aria de concert**: arie independentă, scrisă pentru concert, nu pentru o operă (Mozart).
+
+**Recitativul** este o declamație cântată, apropiată de ritmul vorbirii, prin care avansează acțiunea. Există două tipuri:
+
+- **recitativul secco** („sec”), acompaniat doar de basul continuu (clavecin și violoncel). Este un rol important al violoncelului în muzica barocă;
+- **recitativul accompagnato** (sau _obbligato_), acompaniat de orchestră, folosit în momentele dramatice.
+
+### Vocaliza
+
+**Vocaliza** este o piesă fără text, cântată pe o vocală. Inițial a fost un exercițiu de studiu, iar apoi a devenit piesă de concert: **Rahmaninov**, _Vocaliza_ op. 34 nr. 14, una dintre cele mai cântate transcripții pentru violoncel.
+
+## Genurile corale
+
+Genurile corale sunt destinate unui **cor**, adică unui grup vocal cu mai mulți interpreți pe fiecare voce. Pot fi cu sau fără acompaniament (**a cappella**, „ca în capelă”). Corurile pot fi mixte (sopran, alto, tenor, bas), bărbătești, feminine sau de copii.
+
+### Motetul
+
+**Motetul** a apărut în secolul al XIII-lea, în Franța, prin adăugarea de texte noi (franceză: _mot_, „cuvânt”) vocilor superioare ale unui organum. În Renaștere devine principalul gen religios polifonic în afara liturghiei propriu-zise: o lucrare a cappella pe un text latin, construită prin **imitație** (fiecare frază a textului primește un motiv care trece prin toate vocile). Reprezentanți: Josquin des Prez, Palestrina, Orlando di Lasso, Victoria. În baroc, Bach scrie motete germane pentru cor dublu (_Singet dem Herrn ein neues Lied_).
+
+### Missa a cappella
+
+**Missa** este punerea pe muzică a **ordinariului liturghiei catolice**, adică a textelor care nu se schimbă de la o zi la alta: **Kyrie, Gloria, Credo, Sanctus (cu Benedictus) și Agnus Dei**. Prima missă polifonică completă scrisă de un singur compozitor este _Messe de Nostre Dame_ a lui **Guillaume de Machaut** (secolul al XIV-lea). În Renaștere, missa a cappella atinge perfecțiunea. Exemple: Josquin, _Missa Pange lingua_; Palestrina, _Missa Papae Marcelli_, considerată modelul clarității textului cerut de Conciliul de la Trento.
+
+### Madrigalul
+
+**Madrigalul** renascentist (secolul al XVI-lea) este o lucrare vocală polifonică pe un text poetic laic, de obicei de dragoste, în italiană. La început era cântat de câte un solist pe fiecare voce, iar astăzi este cântat și de corurile de cameră.
+
+Trăsătura lui esențială este **madrigalismul**: ilustrarea muzicală a cuvintelor. „Cer” se cântă pe sunete acute, „suspin” pe o pauză, „durere” pe o disonanță, „a fugi” pe valori rapide.
+
+Reprezentanți: Arcadelt, Marenzio, **Gesualdo** (cu cromatisme îndrăznețe), **Monteverdi** (opt cărți de madrigale, care trec de la stilul polifonic la cel cu bas continuu). În Anglia, madrigalul englez (Morley, Weelkes). Înrudite: **chanson**-ul francez (Janequin), cu efecte descriptive.
+
+### Coralul protestant
+
+**Coralul** este cântarea comunității în biserica protestantă (luterană). Are o melodie simplă, strofică, pe text german, iar Luther a dat genului importanța sa. Armonizat la patru voci, coralul a devenit baza a numeroase lucrări: Bach a armonizat sute de corale și le-a folosit în cantate și pasiuni, iar preludiile pentru orgă pe coral pornesc de la ele.
+
+### Piesa corală a cappella pe text laic
+
+Romantismul și secolul XX au cultivat **piesa corală** (poemul coral) pe versuri ale marilor poeți, corurile patriotice și prelucrările de folclor. Este un gen foarte important în tradiția românească, legat de mișcarea corală a secolului al XIX-lea și de școlile din Transilvania și Banat.
+
+### Muzica corală românească
+
+În muzica românească, genurile corale au avut un rol de prim rang:
+
+- **muzica corală religioasă ortodoxă**, de la armonizările lui **Gavriil Musicescu** (care a introdus polifonia corală în biserica ortodoxă din Moldova) la lucrările lui Dumitru Georgescu Kiriac, Ioan D. Chirescu, Nicolae Lungu, Paul Constantinescu și Sigismund Toduță;
+- **prelucrarea corală a folclorului**: **Gheorghe Dima**, **Dumitru Georgescu Kiriac** (fondatorul Societății Corale „Carmen”), **Ion Vidu** (_Lugojana_), Gheorghe Cucu, Tudor Jarda, Marțian Negrea;
+- **piesa corală modernă** (Doru Popovici, Felicia Donceanu, Dan Voiculescu), care ajunge până la experimentele componistice ale lui Miriam Marbe, Ștefan Niculescu sau Adrian Pop.
+
+## Genurile instrumentale
+
+### Genurile solistice
+
+Genurile solistice sunt destinate unui instrument singur sau unui instrument acompaniat de pian.
+
+#### Sonata
+
+Sonata este o lucrare în mai multe mișcări (de obicei 3–4), construită după ciclul sonatic, pentru un instrument (pian, vioară solo, violoncel solo) sau pentru două instrumente (cel mai des, un instrument melodic cu pian). Istoric, sonata a trecut prin mai multe etape:
+
+- **sonata barocă**: sonata da chiesa și sonata da camera, triosonata, sonata pentru instrument solo și bas continuu (Corelli, Vivaldi, Geminiani; pentru violoncel: Vivaldi, Boccherini, Marcello);
+- **sonata clasică**: Haydn, Mozart, Beethoven, cu un ciclu stabil;
+- **sonata romantică**: Brahms, Chopin, Grieg;
+- **sonata modernă**: Debussy, Prokofiev, Șostakovici, Enescu.
+
+În sonata pentru violoncel și pian, relația dintre instrumente a evoluat. Până la Beethoven, sonatele erau scrise „pentru pian cu acompaniament de violoncel”. **Beethoven** (cele cinci sonate: op. 5 nr. 1 și 2, op. 69, op. 102 nr. 1 și 2) creează sonata pentru violoncel și pian ca dialog între parteneri egali.
+
+#### Suita
+
+**Suita** (franceză: „succesiune”) este un șir de **dansuri** sau de piese de caracter, de obicei în aceeași tonalitate. **Suita barocă** are un nucleu de patru dansuri, a cărui ordine a fost fixată de Froberger și apoi de tradiția germană:
+
+- **allemande**: dans german moderat, în măsură binară, cu anacruză, cu o curgere continuă de valori mici;
+- **courante** (corrente): dans rapid, în măsură ternară (corrente-ul italian este mai rapid și mai simplu, courante-ul francez mai complex ritmic);
+- **sarabande**: dans lent, grav, de origine spaniolă, în măsură ternară, cu accent frecvent pe timpul al doilea;
+- **gigue**: dans rapid, de origine britanică (jig), în măsuri compuse (6/8, 12/8), adesea cu început imitativ.
+
+Între sarabandă și gigă se introduc **galanteriile** (menuet, bourrée, gavotte, passepied, loure), iar suita poate începe cu un **preludiu** sau cu o **uvertură**. Cele **șase Suite pentru violoncel solo** de Bach urmează exact acest model: Preludiu – Allemande – Courante – Sarabande – galanterii (menuete, bourrée-uri sau gavote, în pereche) – Gigue.
+
+După baroc, suita reapare ca **suită orchestrală** cu numere extrase din balete sau opere (Ceaikovski, _Spărgătorul de nuci_; Grieg, _Peer Gynt_) și ca suită neobarocă în secolul XX (Enescu, Suitele pentru orchestră; Debussy, Ravel, _Mormântul lui Couperin_). Există și suite pentru violoncel solo moderne (Reger, Britten).
+
+#### Piesele de caracter
+
+Piesele de caracter sunt miniaturi instrumentale cu titlu poetic sau descriptiv, tipice romantismului, care exprimă o singură stare sau imagine. Au de obicei formă de lied tripartită. Cele mai cunoscute tipuri:
+
+- **nocturna** (Field, Chopin), lirică, visătoare, cu o melodie cantabilă peste un acompaniament arpegiat;
+- **impromptu**-ul (Schubert, Chopin), cu caracter de improvizație;
+- **momentul muzical** (Schubert);
+- **romanța fără cuvinte** (Mendelssohn);
+- **balada** (Chopin), piesă amplă, cu caracter narativ, epic;
+- **rapsodia** (Liszt, Brahms), cu teme de factură populară, liberă ca formă;
+- **fantezia**, cu formă liberă;
+- **barcarola** (cântecul gondolierilor venețieni, în 6/8);
+- **elegia**, **serenada**, **berceuse**-ul (cântec de leagăn).
+
+Pentru violoncel există un repertoriu bogat de piese de caracter: _Lebăda_ (Saint-Saëns), _Élégie_ (Fauré), _Kol Nidrei_ (Bruch), piesele lui Popper, Davidov, Ceaikovski (_Nocturna_ op. 19 nr. 4, _Pezzo capriccioso_).
+
+#### Studiul
+
+**Studiul** este o piesă destinată exersării unei dificultăți tehnice (un tip de pasaj, o lovitură de arcuș, o poziție). Studiul de concert romantic (Chopin, Liszt) îmbină dificultatea tehnică cu valoarea artistică. La violoncel: studiile lui **Dotzauer**, **Duport**, **Franchomme**, **Grützmacher**, **Popper** (_Școala superioară a violoncelului_ op. 73). La acestea se adaugă **capriciul**, piesă virtuoză (Piatti, _Capricii_ op. 25).
+
+#### Alte genuri solistice
+
+Preludiul, toccata, fantezia, invențiunea, fuga, tema cu variațiuni, rapsodia.
+
+### Genurile camerale
+
+**Muzica de cameră** este scrisă pentru un ansamblu mic, cu **un singur interpret pe partidă**. Numele vine de la sala (camera) în care se cânta, spre deosebire de biserică sau teatru. Trăsătura esențială a acestui gen este **dialogul între parteneri egali**.
+
+**Triosonata** barocă este genul cameral cel mai important al barocului: două voci superioare (viori, flaute, oboaie) și basul continuu (violoncel sau viola da gamba, plus clavecin sau orgă). Se cântă deci de patru interpreți. Model: Corelli, op. 1–4.
+
+În clasicism și după, formațiile camerale se numesc după numărul de interpreți:
+
+- **duo**-ul: sonata pentru două instrumente;
+- **trio**-ul: **trio-ul cu pian** (pian, vioară, violoncel: Haydn, Beethoven cu Trio-ul „Arhiducele”, Schubert, Mendelssohn, Brahms, Ceaikovski, Dvořák cu Trio-ul „Dumky”) și **trio-ul de coarde** (vioară, violă, violoncel: Mozart, Divertismentul K. 563; Beethoven, op. 9);
+- **cvartetul**: **cvartetul de coarde** (două viori, violă, violoncel) și cvartetul cu pian;
+- **cvintetul**: cvintetul cu pian (Schumann, op. 44; Brahms, op. 34; Dvořák, op. 81), cvintetul _Păstrăvul_ de Schubert (pian, vioară, violă, violoncel, contrabas), **cvintetul de coarde cu două violoncele** (Boccherini, care a scris peste o sută; **Schubert**, Cvintetul în Do major D. 956, una dintre capodoperele muzicii de cameră), cvintetul de coarde cu două viole (Mozart, Brahms), cvintetul de suflători;
+- **sextetul** (Brahms, două sextete de coarde, cu câte două viori, viole și violoncele; Ceaikovski, _Souvenir de Florence_), **septetul** (Beethoven, op. 20), **octetul** (Mendelssohn, Octetul de coarde op. 20; Schubert, Octetul D. 803), **nonetul**.
+
+**Cvartetul de coarde** este considerat cel mai pur și mai exigent gen cameral. Goethe îl descria ca pe o conversație între patru oameni raționali. Etapele lui principale:
+
+- Haydn îl fixează (68 de cvartete; op. 33, 1781, „scrise într-un mod cu totul nou și special”);
+- Mozart scrie cele șase cvartete dedicate lui Haydn;
+- Beethoven compune 16 cvartete; cele târzii (op. 127–135) sunt culmi ale gândirii muzicale;
+- Schubert scrie _Moartea și fata_;
+- urmează Brahms, Dvořák, Ceaikovski, Debussy și Ravel;
+- în secolul XX: **Bartók** (6 cvartete), **Șostakovici** (15 cvartete), Ligeti.
+
+În muzica românească au scris cvartete Constantin Dimitrescu, George Enescu (două cvartete de coarde), Mihail Jora, Wilhelm Georg Berger (15 cvartete) și Anatol Vieru (8 cvartete).
+
+### Genurile simfonice și concertante
+
+#### Simfonia
+
+**Simfonia** (din grecescul _symphonia_, „consonanță, sunet împreună”) este lucrarea amplă pentru orchestră, în mai multe mișcări, de obicei patru, construită după ciclul sonatic. Este considerată genul instrumental cel mai important al secolelor XVIII–XIX.
+
+Etapele simfoniei:
+
+- **originea**: simfonia s-a născut din **sinfonia** (uvertura italiană de operă, repede–lent–repede), care a început să fie cântată separat, în concert;
+- **școala de la Mannheim** (Johann Stamitz) aduce o orchestră disciplinată, crescendo-ul orchestral, contrastele dinamice și introducerea menuetului ca a treia mișcare;
+- **Haydn** („părintele simfoniei”, 104 simfonii) și **Mozart** (41) fixează genul clasic în patru mișcări;
+- **Beethoven** (9 simfonii) îl transformă într-o dramă de idei: Simfonia a III-a „Eroica”, a V-a, a VI-a „Pastorala” (cu program), a IX-a (cu cor, pe _Oda bucuriei_ de Schiller);
+- **simfonia romantică**: Schubert, Mendelssohn, Schumann, Brahms (4 simfonii), Ceaikovski, Dvořák (_Din Lumea Nouă_), Bruckner și Mahler (simfonii uriașe, uneori cu voci). Berlioz creează **simfonia cu program** (_Simfonia fantastică_, 1830);
+- **secolul XX**: simfonia continuă cu Sibelius, Prokofiev, Șostakovici (15 simfonii) și Lutosławski. În România: **George Enescu** (trei simfonii și Simfonia de cameră), **Dimitrie Cuclin** (18 simfonii), Wilhelm Georg Berger, Ștefan Niculescu, Pascal Bentoiu, Anatol Vieru.
+
+Variante ale genului: **simfonia de cameră** (Schönberg, Enescu) și **sinfonietta** (o simfonie mică).
+
+#### Concertul
+
+**Concertul** este lucrarea pentru unul sau mai mulți soliști și orchestră. Numele vine din italianul _concertare_, „a se lua la întrecere” și „a cădea de acord”. Esența genului este **dialogul și contrastul** dintre solist și orchestră, adică dintre individ și colectiv.
+
+Etapele concertului:
+
+- **concerto grosso**-ul baroc: un grup mic de soliști (_concertino_, de obicei două viori și violoncel) dialoghează cu orchestra (_ripieno_ sau _tutti_). Model: **Corelli**, Concertele grosse op. 6; Händel, op. 6; Bach, _Concertele brandenburgice_;
+- **concertul solistic baroc**, fixat de **Vivaldi** (peste 500 de concerte, dintre care circa 27 pentru violoncel): trei mișcări (repede–lent–repede), iar mișcările rapide sunt construite pe principiul **ritornelului** (tutti-ul revine între episoadele solistului, în tonalități diferite). Exemplu: _Anotimpurile_;
+- **concertul clasic** (Mozart, Haydn, Beethoven): trei mișcări (Allegro în forma de sonată cu **dublă expoziție** și **cadență**, mișcare lentă cantabilă, final rondo). Pentru violoncel: **Haydn**, Concertele în Do major și Re major; **Boccherini**, Concertul în Si bemol major;
+- **concertul romantic**: solistul devine erou, iar virtuozitatea crește. Pentru violoncel: Schumann (op. 129), Saint-Saëns (nr. 1, op. 33), Lalo, **Dvořák** (op. 104), Ceaikovski (_Variațiuni pe o temă rococo_). Concertul pentru vioară și violoncel (dublul concert) de **Brahms**, op. 102;
+- **secolul XX**: Elgar (op. 85), Prokofiev (_Simfonie-concert_ op. 125), **Șostakovici** (două concerte pentru violoncel), Britten (_Simfonie pentru violoncel și orchestră_), Lutosławski, Ligeti. În România: concertele pentru violoncel de Anatol Vieru, Wilhelm Georg Berger și Miriam Marbe.
+
+Variante ale genului:
+
+- **dublul** și **triplul concert** (Beethoven, Triplul concert pentru pian, vioară și violoncel op. 56);
+- **simfonia concertantă** (Mozart, pentru vioară și violă);
+- **concertul pentru orchestră**, în care fiecare grup de instrumente are rol solistic (Bartók, 1943);
+- **piesa concertantă** într-o singură mișcare (Bruch, _Kol Nidrei_; Ceaikovski, _Pezzo capriccioso_; Dvořák, _Rondo_ și _Pădurea liniștită_).
+
+#### Uvertura
+
+**Uvertura** este piesa orchestrală care deschide o operă, un oratoriu, un balet sau o piesă de teatru. Există mai multe tipuri:
+
+- **uvertura franceză** (Lully): o secțiune lentă, solemnă, cu ritmuri punctate, urmată de o secțiune rapidă, fugată, eventual cu revenirea secțiunii lente. A deschis și suitele baroce (Bach, Suitele orchestrale; Preludiul Suitei a V-a pentru violoncel);
+- **uvertura italiană** (Alessandro Scarlatti): trei secțiuni, repede–lent–repede, din care s-a născut simfonia;
+- **uvertura clasică și romantică de operă**, de obicei în formă de sonată (cu sau fără dezvoltare), adesea pe teme din operă (Mozart, Beethoven, Weber, Rossini);
+- **uvertura de concert**, piesă independentă, cu program (Mendelssohn, _Hebridele_; Brahms, _Uvertura academică_; Ceaikovski, _1812_). În muzica românească: Eduard Caudella, Ciprian Porumbescu și alții.
+
+#### Poemul simfonic
+
+**Poemul simfonic** este o lucrare orchestrală **într-o singură mișcare**, cu un **program** extramuzical (literar, pictural, istoric, peisagistic). A fost creat de **Franz Liszt** (13 poeme simfonice, de exemplu _Les Préludes_) și dezvoltat de:
+
+- **Smetana**, ciclul _Patria mea_, cu _Vltava_;
+- **Richard Strauss**: _Till Eulenspiegel_, _Don Juan_, _Așa grăit-a Zarathustra_, _Don Quijote_, cu violoncel solo;
+- **Sibelius**, _Finlandia_;
+- **Debussy**, _Preludiu la după-amiaza unui faun_;
+- în muzica românească: Alfred Alessandrescu (_Acteon_), Paul Constantinescu, Tiberiu Olah (ciclul brâncușian).
+
+Poemul simfonic folosește adesea **transformarea tematică**: aceeași temă apare sub diferite înfățișări, după cerințele programului.
+
+#### Rapsodia orchestrală
+
+**Rapsodia orchestrală** este o lucrare într-o singură mișcare, liberă ca formă, construită pe teme de factură populară sau pe melodii populare autentice, cu caracter de improvizație și contraste puternice. Exemple: Liszt, _Rapsodiile ungare_ (orchestrate); **George Enescu**, _Rapsodiile române_ nr. 1 și 2 (1901–1902), modelul genului în muzica românească; Ravel, _Rapsodie spaniolă_.
+
+#### Alte genuri orchestrale
+
+- **suita orchestrală** (barocă sau modernă);
+- **divertismentul**, **serenada** și **casațiunea** clasice, lucrări de divertisment în mai multe părți, pentru ansambluri mici sau pentru orchestră (Mozart, _Eine kleine Nachtmusik_);
+- **variațiunile pentru orchestră** (Brahms, Elgar);
+- **tabloul simfonic**;
+- **concertul pentru coarde** (Toduță).
+
+## Genurile vocal-instrumentale (vocal-simfonice)
+
+Aceste genuri combină **voci** (soliști și cor) cu **orchestra** și au de obicei un text religios sau epic. Se interpretează în concert sau în biserică, fără punere în scenă.
+
+### Missa
+
+**Missa** este punerea pe muzică a ordinariului liturghiei catolice (Kyrie, Gloria, Credo, Sanctus, Agnus Dei). A evoluat de la missa a cappella renascentistă la missa cu soliști, cor și orchestră:
+
+- **Bach**, _Missa în si minor_;
+- **Mozart**, _Missa încoronării_;
+- **Haydn**, ultimele șase misse;
+- **Beethoven**, _Missa solemnis_;
+- secolul XX: Stravinsky, Bernstein.
+
+### Requiemul
+
+**Requiemul** este missa pentru morți. Își ia numele de la primele cuvinte ale textului, _Requiem aeternam_ („Odihna veșnică”). Pe lângă părțile ordinariului (fără Gloria și Credo), conține texte specifice: Introitus, secvența **_Dies irae_** („Ziua mâniei”), cu Tuba mirum, Rex tremendae, Lacrimosa, apoi Offertorium, Lux aeterna, Libera me.
+
+Exemple:
+
+- **Mozart** (neterminat, completat de Süssmayr);
+- **Berlioz**;
+- **Verdi**, cu un dramatism aproape operistic;
+- **Brahms**, _Un Requiem german_, pe texte biblice germane alese de el, nu pe textul liturgic latin;
+- **Fauré**, liniștit, consolator, fără _Dies irae_;
+- **Britten**, _War Requiem_, care combină textul latin cu poeme de război de Wilfred Owen;
+- în muzica românească, Miriam Marbe, Requiemul _Fra Angelico – Chagall – Voroneț_.
+
+### Oratoriul
+
+**Oratoriul** este o lucrare amplă, de obicei pe subiect religios (biblic) sau eroic, pentru soliști, cor și orchestră, **fără punere în scenă**. Are adesea un **narator** (Evanghelistul, Testo-ul), care povestește acțiunea în recitative. Numele vine de la _oratorium_, sala de rugăciune a congregației fondate la Roma de Filippo Neri (secolul al XVI-lea), unde se cântau lucrări religioase dramatizate.
+
+Etapele oratoriului:
+
+- **Giacomo Carissimi**, oratoriul latin (_Jephte_);
+- **Händel** creează **oratoriul englez**, cu un rol monumental al corului: _Mesia_ (1741), _Iuda Macabeul_, _Israel în Egipt_;
+- **Haydn**: _Creațiunea_ și _Anotimpurile_;
+- **Mendelssohn**: _Paulus_ și _Elias_;
+- **Berlioz**: _Copilăria lui Hristos_;
+- secolul XX: **Honegger** (_Regele David_, _Ioana d'Arc pe rug_), Stravinsky (_Oedipus Rex_, operă-oratoriu), Britten;
+- în muzica românească: **Paul Constantinescu**, oratoriile bizantine **_Patimile și Învierea Domnului_** (1946) și **_Nașterea Domnului_** (1947), care îmbină melodia psaltică bizantină cu armonia și orchestrația modernă; Sigismund Toduță, _Miorița_; Anatol Vieru, _Miorița_.
+
+### Cantata
+
+**Cantata** (de la _cantare_, „a cânta cu vocea”) este o lucrare mai mică decât oratoriul, religioasă sau laică, alcătuită dintr-o succesiune de **recitative, arii, ariosouri, duete și coruri**. Există mai multe tipuri:
+
+- **cantata de cameră italiană** (Alessandro Scarlatti, Händel), pentru voce și continuo;
+- **cantata religioasă germană**, culminând cu **Bach**: s-au păstrat peste 200 de cantate, scrise pentru fiecare duminică și sărbătoare a anului bisericesc, încheiate de obicei cu un coral;
+- **cantata laică** a lui Bach (_Cantata cafelei_);
+- secolul XX: **Carl Orff**, _Carmina Burana_ (cantată scenică), Prokofiev, _Alexandr Nevski_.
+
+### Pasiunea
+
+**Pasiunea** este povestirea **patimilor lui Iisus**, după textul unuia dintre Evangheliști, cu Evanghelistul ca narator, cu personaje (Iisus, Petru, Pilat), coruri (mulțimea, _turba_) și coraluri. Capodoperele genului sunt pasiunile lui **Bach**: _Pasiunea după Ioan_ (1724) și _Pasiunea după Matei_ (1727). Pasiunea a fost reluată în secolul XX de **Penderecki**: _Pasiunea după Luca_ (1966).
+
+### Alte genuri vocal-simfonice
+
+- lucrările pe texte liturgice specifice: **Magnificat** (Bach), **Te Deum** (Berlioz, Bruckner), **Stabat Mater** (Pergolesi, Rossini, Dvořák, Poulenc);
+- **simfonia cu cor** (Beethoven, Simfonia a IX-a; Mahler; Enescu, Simfonia a III-a, cu cor în final);
+- **liedul cu orchestră** și ciclul de lieduri cu orchestră (Mahler, _Cântec despre pământ_);
+- **poemul vocal-simfonic** și **balada vocal-simfonică**.
+
+## Opera și genurile dramatice
+
+### Opera: definiție și elemente
+
+**Opera** (în italiană, „lucrare, operă”) este o lucrare dramatică pusă în scenă, în care textul, numit **libret**, este cântat integral sau în cea mai mare parte, cu acompaniament orchestral. Este un **spectacol total**, care îmbină muzica, poezia, teatrul, dansul, scenografia și costumele.
+
+Elementele operei sunt:
+
+- **uvertura** (sau preludiul);
+- **recitativul**, prin care avansează acțiunea;
+- **aria**, în care personajul își exprimă sentimentele;
+- **ansamblurile** (duete, terțete, cvartete, finaluri de act), în care mai multe personaje cântă simultan, fiecare cu sentimentele sale;
+- **corurile**;
+- **baletul** (în opera franceză);
+- **interludiile orchestrale**.
+
+Lucrarea se împarte în **acte** și **scene** (sau tablouri). În opera „cu numere”, aria, duetul și corul sunt piese separate. În drama muzicală, discursul este continuu.
+
+### Tipuri de operă (privire istorică)
+
+#### Nașterea operei
+
+Opera s-a născut în Italia, în jurul anului 1600. Membrii **Cameratei florentine** (un cerc de umaniști și muzicieni) voiau să reînvie tragedia greacă și au creat **monodia acompaniată** (stile rappresentativo). Primele opere sunt _Dafne_ (1598) și _Euridice_ (1600) de **Jacopo Peri**. Prima capodoperă este **_Orfeo_** (1607) de **Claudio Monteverdi**, la Mantova.
+
+#### Opera barocă
+
+- la **Veneția** se deschide în 1637 primul teatru public de operă (San Cassiano). Opera devine spectacol pentru public plătitor (Monteverdi, _Încoronarea Poppeei_; Cavalli);
+- în Franța, **tragedia lirică** (Lully, Rameau), cu balet, coruri, recitativ adaptat limbii franceze și uvertura franceză;
+- **opera seria** (Alessandro Scarlatti, **Händel**, pe librete de Metastasio): subiecte mitologice sau istorice, alternanță strictă de recitative și arii da capo, virtuozitatea cântăreților (inclusiv castrați).
+
+#### Opera în secolul al XVIII-lea
+
+- **opera buffa**, opera comică italiană, cu subiecte din viața cotidiană, personaje populare și ansambluri vii. A pornit de la intermezzo-urile comice, de exemplu **Pergolesi**, _La serva padrona_ (1733), care a declanșat la Paris „Cearta bufonilor” (1752);
+- **reforma lui Gluck** (_Orfeo ed Euridice_, 1762; prefața la _Alceste_, 1767): muzica trebuie să servească drama, iar virtuozitatea gratuită este eliminată;
+- **Mozart** sintetizează genurile: opera buffa (_Nunta lui Figaro_, _Don Giovanni_, _Così fan tutte_), opera seria (_Idomeneo_) și **Singspiel**-ul german, cu dialoguri vorbite (_Răpirea din serai_, _Flautul fermecat_);
+- **opéra-comique**-ul francez, tot cu dialoguri vorbite.
+
+#### Opera romantică
+
+- **bel canto**-ul italian (Rossini, Bellini, Donizetti): frumusețea și agilitatea vocii, melodii ample, coloratură;
+- **grand opéra**-ul francez (**Meyerbeer**): spectacol monumental în cinci acte, cu subiecte istorice, coruri mari, balet și decoruri fastuoase;
+- **opera romantică germană** (Weber, _Freischütz_): subiecte fantastice și populare, natura, legenda;
+- **Verdi**: drama umană și conflictul pasiunilor (_Rigoletto_, _Traviata_, _Aida_, _Otello_).
+
+#### Drama muzicală wagneriană
+
+**Richard Wagner** concepe opera ca **operă de artă totală** (_Gesamtkunstwerk_). Trăsăturile dramei muzicale sunt:
+
+- **leitmotivul**: un motiv asociat unui personaj, unui obiect sau unei idei, care revine și se transformă;
+- **melodia infinită**: discurs continuu, fără numere separate;
+- orchestra are rolul principal, ca un comentator al dramei;
+- libretul este scris de compozitor însuși;
+- subiectele sunt mitologice;
+- spectacolele se desfășoară la teatrul de la **Bayreuth**, construit special pentru operele lui.
+
+Lucrări: tetralogia _Inelul Nibelungului_, _Tristan și Isolda_, _Parsifal_.
+
+#### Opera națională, verismul și secolul XX
+
+- **opera națională**: Glinka (_Ivan Susanin_), Musorgski (_Boris Godunov_), Smetana (_Mireasa vândută_). În muzica românească: Eduard Caudella, _Petru Rareș_ (1900); Sabin Drăgoi, _Năpasta_ (1928); Paul Constantinescu, _O noapte furtunoasă_ (1935), operă comică după Caragiale; **George Enescu**, _Oedip_ (premiera la Paris, 1936), capodopera operei românești;
+- **verismul** (Mascagni, _Cavalleria rusticana_; Leoncavallo, _Paiațe_; Puccini), cu subiecte realiste, violente, din viața oamenilor simpli;
+- **opera secolului XX**: impresionistă (Debussy, _Pelléas și Mélisande_), expresionistă (Berg, _Wozzeck_), neoclasică (Stravinsky, _The Rake's Progress_), opera de cameră (Britten), opera experimentală și **teatrul instrumental**. În România: Anatol Vieru, _Iona_; Pascal Bentoiu, _Hamlet_; Sigismund Toduță, _Meșterul Manole_; Aurel Stroe, trilogia _Orestia_.
+
+### Genuri înrudite cu opera
+
+- **Opereta**: lucrare de scenă ușoară, cu dialoguri vorbite, numere cântate și dansuri, subiect comic și sentimental (Offenbach, Johann Strauss-fiul, _Liliacul_; Lehár, _Văduva veselă_). În muzica românească: Ciprian Porumbescu, _Crai nou_; Eduard Caudella; Gherase Dendrino, _Lăsați-mă să cânt_.
+- **Musicalul**: genul american de teatru muzical (Gershwin, Bernstein, _West Side Story_).
+- **Baletul** (genul coregrafic): spectacol în care acțiunea este exprimată prin dans, pe muzică orchestrală. Exemple: Ceaikovski (_Lacul lebedelor_, _Frumoasa din pădurea adormită_, _Spărgătorul de nuci_); Stravinsky (_Pasărea de foc_, 1910; _Petrușka_, 1911; _Ritualul primăverii_, 1913); Prokofiev (_Romeo și Julieta_); Ravel (_Daphnis și Chloé_). În muzica românească: **Mihail Jora** (_La piață_), Paul Constantinescu.
+- **Muzica de scenă**: muzica scrisă pentru o piesă de teatru (Beethoven, _Egmont_; Mendelssohn, _Visul unei nopți de vară_; Grieg, _Peer Gynt_).
+- **Muzica de film**.
+
+## Genurile în creația contemporană românească și universală
+
+Programa cere analiza genurilor în **creația contemporană**. Câteva tendințe:
+
+- **Genurile tradiționale se păstrează**, dar își schimbă conținutul și limbajul.
+- Simfonia: Șostakovici, Lutosławski; în România, Berger, Niculescu, Bentoiu.
+- Cvartetul: Bartók, Șostakovici, Ligeti; în România, Vieru, Berger.
+- Concertul: Ligeti, Penderecki; în România, Vieru, Țăranu, Marbe.
+- **Apar genuri noi sau hibride**: **teatrul instrumental**, în care gesturile interpreților devin parte a lucrării (Kagel; Marbe); **muzica electroacustică** și lucrările pentru instrumente și bandă magnetică; lucrările pentru **ansambluri de muzică nouă** cu componență neobișnuită; **lucrările-ritual** (Marbe, _Ritual pentru setea pământului_; Olah); **sequenze** pentru instrumente solo (Berio, inclusiv _Sequenza XIV_ pentru violoncel).
+- **Opera continuă** (Britten, Ligeti, Penderecki; în România, Enescu, Vieru — _Iona_, Bentoiu — _Hamlet_, Toduță — _Meșterul Manole_), adesea ca **operă de cameră**.
+- **Genurile vocal-simfonice** rămân importante, cu teme spirituale sau istorice (Penderecki, Britten; în România, Niculescu, Olah, Paul Constantinescu, Toduță).
+- **Granițele dintre genuri devin flexibile**: lucrări pentru „voce, instrumente și bandă”, colaje, lucrări site-specific, crossover. Titlul unei lucrări nu mai indică neapărat genul (Niculescu, _Hétéromorphie_; Vieru, _Clepsidra_).
+
+## Reprezentanți și contribuțiile lor
+
+În această lecție, reprezentanții sunt compozitorii care au definit sau transformat câte un gen.
+
+### Franz Schubert (1797–1828) — liedul
+
+1. Creează liedul romantic, cu pianul ca partener egal.
+2. Folosește toate tipurile de lied: strofic, strofic variat, compus continuu.
+3. Scrie primele mari cicluri de lieduri.
+4. Pune pe muzică poezia lui Goethe, Schiller, Müller, Heine.
+5. Este modelul liedului pentru Schumann, Brahms, Wolf, Mahler.
+
+### Joseph Haydn (1732–1809) — simfonia și cvartetul
+
+1. Fixează genul simfoniei în patru mișcări.
+2. Fixează genul cvartetului de coarde.
+3. Scrie 104 simfonii și 68 de cvartete.
+4. Scrie oratoriile _Creațiunea_ și _Anotimpurile_.
+5. Este numit „părintele simfoniei”.
+
+### Antonio Vivaldi (1678–1741) și Wolfgang Amadeus Mozart (1756–1791) — concertul
+
+1. Vivaldi fixează concertul solistic în trei mișcări.
+2. Vivaldi folosește principiul ritornelului.
+3. Mozart creează concertul clasic pentru pian, cu dialog real între solist și orchestră.
+4. Mozart fixează dubla expoziție și locul cadenței.
+5. Amândoi lărgesc genul la numeroase instrumente soliste.
+
+### Georg Friedrich Händel (1685–1759) — oratoriul
+
+1. Creează oratoriul englez.
+2. Dă corului un rol monumental.
+3. Scrie _Mesia_, cel mai cunoscut oratoriu.
+4. Folosește subiecte biblice cu caracter dramatic.
+5. Influențează genul oratoriului până în secolul XX.
+
+### Claudio Monteverdi (1567–1643) și Richard Wagner (1813–1883) — opera
+
+1. Monteverdi scrie prima capodoperă a operei, _Orfeo_.
+2. Monteverdi scrie pentru primele teatre publice de operă.
+3. Wagner transformă opera în dramă muzicală.
+4. Wagner folosește leitmotivul și melodia infinită.
+5. Wagner construiește un teatru special pentru operele sale.
+
+### Franz Liszt (1811–1886) — poemul simfonic
+
+1. Creează genul poemului simfonic.
+2. Scrie 13 poeme simfonice.
+3. Folosește transformarea tematică.
+4. Leagă muzica de literatură și pictură.
+5. Influențează pe Smetana, R. Strauss, Sibelius, Enescu.
+
+### Compozitori români care au definit genuri în muzica românească
+
+1. **Mihail Jora** definește liedul și baletul românesc modern.
+2. **Paul Constantinescu** creează oratoriul bizantin și opera comică românească.
+3. **George Enescu** creează rapsodia orchestrală românească și ridică opera românească la nivel universal (_Oedip_).
+4. **Gavriil Musicescu** și **Dumitru Georgescu Kiriac** definesc muzica corală românească.
+5. **Miriam Marbe** și **Ștefan Niculescu** introduc genuri noi (ritualul, teatrul instrumental, lucrări heterofonice).
+
+> **De reținut**
+>
+> - Forma = arhitectura; genul = categoria (mijloace, funcție, conținut).
+> - Genuri vocale: cântec, lied (strofic, strofic variat, compus continuu; cicluri), romanță, arie, vocaliză.
+> - Genuri corale: motet, missa a cappella, madrigal, coral, piesa corală, prelucrarea folclorică.
+> - Genuri instrumentale: sonata, suita, piesa de caracter, studiul; muzica de cameră (trio, cvartet, cvintet); simfonia, concertul, uvertura, poemul simfonic, rapsodia.
+> - Genuri vocal-instrumentale: missa, requiemul, oratoriul, cantata, pasiunea.
+> - Opera și genurile înrudite: operă seria, buffa, grand opéra, dramă muzicală, verism; operetă, musical, balet.
+> - Contemporan: genuri tradiționale cu limbaj nou și genuri noi (teatru instrumental, electroacustică, ritual).

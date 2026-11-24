@@ -1,0 +1,203 @@
+## Ce înseamnă Renașterea în muzică
+
+Termenul de Renaștere (în italiană _Rinascimento_, în franceză _Renaissance_) desemnează perioada cuprinsă aproximativ între 1430 și 1600, în care cultura europeană se întoarce spre modelele Antichității greco-latine și pune omul în centrul preocupărilor sale. În artele plastice și în literatură această întoarcere este vizibilă direct, prin statui, temple și texte antice redescoperite. În muzică situația este diferită: muzica Antichității nu se păstrase decât în câteva fragmente, așa că „renașterea” muzicală nu a însemnat imitarea unor modele sonore antice, ci adoptarea idealurilor umaniste: claritate, proporție, echilibru, legătura strânsă dintre cuvânt și sunet și dorința ca muzica să miște sufletul ascultătorului.
+
+Limitele perioadei sunt convenționale. Ca început se ia de obicei generația lui Guillaume Dufay (în jurul anului 1430), iar ca sfârșit anul 1600, când apar primele opere și monodia acompaniată, semnele noului stil baroc. Între aceste două repere, muzica vocală polifonică ajunge la o perfecțiune care a rămas până astăzi model de scriitură.
+
+## Contextul istoric
+
+Renașterea se desfășoară într-o Europă care se schimbă profund. Orașele-stat italiene (Florența, Veneția, Milano, Ferrara, Mantova), curțile ducilor de Burgundia, curtea papală de la Roma și marile catedrale din nordul Franței și din Flandra devin centre de patronaj artistic. Muzicienii circulă între aceste centre: un compozitor format în Flandra putea lucra la Roma, la Milano sau la Ferrara, ceea ce explică unitatea stilistică a epocii.
+
+Câteva evenimente au influențat direct muzica:
+
+- **Inventarea tiparului** cu caractere mobile (Gutenberg, mijlocul secolului al XV-lea) și aplicarea lui la muzică de către **Ottaviano Petrucci**, care publică la Veneția, în 1501, culegerea _Harmonice Musices Odhecaton A_. Muzica circulă de acum în mii de exemplare identice, nu doar în manuscrise copiate de mână.
+- **Reforma protestantă** (Martin Luther, 1517) aduce cântarea comunității în limba poporului, prin coralul protestant. Luther, el însuși muzician, a scris texte și melodii de coral, cel mai cunoscut fiind _Ein feste Burg ist unser Gott_. Jean Calvin, la Geneva, permite în biserică doar cântarea psalmilor pe melodii simple (Psaltirea de la Geneva).
+- **Contrareforma** și **Conciliul de la Trento** (1545–1563) discută și muzica bisericească: se cere ca textul liturgic să fie inteligibil și ca muzica să nu fie încărcată de elemente profane.
+- **Dezvoltarea muzicii profane** la curțile nobiliare, unde se cântă pentru plăcere, în cerc restrâns, madrigale, chansonuri și piese instrumentale.
+
+## Estetica înnoirii limbajului
+
+Ce aduce nou muzica Renașterii față de Evul Mediu?
+
+**Sonoritatea consonantă.** Influența compozitorilor englezi, în special a lui **John Dunstable**, aduce pe continent preferința pentru terțe și sexte, intervale considerate până atunci imperfecte. Teoreticienii vremii au numit această sonoritate plină și dulce _contenance angloise_ („maniera engleză”). Acordul de trei sunete devine baza armoniei, chiar dacă gândirea este încă modală, nu tonală.
+
+**Polifonia imitativă.** Vocile (de obicei patru: superius sau cantus, altus, tenor, bassus; mai târziu cinci sau șase) devin egale ca importanță. Procedeul principal este **imitația**: un motiv expus de o voce este reluat pe rând de celelalte, la intervale diferite. Textul este împărțit în fraze, iar fiecare frază primește propriul motiv, tratat imitativ; rezultă o succesiune de „puncte de imitație”, care dă formei unitate și varietate.
+
+**Relația text–muzică.** Compozitorul renascentist caută ca muzica să reflecte sensul și accentele cuvintelor. În muzica profană, mai ales în madrigal, aceasta duce la **pictura sonoră a cuvintelor**: o linie urcă pe cuvântul „cer”, coboară pe „moarte”, se întrerupe pe „suspin”.
+
+**Sistemul modal.** Muzica se bazează pe cele opt moduri bisericești. Teoreticianul elvețian **Heinrich Glarean**, în tratatul _Dodecachordon_ (1547), adaugă modurile ionian și eolian, care corespund viitoarelor game majoră și minoră. **Gioseffo Zarlino**, în _Le istitutioni harmoniche_ (1558), descrie acordul major și cel minor și formulează regulile contrapunctului, devenite norme pentru secole.
+
+**Muzica a cappella.** Idealul sonor al Renașterii este corul de voci fără acompaniament. Instrumentele dublau adesea vocile în practică, dar scriitura era gândită vocal.
+
+## Cronologia perioadei
+
+Istoria muzicii renascentiste se împarte de obicei pe generații de compozitori:
+
+1. **Generația lui Dufay și Binchois** (aprox. 1430–1460), legată de curtea Burgundiei. Se formează noul stil consonant și ciclul missei.
+2. **Generația lui Ockeghem și Busnois** (aprox. 1460–1490). Linii melodice lungi, continue, scriitură densă, interes pentru canon.
+3. **Generația lui Josquin des Prez, Obrecht și Isaac** (aprox. 1490–1520). Imitația devine procedeul principal; echilibru clasic între voci și o relație atentă cu textul.
+4. **Generația lui Gombert, Willaert și Clemens non Papa** (aprox. 1520–1550). Imitație continuă, densă; la Veneția apar corurile despărțite (_cori spezzati_).
+5. **Generația lui Palestrina, Lasso, Victoria și Byrd** (aprox. 1550–1600). Apogeul și sinteza polifoniei vocale; în paralel, madrigalul italian ajunge la cea mai mare îndrăzneală expresivă.
+
+Compozitorii primelor generații proveneau mai ales din nordul Franței și din Flandra, de aceea se vorbește despre **școala franco-flamandă** (sau neerlandeză). Ea a dominat muzica europeană până pe la 1550, după care se afirmă școlile italiene (romană, venețiană), spaniolă, engleză și germană.
+
+## Genurile religioase
+
+### Missa
+
+Missa este genul cel mai important al Renașterii, cel prin care un compozitor își dovedea măiestria. Compozitorii puneau pe muzică **ordinariul** liturghiei catolice, adică acele texte care rămân neschimbate în fiecare zi:
+
+1. **Kyrie** (rugăciune pentru îndurare, în trei secțiuni: Kyrie – Christe – Kyrie),
+2. **Gloria** (imn de slavă),
+3. **Credo** (crezul, textul cel mai lung),
+4. **Sanctus** (cu **Benedictus**),
+5. **Agnus Dei**.
+
+Părțile erau unificate printr-un material muzical comun. După procedeul de unificare se disting mai multe tipuri:
+
+- **Missa pe cantus firmus**: o melodie preexistentă (un cânt gregorian sau un cântec profan) este pusă în valori lungi în tenor și stă la baza tuturor părților. Melodia profană _L'homme armé_ („Omul înarmat”) a stat la baza a peste patruzeci de misse, scrise de Dufay, Ockeghem, Josquin și Palestrina, printre alții.
+- **Missa-parafrază**: melodia preexistentă este ornamentată și trece prin toate vocile, nu stă doar în tenor (de exemplu _Missa Pange lingua_ de Josquin).
+- **Missa-parodie**: compozitorul preia întreaga structură polifonică a unui motet sau a unui chanson (nu doar o melodie) și o reelaborează. Este tipul cel mai frecvent în secolul al XVI-lea.
+- **Missa liberă**, fără model preexistent, cum este _Missa Papae Marcelli_ a lui Palestrina.
+
+Tot în această perioadă apar primele **Requiemuri** polifonice (missa pentru morți), cel mai vechi păstrat fiind al lui Ockeghem.
+
+### Motetul
+
+În Renaștere, motetul este o compoziție polifonică pe un **text religios latin**, altul decât cel al ordinariului (psalmi, texte biblice, imnuri marianice). Fiind mai liber decât missa, motetul permitea o legătură mai strânsă cu sensul textului și a devenit terenul experimentelor expresive. Un exemplu emblematic este _Ave Maria… virgo serena_ de Josquin, construit în întregime pe imitație. Motetele lui Lasso, Palestrina și Victoria reprezintă culmea genului. În Anglia, motetul pe text englez se numește _anthem_; un caz extrem de virtuozitate polifonică este _Spem in alium_ de Thomas Tallis, pentru patruzeci de voci reale.
+
+### Coralul protestant
+
+Coralul este cântarea comunității în biserica luterană: o melodie simplă, silabică, în limba germană, cântată de toți credincioșii. Coralele au fost apoi armonizate la patru voci, cu melodia în vocea superioară. Ele vor deveni baza cantatelor și pasiunilor lui Bach, două secole mai târziu.
+
+## Genurile profane
+
+### Madrigalul italian
+
+Madrigalul secolului al XVI-lea (fără legătură directă cu madrigalul trecentist din secolul al XIV-lea) apare în jurul anului 1530 la Florența și Roma. Este o compoziție vocală polifonică pe un **text poetic italian de calitate** (Petrarca, mai târziu Tasso și Guarini), destinată cântării în cerc restrâns, de amatori educați și muzicieni de curte.
+
+Caracteristici:
+
+- forma urmează textul, fără refren și fără repetări strofice (formă „continuă”);
+- alternarea scriiturii imitative cu cea acordică (omoritmică);
+- **madrigalismele**, adică pictura sonoră a cuvintelor;
+- îndrăzneli cromatice și disonanțe folosite expresiv, mai ales la sfârșitul secolului.
+
+Evoluția genului poate fi urmărită în trei etape:
+
+1. **Madrigalul timpuriu**: Philippe Verdelot și Jacques Arcadelt, a cărui piesă _Il bianco e dolce cigno_ (1539) a fost una dintre cele mai cunoscute ale secolului; scriitură simplă, adesea acordică.
+2. **Madrigalul matur**: Adrian Willaert și mai ales Cipriano de Rore, care adâncește expresivitatea și folosește cromatismul.
+3. **Madrigalul târziu**: Luca Marenzio (rafinament al picturii sonore), Carlo Gesualdo, prinț de Venosa (cromatism extrem, disonanțe neașteptate) și **Claudio Monteverdi**. Ultimele cărți de madrigale ale lui Monteverdi introduc basul continuu. În disputa cu teoreticianul Giovanni Maria Artusi, Monteverdi formulează ideea de _seconda pratica_: în noul stil, textul devine „stăpânul armoniei”, iar regulile vechiului contrapunct pot fi încălcate pentru expresie.
+
+Madrigalul a trecut și în Anglia, după culegerea _Musica transalpina_ (1588), unde l-au cultivat Thomas Morley, Thomas Weelkes și John Wilbye.
+
+### Chansonul francez
+
+Chansonul (cântecul polifonic francez) are în secolul al XVI-lea un stil propriu, numit **chanson parizian**: scriitură mai ales acordică, ritmuri vii, silabice, texte despre dragoste, natură sau viața cotidiană. Editorul **Pierre Attaingnant** publică la Paris, din 1528, numeroase culegeri de chansonuri. Compozitorii reprezentativi sunt **Claudin de Sermisy** și **Clément Janequin**. Janequin este cunoscut pentru chansonurile descriptive: _La guerre_ (sau _La bataille de Marignan_) imită zgomotul bătăliei prin onomatopee, iar _Le chant des oiseaux_ imită cântecul păsărilor.
+
+### Liedul polifonic german
+
+În spațiul german se dezvoltă **liedul polifonic**, de obicei pe melodii populare puse în tenor (_Tenorlied_), înconjurate de celelalte voci. Reprezentanți sunt **Heinrich Isaac**, autorul cunoscutului _Innsbruck, ich muss dich lassen_, și **Ludwig Senfl**. Mai târziu, Orlando di Lasso scrie și lieduri germane, alături de madrigale, chansonuri și motete.
+
+### Alte genuri profane
+
+În Italia mai circulă **frottola** (cântec strofic simplu, cu melodia în vocea superioară, popular la curtea de la Mantova la începutul secolului) și **villanella** (cântec ușor, de inspirație populară). În Spania, **villancico** are o funcție asemănătoare.
+
+## Reprezentanții principali
+
+**Guillaume Dufay** (aprox. 1397–1474) lucrează la Cambrai, în Italia și la curtea de Savoia. Scrie misse ciclice pe cantus firmus (_Missa Se la face ay pale_, _Missa L'homme armé_), motete solemne (motetul _Nuper rosarum flores_, compus pentru sfințirea domului din Florența în 1436) și chansonuri.
+
+**Johannes Ockeghem** (aprox. 1410–1497) este compozitor al curții regilor Franței. Stilul lui se distinge prin linii lungi, fără cezuri, prin registrul grav și prin virtuozitatea contrapunctică (_Missa prolationum_, construită în întregime pe canoane). A scris cel mai vechi Requiem polifonic păstrat.
+
+**Josquin des Prez** (aprox. 1450–1521) este considerat cel mai mare compozitor al generației sale; contemporanii îl comparau cu Michelangelo. Lucrează la Milano, Roma, Ferrara și în nordul Franței. Îmbină perfecțiunea tehnică cu expresia textului. Lucrări: motetul _Ave Maria… virgo serena_, _Missa Pange lingua_, _Missa L'homme armé super voces musicales_, lamentația _Nymphes des bois_ la moartea lui Ockeghem. Petrucci îi dedică în 1502 prima culegere tipărită închinată unui singur compozitor.
+
+**Adrian Willaert** (aprox. 1490–1562), flamand stabilit la Veneția ca maestru de capelă la San Marco, folosește **corurile despărțite** (_cori spezzati_), așezate în tribune opuse ale bazilicii, care își răspund. Tradiția este continuată de **Andrea și Giovanni Gabrieli**. Giovanni Gabrieli publică în 1597 _Sonata pian'e forte_, una dintre primele lucrări în care sunt notate indicații de nuanță.
+
+**Giovanni Pierluigi da Palestrina** (aprox. 1525–1594) lucrează la Roma, la bazilicile San Pietro, Santa Maria Maggiore și San Giovanni in Laterano. A scris peste o sută de misse și sute de motete. Stilul său, numit mai târziu „stil palestrinian”, este modelul polifoniei religioase echilibrate: linii melodice cantabile, mișcare predominant treptată, disonanțe pregătite și rezolvate cu grijă, text inteligibil. Tradiția leagă _Missa Papae Marcelli_ de discuțiile de la Conciliul din Trento, ca dovadă că polifonia poate păstra claritatea textului; povestea este în parte legendă, dar arată locul pe care l-a avut Palestrina în conștiința posterității. Stilul lui a devenit baza studiului contrapunctului (tratatul _Gradus ad Parnassum_ al lui Johann Joseph Fux, 1725).
+
+**Orlando di Lasso** (1532–1594), născut la Mons, lucrează cea mai mare parte a vieții la curtea din München. Cu peste două mii de lucrări, este cel mai prolific și cel mai versatil compozitor al epocii, scriind în toate genurile și limbile: misse, motete (ciclul _Lagrime di San Pietro_, _Prophetiae Sibyllarum_), madrigale, chansonuri, lieduri. Stilul său este mai dramatic și mai expresiv decât al lui Palestrina.
+
+**Tomás Luis de Victoria** (1548–1611), spaniol, autor de muzică exclusiv religioasă, cu o expresivitate intensă (_Officium defunctorum_, 1605). În Anglia, **Thomas Tallis** și **William Byrd** creează atât muzică pentru ritul anglican, cât și pentru cel catolic, iar Byrd este și un important autor de muzică pentru virginal.
+
+## Muzica instrumentală
+
+Deși idealul epocii este vocal, muzica instrumentală capătă treptat autonomie. Instrumentele se construiesc în **familii** (consort), cu exemplare de mărimi diferite, de la sopran la bas: familia violelor, a flautelor drepte, a cromornelor. Genurile instrumentale sunt:
+
+- **transcripțiile** de piese vocale pentru lăută sau instrumente cu claviatură;
+- **ricercarul** (cu scriitură imitativă, strămoș al fugii) și **canzona** (de origine în chansonul francez, cu ritm viu);
+- **dansurile**, grupate adesea în perechi: un dans lent, binar (pavana, passamezzo), urmat de unul vioi, ternar (galliarda, saltarello). Perechea de dansuri anunță suita barocă;
+- **variațiunile** pe basuri sau melodii cunoscute (în Spania, _diferencias_).
+
+Pentru instrumentiștii de coarde, Renașterea este momentul de naștere al instrumentelor moderne. **Violele da gamba** sunt instrumentele cu coarde nobile ale epocii, iar tratatul lui Diego Ortiz (_Trattado de glosas_, Roma, 1553) arată arta ornamentării pe viola de gambă. În paralel, în nordul Italiei apare familia **viorii**: vioara, viola și violoncelul (inițial numit bas de vioară). Primele instrumente păstrate ale acestei familii provin din atelierul lui **Andrea Amati** de la Cremona, de la mijlocul secolului al XVI-lea.
+
+## Reprezentanți și contribuțiile lor
+
+### Guillaume Dufay (aprox. 1397–1474)
+
+1. Asimilează sonoritatea consonantă engleză (_contenance angloise_) și o răspândește pe continent.
+2. Fixează **missa ciclică**, cu toate părțile ordinariului unificate prin același cantus firmus.
+3. Folosește pentru prima dată o melodie profană (_L'homme armé_, _Se la face ay pale_) ca bază a unei misse.
+4. Scrie motete solemne de ceremonie, ca _Nuper rosarum flores_ (1436), pentru domul din Florența.
+5. Cultivă chansonul în formele fixe (rondeau, ballade) cu o melodică nouă, cantabilă.
+6. Unește tradițiile franceză, italiană și engleză, fiind primul mare compozitor al școlii franco-flamande.
+
+### Johannes Ockeghem (aprox. 1410–1497)
+
+1. Creează linii melodice lungi, continue, fără cezuri, care dau polifoniei o curgere neîntreruptă.
+2. Extinde registrul grav al corului, cu o voce de bas independentă.
+3. Duce **canonul** la virtuozitate (_Missa prolationum_, construită din canoane mensurale).
+4. Scrie cel mai vechi **Requiem polifonic** păstrat.
+5. A fost profesorul sau modelul generației lui Josquin, care i-a dedicat lamentația _Nymphes des bois_.
+
+### Josquin des Prez (aprox. 1450–1521)
+
+1. Impune **imitația** ca procedeu central al polifoniei, cu voci egale ca importanță.
+2. Creează o relație nouă între text și muzică: fiecare frază a textului primește motivul ei.
+3. Dezvoltă **missa-parafrază** (_Missa Pange lingua_) și duce missa pe cantus firmus la perfecțiune.
+4. Scrie motete devenite modele (_Ave Maria… virgo serena_).
+5. Este primul compozitor căruia i se tipărește o culegere proprie (Petrucci, 1502).
+6. Echilibrul dintre rigoarea tehnică și expresie îl face modelul compozitorilor din secolul al XVI-lea.
+
+### Adrian Willaert (aprox. 1490–1562) și Giovanni Gabrieli (aprox. 1555–1612)
+
+1. Willaert, maestru de capelă la San Marco, fondează **școala venețiană**.
+2. Introduce **corurile despărțite** (_cori spezzati_), care își răspund din tribune opuse.
+3. Willaert este profesorul lui Zarlino, care îi codifică stilul în teorie.
+4. Gabrieli dezvoltă muzica policorală cu instrumente și voci și efectele de spațializare.
+5. Gabrieli publică _Sonata pian'e forte_ (1597), cu indicații de nuanță notate.
+6. Stilul venețian al contrastelor sonore pregătește stile concertato baroc.
+
+### Giovanni Pierluigi da Palestrina (aprox. 1525–1594)
+
+1. Scrie peste o sută de misse și sute de motete pentru bazilicile din Roma.
+2. Creează **stilul palestrinian**: linii cantabile, mișcare treptată, disonanțe pregătite și rezolvate.
+3. Asigură inteligibilitatea textului liturgic, cerută de Contrareformă (_Missa Papae Marcelli_).
+4. Folosește intens tehnica missei-parodie.
+5. Devine modelul polifoniei religioase catolice pentru secole.
+6. Stilul său stă la baza predării contrapunctului (_Gradus ad Parnassum_ de Fux, 1725).
+
+### Orlando di Lasso (1532–1594)
+
+1. Este cel mai prolific compozitor al epocii: peste două mii de lucrări.
+2. Scrie în toate genurile și limbile: misse, motete, madrigale, chansonuri, lieduri.
+3. Aduce o expresivitate dramatică și o pictură sonoră intensă în muzica religioasă.
+4. Experimentează cromatismul (_Prophetiae Sibyllarum_).
+5. Conduce capela curții de la München, un centru muzical european.
+6. Sintetizează stilurile franco-flamand, italian, francez și german.
+
+### Claudio Monteverdi (1567–1643), pentru madrigal
+
+1. Duce **madrigalul** la cea mai mare expresivitate, în cele opt (plus unu postum) cărți de madrigale.
+2. Formulează principiul **seconda pratica**: textul este „stăpânul armoniei”.
+3. Folosește disonanțe libere pentru expresie, apărându-le în disputa cu Artusi.
+4. Introduce basul continuu și stilul concertant în madrigal.
+5. Face trecerea de la Renaștere la Baroc, compunând și prima capodoperă a operei (_Orfeo_, 1607).
+
+> **De reținut**
+>
+> - Renașterea muzicală durează aproximativ între 1430 și 1600 și urmează idealurile umaniste: claritate, echilibru, legătura dintre text și sunet.
+> - Limbajul se bazează pe sonoritatea consonantă (terțe și sexte), pe polifonia vocală imitativă a cappella și pe sistemul modal (Glarean, Zarlino).
+> - Genuri religioase: missa (pe cantus firmus, parafrază, parodie), motetul, coralul protestant. Genuri profane: madrigalul italian, chansonul francez, liedul polifonic german.
+> - Reprezentanți: Dufay, Ockeghem, Josquin des Prez (școala franco-flamandă), Willaert și Gabrieli (Veneția), Palestrina (Roma), Lasso, Victoria, Byrd, iar pentru madrigal Arcadelt, Marenzio, Gesualdo și Monteverdi.
+> - 1501: Petrucci tipărește Odhecaton; 1545–1563: Conciliul de la Trento; 1517: Reforma lui Luther.
+> - Familia viorii, din care face parte violoncelul, apare în nordul Italiei, la mijlocul secolului al XVI-lea (Andrea Amati, Cremona).

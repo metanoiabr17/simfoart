@@ -1,0 +1,302 @@
+## Formele polifonice: introducere
+
+### Polifonie și omofonie
+
+**Polifonia** (din grecescul _poly_, „multe”, și _phoné_, „sunet, voce”) este scriitura în care **mai multe voci melodice independente** se desfășoară simultan. Fiecare voce are profilul ei melodic și ritmic, dar împreună formează un întreg coerent. Arta de a combina astfel vocile se numește **contrapunct** (din latinescul _punctus contra punctum_, „notă contra notă”).
+
+Polifonia se opune **omofoniei**, adică scriiturii în care o singură voce are melodia principală, iar celelalte o acompaniază (melodie acompaniată, acorduri). Ascultarea diferă și ea: în omofonie urmărim melodia, iar în polifonie trebuie să urmărim simultan mai multe linii.
+
+Există mai multe tipuri de polifonie:
+
+- **polifonia imitativă**: vocile preiau pe rând același material (canonul, invențiunea, fuga);
+- **polifonia contrastantă** (neimitativă): vocile au melodii diferite, suprapuse (de exemplu un coral cântat lent, peste care alte voci desenează figurații);
+- **heterofonia**: aceeași melodie este cântată simultan în variante ușor diferite, procedeu frecvent în muzica populară și teoretizat de Ștefan Niculescu în muzica românească contemporană.
+
+### Scurt istoric
+
+Polifonia europeană s-a născut în Evul Mediu, din adăugarea unei a doua voci la cântul gregorian (**organum**, secolele IX–XII), și s-a dezvoltat la școala de la Notre-Dame din Paris (Léonin, Pérotin), în **Ars nova** (Machaut) și mai ales în **Renaștere**. Atunci, în motetele și missele lui Josquin des Prez, Palestrina, Orlando di Lasso și Victoria, **imitația** devine principiul de bază: fiecare frază a textului primește un motiv care trece prin toate vocile.
+
+În baroc, polifonia este pusă pe o bază **tonală și armonică** (basul continuu), iar formele ei instrumentale (invențiunea, fuga, canonul, passacaglia, preludiul pe coral) ajung la apogeu în creația lui **Johann Sebastian Bach**. În clasicism domină omofonia, dar polifonia rămâne prezentă în momentele de culminație (fugato-uri, finaluri fugate). În secolul XX, numeroși compozitori revin la ea (neobarocul).
+
+### Imitația și procedeele contrapunctice
+
+Procedeul fundamental al polifoniei este **imitația**: o voce expune un motiv sau o temă, iar o altă voce îl reia, la un alt interval și puțin mai târziu, în timp ce prima voce continuă cu o linie nouă. Imitația poate fi **liberă** (sunt reluate doar începutul sau conturul temei) sau **strictă** (tema e reluată exact). Când imitația strictă continuă pe toată durata unei piese, rezultă **canonul**.
+
+Tema poate fi transformată prin mai multe procedee:
+
+- **transpunerea**: tema e reluată la alt interval (la cvintă, la cvartă, la octavă);
+- **augmentarea**: tema e expusă în valori de durată mai mari (de obicei duble), ceea ce o face mai solemnă;
+- **diminuarea**: tema e expusă în valori mai mici (de obicei înjumătățite), ceea ce o face mai agitată;
+- **inversarea** (răsturnarea): intervalele temei se iau în direcție opusă (o secundă urcătoare devine o secundă coborâtoare);
+- **recurența** (mersul retrograd, „racul”): tema e citită de la ultima notă la prima;
+- **inversarea recurentă**: combinația ultimelor două procedee;
+- **stretto-ul**: intrările temei se suprapun, o voce începând tema înainte ca alta să o fi terminat. Efectul este de intensificare și de „înghesuire”.
+
+Un procedeu tehnic esențial este **contrapunctul dublu** (sau invertibil): două voci scrise astfel încât să poată fi inversate, cea de sus devenind cea de jos, fără greșeli de armonie. El permite ca subiectul și contrasubiectul unei fugi să apară când într-o ordine, când în alta.
+
+### Formele polifonice
+
+Formele polifonice principale sunt **canonul**, **invențiunea** și **fuga**. Lor li se adaugă:
+
+- **ricercarul**, **canzona** și **fantezia**, strămoșii renascentiști și baroci ai fugii;
+- **preludiul pe coral**, în care o melodie de coral protestant este înconjurată de contrapuncte;
+- formele polifonice pe **bas ostinato**, adică passacaglia și ciaccona (tratate în lecția despre variațiune);
+- **fugato**-ul, o secțiune fugată în interiorul unei lucrări omofone.
+
+## Canonul
+
+### Definiție
+
+**Canonul** (din grecescul _kanon_, „regulă”) este forma polifonică bazată pe **imitația strictă și continuă**. O voce, numită _proposta_ sau antecedent (_dux_), expune o melodie. A doua voce, numită _risposta_ sau consecvent (_comes_), o reproduce identic, după un anumit interval de timp. „Regula” arată cum se obține a doua voce din prima, iar în secolele XV–XVI era adesea scrisă ca o ghicitoare.
+
+### Tipuri de canon
+
+- după **intervalul** de imitație: canonul la **unison** sau la octavă (cel mai simplu), la cvintă, la cvartă, la terță, la secundă etc.;
+- după **distanța în timp**: intrarea a doua poate veni după o măsură, după două măsuri, după o jumătate de măsură;
+- după **transformarea** melodiei: canonul **în augmentare** sau **în diminuare**, canonul **invers** (a doua voce imită în oglindă), canonul **recurent** (_cancrizans_, „canonul racului”);
+- după **numărul de voci**: canon la două, trei, patru voci; **canonul dublu** (două canoane simultane);
+- după **încheiere**: **canonul perpetuu** (infinit), care se poate relua la nesfârșit, și **canonul încheiat**, cu o cadență liberă;
+- **canonul cu voce liberă** sau pe un bas: deasupra sau dedesubtul vocilor în canon există o voce care nu participă la imitație.
+
+### Exemple
+
+- canoanele la unison din repertoriul școlar (_Frère Jacques_) și **rota** medievală engleză _Sumer is icumen in_ (secolul al XIII-lea);
+- **Bach, _Variațiunile Goldberg_**: fiecare a treia variațiune este un canon, la intervale crescânde, de la unison (variațiunea a 3-a) până la nonă (variațiunea a 27-a);
+- **Bach, _Ofranda muzicală_**, care conține canoane enigmatice pe tema dată de Frederic cel Mare;
+- **Pachelbel, Canonul în Re major**: canon la unison între trei viori, deasupra unui bas ostinato;
+- **Franck, Sonata pentru vioară și pian**: finalul este construit pe un amplu canon între cele două instrumente (sonata se cântă frecvent și la violoncel);
+- canoanele din lucrările lui Webern, unde canonul devine principiu de construcție serială.
+
+## Invențiunea
+
+### Definiție și origine
+
+**Invențiunea** (din latinescul _inventio_, „descoperire, idee”) este o piesă polifonică scurtă, de obicei pentru instrument cu claviatură. Este construită din prelucrarea imitativă a unei singure idei, un **motiv** „inventat”, de unde și numele. Termenul provine din retorică: _inventio_ era prima etapă a construirii unui discurs, găsirea ideii.
+
+Termenul apare înaintea lui Bach la **Francesco Antonio Bonporti**, care a publicat în 1712 _Invenzioni_ pentru vioară și bas continuu. Bach le cunoștea: patru dintre ele s-au păstrat copiate de mâna lui și au fost multă vreme atribuite chiar lui Bach.
+
+### Invențiunile lui Bach
+
+**Johann Sebastian Bach** a dat genului importanța pe care o are astăzi, prin:
+
+- **15 invențiuni la două voci** (BWV 772–786);
+- **15 sinfonii la trei voci** (BWV 787–801), numite și invențiuni la trei voci.
+
+Au fost scrise în jurul anului 1720 pentru fiul său **Wilhelm Friedemann** (o parte se află în caietul lui de studiu) și apoi pentru elevi, iar versiunea finală poartă data 1723. Tonalitățile urcă progresiv: Do major, do minor, Re major, re minor, Mi bemol major, Mi major, mi minor, Fa major, fa minor, Sol major, sol minor, La major, la minor, Si bemol major, si minor.
+
+În prefața manuscrisului (o „instrucțiune sinceră”), Bach explică scopul lor:
+
+- elevul învață să cânte curat **două voci**, apoi și **trei voci** independente;
+- capătă idei bune și învață să le dezvolte;
+- obține un **stil de cântare cantabil**;
+- deprinde un **gust pentru compoziție**.
+
+### Structura
+
+Invențiunea nu are o schemă fixă. Cele mai multe invențiuni ale lui Bach au însă **trei secțiuni**, delimitate de cadențe în tonalități diferite:
+
+1. **Expunerea**: motivul este prezentat într-o voce și imitat în cealaltă (de obicei la octavă sau la cvintă), în tonalitatea de bază. Apoi muzica modulează spre o tonalitate apropiată (la dominantă în major, la relativa majoră în minor).
+2. **Secțiunea mediană**: motivul e prelucrat prin **secvențe**, **inversări**, schimbarea ordinii vocilor (contrapunct dublu) și modulații în alte tonalități apropiate (relativa, subdominanta).
+3. **Secțiunea finală**: revenirea în tonalitatea de bază, cu reapariția motivului, adesea în forma de la început, și încheierea cu o cadență conclusivă.
+
+Planul tonal amintește de forma bipartită cu repriză sau de o tripartită, dar construcția este polifonică: nu există „melodie și acompaniament”, ci un dialog continuu între voci.
+
+### Exemplu de analiză: Invențiunea nr. 1 în Do major
+
+- Întreaga piesă (22 de măsuri) este construită dintr-un singur **motiv** de șaisprezecimi, cu un mers urcător și un salt, și din **inversarea** lui.
+- Măsurile 1–6: motivul trece dintr-o voce în alta (mâna stângă imită mâna dreaptă la octavă), apoi modulează la **Sol major** (dominanta).
+- Măsurile 7–14: motivul apare în forma inversată și în secvențe, cu modulație spre **la minor** (relativa).
+- Măsurile 15–22: revenirea în **Do major**, cu motivul în ambele forme și cadență finală.
+
+### Rolul pedagogic
+
+Invențiunile și sinfoniile lui Bach sunt și astăzi parte obligatorie a repertoriului pianistic din liceele de muzică. Ele formează:
+
+- independența mâinilor;
+- auzul polifonic (capacitatea de a urmări simultan două sau trei linii);
+- înțelegerea formei și a planului tonal;
+- articulația și frazarea fiecărei voci.
+
+Pentru instrumentiștii de coarde, aceleași principii se regăsesc în **duetele polifonice** (de exemplu duetele pentru două violoncele) și în pasajele polifonice din **suitele și sonatele solo**.
+
+## Fuga
+
+### Definiție
+
+**Fuga** (din latinescul și italianul _fuga_, „fugă”, pentru că vocile par să se „fugărească” una pe alta) este cea mai complexă și mai elaborată formă polifonică. Este construită pe o singură temă principală, numită **subiect**, expusă succesiv în toate vocile și prelucrată pe parcursul piesei prin imitație și procedee contrapunctice. O fugă poate avea două, trei, patru sau mai multe voci, cel mai des trei sau patru.
+
+Fuga este în același timp o **formă** (are o structură generală) și o **tehnică** de scriitură. Din acest motiv, unii teoreticieni o numesc mai degrabă „procedeu” decât formă fixă.
+
+### Originile
+
+Fuga s-a dezvoltat din formele imitative ale Renașterii și ale barocului timpuriu:
+
+- **motetul** imitativ renascentist, în care fiecare frază a textului este tratată imitativ;
+- **ricercarul** (din italianul _ricercare_, „a căuta”), echivalentul instrumental al motetului, cu teme lente, tratate imitativ;
+- **canzona**, mai vioaie, cu ritmuri vii, provenită din chanson-ul francez;
+- **fantezia** și **capriccio**-ul.
+
+Compozitori precum **Frescobaldi**, **Sweelinck**, **Froberger**, **Buxtehude** și **Pachelbel** pregătesc fuga barocă. Aceasta ajunge la perfecțiune în creația lui **Bach**, dar și la **Händel**, ale cărui fugi sunt mai libere, mai monumentale, adesea corale (în oratorii).
+
+### Elementele fugii
+
+**Subiectul** (_dux_, „conducătorul”) este tema principală, expusă la început într-o singură voce, fără acompaniament, în tonalitatea de bază:
+
+- are de obicei o lungime de 1–4 măsuri;
+- are un profil ritmic și melodic clar, ușor de recunoscut când revine în altă voce;
+- se distinge adesea un **„cap”** caracteristic (începutul, ușor de recunoscut) și o **„coadă”** (continuarea, mai neutră, care face legătura).
+
+**Răspunsul** (_comes_, „însoțitorul”) este reluarea subiectului în a doua voce, de obicei la **dominantă** (o cvintă mai sus sau o cvartă mai jos). El poate fi de două feluri:
+
+- **real**, când reproduce exact intervalele subiectului, transpus la dominantă;
+- **tonal**, când unele intervale sunt modificate pentru a păstra legătura cu tonalitatea de bază. Regula cea mai frecventă: dacă subiectul începe sau trece în primele sunete prin **treapta a V-a**, în răspuns aceasta devine **treapta I** (nu treapta a II-a, cum ar rezulta din transpunerea exactă). Și invers: treapta I din subiect devine treapta a V-a în răspuns. De exemplu, un subiect în Do major care începe cu sunetele sol–do va avea un răspuns care începe cu do–sol, nu cu re–sol.
+
+**Contrasubiectul** este linia melodică pe care o cântă prima voce în timp ce a doua expune răspunsul. Dacă revine constant împreună cu subiectul, în aceeași formă, devine al doilea element tematic al fugii. Pentru aceasta trebuie scris în **contrapunct dublu**, ca să poată apărea atât deasupra, cât și dedesubtul subiectului. Un bun contrasubiect contrastează ritmic cu subiectul: unde subiectul are valori lungi, contrasubiectul are valori scurte, și invers.
+
+**Puntea** (codetta) este un scurt fragment de legătură care apare uneori în expoziție între sfârșitul unei intrări și începutul următoarei, pentru a reveni din dominantă la tonica intrării următoare.
+
+**Divertismentul** (episodul, interludiul) este o secțiune fără apariția completă a subiectului. Este construit din motive ale subiectului sau ale contrasubiectului, de obicei prin **secvențe** (repetarea unui model pe alte trepte). Are două roluri: aduce **destindere** între intrările subiectului și **modulează** spre tonalitatea următoarei intrări.
+
+**Stretto-ul** este suprapunerea intrărilor subiectului: o voce începe subiectul înainte ca altă voce să-l fi terminat. Creează intensificare, de obicei spre final. Unele fugi au stretto-uri tot mai strânse pe măsură ce înaintează.
+
+**Pedala** este un sunet ținut lung în bas, de obicei pe dominantă sau pe tonică, deasupra căruia celelalte voci continuă. Apare adesea înainte de final și creează o tensiune puternică.
+
+### Structura fugii
+
+Fuga are trei secțiuni principale.
+
+#### 1. Expoziția
+
+Fiecare voce intră pe rând cu subiectul sau cu răspunsul, în alternanță: subiect (tonică) – răspuns (dominantă) – subiect (tonică) – răspuns (dominantă)... Vocile care au intrat continuă cu contrasubiectul sau cu contrapuncte libere. Expoziția se încheie când toate vocile au intrat.
+
+Ordinea intrărilor variază. De exemplu, într-o fugă la trei voci poate fi alto – sopran – bas sau sopran – alto – bas. Uneori urmează o **contraexpoziție**, o a doua serie de intrări, de obicei în ordine schimbată.
+
+**2. Desfășurarea** (secțiunea mediană, de dezvoltare)
+
+Subiectul apare în **tonalități apropiate**: relativa, dominanta relativei, subdominanta, relativa subdominantei. Intrările alternează cu **divertismente**. Aici apar procedeele de transformare: inversarea, augmentarea, diminuarea, stretto-ul. Subiectul poate fi expus și incomplet. Această secțiune este cea mai instabilă din punct de vedere tonal.
+
+**3. Repriza** (secțiunea finală)
+
+Subiectul revine în **tonalitatea de bază**, adesea în **stretto**, peste o **pedală de dominantă** sau de tonică. Secțiunea se încheie cu o cadență amplă, uneori cu o **codă**. În fugile în minor, încheierea se face adesea pe acordul major al tonicii (**terța picardiană**).
+
+> **Schema fugii**
+>
+> - Expoziție: S (tonică) – R (dominantă) – S – R..., cu contrasubiect și eventuale punți; facultativ, contraexpoziție.
+> - Desfășurare: intrări în tonalități apropiate, alternând cu divertismente modulante; transformări ale subiectului.
+> - Repriză: subiectul în tonalitatea de bază, stretto, pedală, cadență finală, eventual codă.
+
+### Tipuri de fugă
+
+- **Fuga simplă**: un singur subiect.
+- **Fuga dublă** sau **triplă**: două sau trei subiecte. Acestea pot fi expuse fiecare separat, cu propria expoziție, și apoi combinate, sau pot apărea simultan încă de la început.
+- **Fuga cu stretto** (fuga strettă), construită în mare parte pe stretto-uri.
+- **Fuga în contrasens** sau **în oglindă**, cu subiectul inversat.
+- **Fuga pe coral**, construită pe un rând de coral protestant.
+- **Fuga-gigă**, în ritm de dans (multe gigi din suitele lui Bach încep fugat).
+- **Fughetta**: o fugă scurtă, cu o desfășurare restrânsă.
+- **Fugato**-ul: o secțiune fugată în interiorul unei lucrări nepolifone, de exemplu în dezvoltarea unei forme de sonată, într-o variațiune sau în mișcarea lentă a unei simfonii.
+
+### Fuga la Bach
+
+Bach a scris fugi în aproape toate genurile: pentru orgă (cuplurile preludiu și fugă, toccată și fugă), pentru clavecin, pentru vioară solo, coruri fugate în cantate și misse. Lucrările de referință sunt:
+
+- **_Clavecinul bine temperat_**, în două volume (1722 și circa 1742). Fiecare volum conține 24 de preludii și fugi, câte unul în fiecare tonalitate majoră și minoră. Lucrarea demonstra posibilitatea de a cânta în toate tonalitățile pe un instrument acordat „bine temperat”;
+- **_Arta fugii_** (BWV 1080), un ciclu de fugi (numite _contrapunctus_) și canoane pe **un singur subiect**, prezentat în nenumărate transformări. A rămas neterminat. Ultima fugă, cu trei subiecte, include ca subiect numele lui Bach scris cu note (**B-A-C-H**, adică si bemol–la–do–si);
+- **_Ofranda muzicală_**, cu două ricercare (la trei și la șase voci) și canoane pe tema regelui Frederic al II-lea.
+
+### Fuga după Bach
+
+Clasicii au folosit fuga și fugato-ul în momente de culminație și ca semn de „stil savant”:
+
+- **Haydn**: finalurile fugate din cvartetele op. 20 (nr. 2, 5 și 6);
+- **Mozart**: finalul **Simfoniei „Jupiter”** (K. 551), care combină polifonic cinci teme, și _Adagio și fugă_ K. 546;
+- **Beethoven**: finalul **Sonatei pentru violoncel și pian op. 102 nr. 2** (Allegro fugato), _Marea fugă_ op. 133 pentru cvartet de coarde, fugile din sonatele pentru pian op. 106 și op. 110 și din _Missa solemnis_.
+
+Romanticii (Mendelssohn, Schumann, Liszt, Franck) au scris preludii și fugi și au introdus fugi în lucrări ample. **Brahms** încheie **Sonata nr. 1 pentru violoncel și pian op. 38** cu o amplă **fugă**, pe un subiect care amintește de _Arta fugii_ de Bach.
+
+În secolul XX, fuga revine în prim-plan:
+
+- **Bartók**: prima mișcare din _Muzica pentru coarde, percuție și celestă_ (1936) este o fugă;
+- **Paul Hindemith**: _Ludus tonalis_ (1942), 12 fugi legate prin interludii;
+- **Dmitri Șostakovici**: _24 de preludii și fugi_ op. 87 (1950–1951), care reiau modelul _Clavecinului bine temperat_;
+- în muzica românească, **Sigismund Toduță**, mare cunoscător al polifoniei baroce (autorul lucrării _Formele muzicale ale barocului în operele lui J. S. Bach_), folosește scriitura polifonică în concertele pentru coarde și în lucrările corale.
+
+## Analiza unei fugi: exemplu de raționament
+
+Pentru o fugă din _Clavecinul bine temperat_ (sau pentru orice fugă), parcurge pașii următori:
+
+1. **Numără vocile**, după numărul de intrări din expoziție.
+2. **Identifică subiectul**: unde începe și unde se termină, tonalitatea, profilul ritmic, „capul” caracteristic.
+3. **Identifică răspunsul**: la ce interval intră și dacă e real sau tonal (compară intervalele cu cele ale subiectului).
+4. Verifică dacă există un **contrasubiect** constant (aceeași linie care însoțește mereu subiectul).
+5. **Marchează toate intrările** subiectului pe parcursul piesei, cu vocea și tonalitatea fiecăreia.
+6. **Delimitează divertismentele** și observă din ce material sunt construite (de obicei secvențe pe motive din subiect).
+7. Identifică **stretto-urile**, **pedalele** și procedeele de transformare (inversare, augmentare).
+8. Scrie **schema**: expoziție – desfășurare – repriză, cu planul tonal.
+
+Concluzia analizei trebuie să ducă la interpretare. Subiectul trebuie făcut auzit la fiecare intrare, fără a-l „împinge” mecanic. Divertismentele cer o sonoritate mai ușoară. Stretto-ul și pedala finală construiesc culminația.
+
+## Polifonia la violoncel
+
+Deși violoncelul este un instrument preponderent melodic, el poate realiza polifonie în mai multe feluri:
+
+- prin **acorduri** și **duble coarde**, care redau simultan două, trei sau patru voci (acordurile de trei și patru sunete sunt arpegiate rapid);
+- prin **polifonia latentă (implicită)**: o singură linie melodică ce alternează între registre diferite sugerează două sau mai multe voci, iar auzul le reconstituie. Exemplul clasic este **Preludiul Suitei I** în Sol major de Bach, în care figurația arpegiată conține de fapt un bas, o voce interioară și o melodie;
+- prin **imitație între registre**: același motiv apare în registrul grav și apoi în cel acut, ca un dialog între două voci;
+- în **duete** și **ansambluri**, unde violoncelul cântă una dintre vocile unei texturi polifonice (cvartetul de coarde, triosonata barocă).
+
+Cel mai elocvent exemplu este **Preludiul Suitei a V-a** în do minor de Bach (suita se cântă în scordatură, cu coarda La acordată un ton mai jos, la Sol). Preludiul are forma unei **uverturi franceze**: o introducere lentă, cu ritmuri punctate și acorduri, urmată de o secțiune rapidă scrisă ca o **fugă** pentru un singur instrument. Subiectul și răspunsurile sunt sugerate printr-o singură linie melodică.
+
+Înțelegerea polifoniei este esențială pentru interpretarea suitelor lui Bach. Elevul trebuie să audă și să evidențieze vocile ascunse în linia melodică, diferențiind basul (mai susținut) de vocile superioare (mai ușoare), prin dinamică, articulație și timbru.
+
+## Reprezentanți și contribuțiile lor
+
+### Girolamo Frescobaldi (1583–1643) și Jan Pieterszoon Sweelinck (1562–1621)
+
+1. Frescobaldi, organist la San Pietro din Roma, dezvoltă **ricercarul** și **canzona**, precursori ai fugii.
+2. Frescobaldi scrie toccate și capriccio-uri cu o scriitură imitativă liberă.
+3. Sweelinck, organist la Amsterdam, scrie fantezii imitative pentru orgă.
+4. Sweelinck formează școala nord-germană de orgă, din care provin înaintașii lui Bach.
+5. Amândoi pregătesc forma fugii pentru instrumente cu claviatură.
+
+### Johann Sebastian Bach (1685–1750)
+
+1. Duce **fuga** la perfecțiune.
+2. Scrie **_Clavecinul bine temperat_** (48 de preludii și fugi).
+3. Creează **15 invențiuni și 15 sinfonii**, cu scop pedagogic.
+4. Scrie **_Arta fugii_**, ciclu de fugi și canoane pe același subiect.
+5. Scrie canoane de virtuozitate în _Variațiunile Goldberg_ și _Ofranda muzicală_.
+6. Introduce polifonia latentă în piesele pentru instrumente solo (suitele pentru violoncel, sonatele pentru vioară).
+
+### Georg Friedrich Händel (1685–1759)
+
+1. Folosește fuga în **corurile oratoriilor** (_Mesia_).
+2. Scrie fugi pentru clavecin și orgă.
+3. Îmbină fuga cu stilul concertant în concerti grossi.
+4. Are o scriitură polifonică mai liberă și mai dramatică decât Bach.
+5. Influențează pe Mozart și Beethoven prin fugile sale corale.
+
+### Wolfgang Amadeus Mozart (1756–1791) și Ludwig van Beethoven (1770–1827)
+
+1. Mozart combină fugato-ul cu forma de sonată în finalul Simfoniei „Jupiter”.
+2. Mozart scrie fugi după ce studiază lucrările lui Bach și Händel (Fuga în do minor pentru două piane).
+3. Beethoven folosește fuga în sonatele târzii (op. 106, op. 110).
+4. Beethoven încheie Sonata pentru violoncel op. 102 nr. 2 cu o fugă.
+5. Beethoven scrie _Marea fugă_ op. 133 pentru cvartet de coarde.
+
+### Paul Hindemith (1895–1963) și Dmitri Șostakovici (1906–1975)
+
+1. Hindemith scrie _Ludus tonalis_ (1942), ciclu de fugi și interludii.
+2. Hindemith aplică polifonia unui limbaj tonal lărgit.
+3. Șostakovici scrie _24 de preludii și fugi_ op. 87, după modelul lui Bach.
+4. Șostakovici folosește fuga și passacaglia în simfonii și cvartete.
+5. Amândoi dovedesc actualitatea formelor polifonice în secolul XX.
+
+> **De reținut**
+>
+> - Procedee polifonice: imitație, augmentare, diminuare, inversare, recurență, stretto.
+> - Canonul: imitație strictă și continuă.
+> - Invențiunea: piesă polifonică scurtă pe un singur motiv; Bach, 15 invențiuni la două voci și 15 sinfonii la trei voci; expunere – secțiune mediană modulantă – final.
+> - Fuga: subiect (dux, în tonica), răspuns (comes, la dominantă, real sau tonal), contrasubiect, divertismente (modulante), stretto, pedală; structura expoziție – desfășurare – repriză.
+> - Tipuri: fugă simplă, dublă, triplă, fughetta, fugato.
+> - Reprezentanți: Frescobaldi, Bach, Händel, Mozart, Beethoven, Hindemith, Șostakovici.

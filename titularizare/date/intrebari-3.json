@@ -1,0 +1,873 @@
+{
+"f1": {
+"fc": [
+[
+"Ce este motivul muzical?",
+"Cea mai mică unitate cu sens muzical, de obicei 1–2 măsuri."
+],
+[
+"Ce este perioada?",
+"Unitate alcătuită de regulă din două fraze: prima cu cadență suspensivă (întrebare), a doua cu cadență conclusivă (răspuns); tipic 4 + 4 măsuri."
+],
+[
+"Care sunt principiile generale ale formei?",
+"Repetiția, contrastul, variația și dezvoltarea."
+],
+[
+"Ce formă au de obicei dansurile din suita barocă?",
+"Formă de lied bipartită, cu repetiții, cu modulație la dominantă/relativă în prima parte și revenire în a doua."
+],
+[
+"Ce este forma bipartită cu repriză?",
+"A B A', în care materialul lui A revine fragmentar la sfârșitul lui B; formă intermediară spre forma de sonată."
+],
+[
+"Ce este o formă de lied compusă?",
+"O formă în care fiecare secțiune este ea însăși o formă de lied (ex. menuetul cu trio)."
+],
+[
+"De unde vine denumirea de trio?",
+"Din practica barocă de a scrie secțiunea a doua a menuetului pentru doar trei instrumente."
+],
+[
+"Ce înseamnă scherzo?",
+"„Glumă” în italiană; mișcare rapidă în 3/4, jucăușă sau dramatică, cu trio."
+],
+[
+"Ce este rondeau-ul francez?",
+"Piesă pentru clavecin cu un refren scurt care alternează cu cuplete diferite: A B A C A D A (Couperin)."
+],
+[
+"Ce trebuie să știe interpretul despre repriza menuetului?",
+"Se cântă de obicei fără repetiții (Menuetto da capo)."
+],
+[
+"Ce este o perioadă modulantă?",
+"O perioadă care se încheie în altă tonalitate decât cea de început (de obicei la dominantă)."
+],
+[
+"Ce este cadența întreruptă?",
+"Dominanta urmată de alt acord decât tonica (de obicei treapta a VI-a); creează surpriză și prelungește discursul."
+],
+[
+"Care este planul tonal al formei bipartite baroce în major?",
+"Secțiunea A modulează de la tonică la dominantă; secțiunea B revine de la dominantă la tonică."
+],
+[
+"Ce galanterii au Suitele pentru violoncel de Bach?",
+"Menuete (Suitele I–II), bourrée-uri (III–IV), gavote (V–VI)."
+],
+[
+"Ce este hemiola în menuet?",
+"Gruparea a două măsuri de 3/4 ca trei măsuri de 2/4, mai ales înaintea cadențelor."
+],
+[
+"Ce formă are Für Elise de Beethoven?",
+"Rondo cu două cuplete: A B A C A."
+],
+[
+"Ce scherzo pentru violoncel are schema A B A B A?",
+"Scherzo-ul din Sonata op. 69 de Beethoven (trio-ul revine de două ori)."
+]
+],
+"qz": [
+[
+"Măsura menuetului este:",
+[
+"2/4",
+"3/4",
+"6/8",
+"4/4"
+],
+1,
+"Dans ternar, în tempo moderat."
+],
+[
+"Forma A B A este forma de lied:",
+[
+"Monopartită",
+"Bipartită",
+"Tripartită",
+"Compusă bipartită"
+],
+2,
+"Idee principală – contrast – repriză."
+],
+[
+"Simfonia lui Beethoven în care scherzo-ul are două trio-uri (A B A B A):",
+[
+"a III-a",
+"a V-a",
+"a VII-a",
+"a IX-a"
+],
+2,
+"Simfonia a VII-a."
+],
+[
+"Cine a scris patru scherzo-uri independente pentru pian?",
+[
+"Schumann",
+"Chopin",
+"Liszt",
+"Mendelssohn"
+],
+1,
+"Frédéric Chopin, cu caracter dramatic."
+],
+[
+"În rondo-sonata, la revenire, primul cuplet (B) apare:",
+[
+"La dominantă",
+"În tonalitatea de bază",
+"La relativă",
+"La subdominantă"
+],
+1,
+"Ca tema a II-a în repriza formei de sonată."
+],
+[
+"Tratatul L'art de toucher le clavecin (1716) aparține lui:",
+[
+"Rameau",
+"Couperin",
+"Lully",
+"D'Anglebert"
+],
+1,
+"François Couperin."
+],
+[
+"Finalul Sonatei „Patetica” op. 13 de Beethoven este în formă de:",
+[
+"Fugă",
+"Rondo-sonată",
+"Variațiuni",
+"Menuet"
+],
+1,
+"Exemplu clasic de rondo-sonată."
+],
+[
+"Visare din Scene de copii de Schumann are formă:",
+[
+"Tripartită simplă",
+"Rondo",
+"Sonată",
+"Variațiuni"
+],
+0,
+"Exemplu de formă de lied tripartită."
+],
+[
+"Menuetul II din Suita I de Bach (Sol major) este în:",
+[
+"Re major",
+"sol minor",
+"mi minor",
+"Do major"
+],
+1,
+"Al doilea menuet este în omonima minoră."
+],
+[
+"Repriza menuetului clasic („da capo”) se cântă de regulă:",
+[
+"Cu toate repetițiile",
+"Fără repetiții",
+"Mai lent",
+"Doar prima secțiune"
+],
+1,
+"„Da capo senza replica”."
+],
+[
+"În rondo-sonata, la a doua apariție primul cuplet (B) este:",
+[
+"La dominantă",
+"În tonalitatea de bază",
+"La subdominantă",
+"În relativă"
+],
+1,
+"Ca tema a II-a în repriza formei de sonată."
+],
+[
+"Preludiul nr. 7 în La major de Chopin are formă de lied:",
+[
+"Monopartită",
+"Bipartită",
+"Tripartită compusă",
+"Rondo"
+],
+0,
+"O singură perioadă de 16 măsuri."
+],
+[
+"Cine a folosit termenul „scherzo” în cvartetele op. 33 (1781)?",
+[
+"Mozart",
+"Haydn",
+"Beethoven",
+"Boccherini"
+],
+1,
+"Cvartetele „rusești” op. 33."
+]
+]
+},
+"f2": {
+"fc": [
+[
+"Ce este polifonia?",
+"Scriitura în care mai multe voci melodice independente se desfășoară simultan."
+],
+[
+"Ce sunt augmentarea și diminuarea?",
+"Expunerea temei în valori de durată mai mari, respectiv mai mici."
+],
+[
+"Ce este recurența?",
+"Citirea temei de la coadă la cap (mers retrograd)."
+],
+[
+"Ce este canonul?",
+"Formă bazată pe imitația strictă și continuă a unei voci de către alta."
+],
+[
+"Câte invențiuni și sinfonii a scris Bach?",
+"15 invențiuni la două voci (BWV 772–786) și 15 sinfonii la trei voci (BWV 787–801)."
+],
+[
+"Ce scop mărturisește Bach în prefața invențiunilor?",
+"Să învețe elevul să cânte curat două și trei voci, într-un stil cantabil, și să capete gust pentru compoziție."
+],
+[
+"Ce este contrasubiectul?",
+"Linia pe care o cântă vocea care a expus subiectul în timp ce următoarea expune răspunsul."
+],
+[
+"Ce este pedala într-o fugă?",
+"Un sunet ținut în bas (de tonică sau de dominantă), adesea înainte de final."
+],
+[
+"Ce este fugato-ul?",
+"O secțiune fugată în interiorul unei lucrări nepolifonice (ex. în dezvoltarea unei simfonii)."
+],
+[
+"Ce este polifonia latentă?",
+"O singură linie melodică ce alternează între registre și sugerează mai multe voci, ca în suitele de Bach pentru violoncel."
+],
+[
+"Ce este contrapunctul dublu?",
+"Scriitură în care două voci pot fi inversate (sus–jos) fără greșeli; permite schimbarea poziției subiectului și contrasubiectului."
+],
+[
+"Ce este polifonia latentă?",
+"O singură linie melodică ce alternează între registre și sugerează mai multe voci (ex.: Preludiul Suitei I de Bach)."
+],
+[
+"Ce cuprinde Arta fugii?",
+"Un ciclu de fugi (contrapunctus) și canoane pe un singur subiect; neterminat, ultima fugă include tema B-A-C-H."
+],
+[
+"Ce este ricercarul?",
+"Strămoșul instrumental al fugii, echivalentul motetului imitativ, cu teme lente."
+],
+[
+"Care preludiu din suitele de violoncel conține o fugă?",
+"Preludiul Suitei a V-a în do minor (uvertură franceză: introducere lentă + secțiune fugată)."
+],
+[
+"Ce sonată pentru violoncel de Brahms se încheie cu o fugă?",
+"Sonata nr. 1 în mi minor op. 38."
+]
+],
+"qz": [
+[
+"Răspunsul real reproduce subiectul:",
+[
+"Cu intervale modificate",
+"Exact, cu aceleași intervale",
+"În recurență",
+"În augmentare"
+],
+1,
+"Răspunsul tonal modifică unele intervale."
+],
+[
+"Divertismentul are în fugă rolul principal de:",
+[
+"Expunere a subiectului",
+"Modulație și legătură",
+"Încheiere",
+"Introducere"
+],
+1,
+"Construit din motive ale subiectului, prin secvențe."
+],
+[
+"Cele trei secțiuni ale fugii sunt:",
+[
+"Expoziție, dezvoltare, repriză",
+"Expoziție, desfășurare, repriză",
+"Temă, variațiuni, codă",
+"Refren, cuplete, codă"
+],
+1,
+"Desfășurarea este secțiunea mediană, cu tonalități apropiate."
+],
+[
+"Ludus tonalis (1942) aparține lui:",
+[
+"Șostakovici",
+"Hindemith",
+"Bartók",
+"Stravinsky"
+],
+1,
+"Paul Hindemith."
+],
+[
+"Cine a scris 24 de preludii și fugi op. 87?",
+[
+"Prokofiev",
+"Șostakovici",
+"Kabalevski",
+"Scriabin"
+],
+1,
+"Dmitri Șostakovici, 1950–1951."
+],
+[
+"Sonata pentru violoncel și pian a lui Beethoven încheiată cu fugă:",
+[
+"op. 5 nr. 2",
+"op. 69",
+"op. 102 nr. 1",
+"op. 102 nr. 2"
+],
+3,
+"Op. 102 nr. 2 în Re major."
+],
+[
+"Precursorii renascentiști și barocii timpurii ai fugii sunt:",
+[
+"Rondoul și menuetul",
+"Ricercarul și canzona",
+"Suita și sonata",
+"Lied-ul și romanța"
+],
+1,
+"Frescobaldi a dezvoltat ricercarul și canzona."
+],
+[
+"În Variațiunile Goldberg, canoanele apar:",
+[
+"La fiecare variațiune",
+"La fiecare a treia variațiune",
+"Doar la final",
+"Doar la început"
+],
+1,
+"La intervale crescânde, de la unison la nonă."
+],
+[
+"Un subiect în Do major care începe sol–do va avea un răspuns tonal care începe cu:",
+[
+"re–sol",
+"do–sol",
+"sol–re",
+"do–fa"
+],
+1,
+"Treapta V devine treapta I și invers."
+],
+[
+"Câte preludii și fugi conține fiecare volum din Clavecinul bine temperat?",
+[
+"12",
+"15",
+"24",
+"48"
+],
+2,
+"Câte unul în fiecare tonalitate majoră și minoră."
+],
+[
+"Fiecare a treia variațiune din Variațiunile Goldberg este:",
+[
+"O fugă",
+"Un canon",
+"O sarabandă",
+"O passacaglia"
+],
+1,
+"Canoane la intervale crescânde, de la unison la nonă."
+],
+[
+"Rolul principal al divertismentului în fugă este:",
+[
+"Expunerea subiectului",
+"Modulația și destinderea",
+"Stretto-ul final",
+"Cadența"
+],
+1,
+"Construit din motive ale subiectului, prin secvențe."
+],
+[
+"Ce compozitor a publicat Invenzioni pentru vioară și continuo (1712), copiate de Bach?",
+[
+"Corelli",
+"Bonporti",
+"Vivaldi",
+"Tartini"
+],
+1,
+"Patru au fost atribuite multă vreme lui Bach."
+]
+]
+},
+"f3": {
+"fc": [
+[
+"Ce elemente se pot varia într-o variațiune?",
+"Melodia, ritmul, armonia, modul, tempoul, măsura, registrul, timbrul, textura, caracterul."
+],
+[
+"Ce este passacaglia?",
+"Variațiuni pe un bas ostinato, în măsură ternară, cu caracter grav."
+],
+[
+"Diferența dintre variațiunile ornamentale și cele de caracter?",
+"Ornamentale (clasice): păstrează structura și armonia, ornamentează melodia. De caracter (romantice): fiecare variațiune are caracter propriu, structura se poate schimba."
+],
+[
+"Ce este o variațiune minore?",
+"O variațiune în modul minor, într-un set cu temă majoră."
+],
+[
+"Ce este puntea în forma de sonată?",
+"Secțiunea de tranziție care modulează spre tonalitatea temei a doua."
+],
+[
+"Ce se întâmplă în dezvoltare?",
+"Motivele sunt fragmentate, transformate și trecute prin multe tonalități; la final, retransmisia pregătește repriza."
+],
+[
+"Ce este retransmisia?",
+"Secțiunea de la sfârșitul dezvoltării, de obicei pe pedala dominantei, care pregătește revenirea în tonalitatea de bază."
+],
+[
+"Ce este sonata monotematică?",
+"Formă de sonată în care tema a doua derivă din prima (frecventă la Haydn)."
+],
+[
+"Care este structura ciclului sonatic clasic?",
+"I Allegro (sonată), II mișcare lentă, III menuet/scherzo, IV final rapid (rondo/sonată)."
+],
+[
+"Din ce forme s-a născut ciclul sonatic?",
+"Din sonata barocă (da chiesa și da camera) și uvertura italiană."
+],
+[
+"Ce este o variațiune minore?",
+"Variațiune în omonima minoră a unei teme majore."
+],
+[
+"Ce este La Folia?",
+"Temă cu bas și armonie fixe, de origine iberică, folosită pentru variațiuni (Corelli op. 5 nr. 12; Marais)."
+],
+[
+"Ce este falsa repriză?",
+"Revenirea temei I în altă tonalitate în timpul dezvoltării, după care dezvoltarea continuă (Haydn)."
+],
+[
+"Ce este cezura mediană?",
+"Pauza de după semicadența care încheie puntea, înaintea temei a II-a."
+],
+[
+"Care sunt cele două tipuri de sonată barocă fixate de Corelli?",
+"Sonata da chiesa (lent–repede–lent–repede) și sonata da camera (suită de dansuri)."
+],
+[
+"Cum sunt construite sonatele op. 5 pentru violoncel de Beethoven?",
+"În două mișcări: introducere lentă amplă + Allegro în formă de sonată, apoi final rondo."
+]
+],
+"qz": [
+[
+"În repriza formei de sonată, tema a II-a apare:",
+[
+"La dominantă",
+"În tonalitatea de bază",
+"La relativă",
+"La subdominantă"
+],
+1,
+"Conflictul tonal din expoziție se rezolvă."
+],
+[
+"Într-o sonată în minor, tema a II-a din expoziție apare de obicei la:",
+[
+"Dominanta minoră",
+"Relativa majoră",
+"Omonima majoră",
+"Subdominantă"
+],
+1,
+"Relativa majoră."
+],
+[
+"Câte variațiuni are setul Diabelli de Beethoven?",
+[
+"12",
+"24",
+"33",
+"30"
+],
+2,
+"33 de variațiuni pe un vals de Anton Diabelli."
+],
+[
+"Ciaccona în re minor de Bach face parte din:",
+[
+"Suita a V-a pentru violoncel",
+"Partita a II-a pentru vioară solo",
+"Clavecinul bine temperat",
+"Ofranda muzicală"
+],
+1,
+"Culmea variațiunii pe bas."
+],
+[
+"Finalul Simfoniei a IV-a de Brahms este o:",
+[
+"Fugă",
+"Passacaglia",
+"Rondo-sonată",
+"Temă cu variațiuni libere"
+],
+1,
+"Pe o temă de 8 măsuri, cu 30 de variațiuni."
+],
+[
+"Cine a condensat ciclul sonatic într-o singură mișcare?",
+[
+"Liszt (Sonata în si minor)",
+"Chopin",
+"Schumann",
+"Weber"
+],
+0,
+"Folosind transformarea tematică."
+],
+[
+"Concertul clasic are de obicei:",
+[
+"Patru mișcări cu menuet",
+"Trei mișcări, fără menuet",
+"O singură mișcare",
+"Cinci mișcări"
+],
+1,
+"Repede – lent – repede."
+],
+[
+"Variațiunile lui Mozart K. 265 sunt pe tema:",
+[
+"Ah, vous dirai-je, maman",
+"La ci darem la mano",
+"Ein Mädchen oder Weibchen",
+"God Save the King"
+],
+0,
+"Cunoscută la noi ca Strălucește, steluță."
+],
+[
+"În Sonata K. 545 de Mozart, repriza primei mișcări începe:",
+[
+"În Do major",
+"La subdominantă (Fa major)",
+"La dominantă",
+"În la minor"
+],
+1,
+"Repriză la subdominantă."
+],
+[
+"Finalul Simfoniei a IV-a de Brahms este:",
+[
+"Un rondo",
+"O passacaglia",
+"O fugă",
+"Un scherzo"
+],
+1,
+"Temă de 8 măsuri, 30 de variațiuni și codă."
+],
+[
+"Variațiunile Diabelli de Beethoven conțin:",
+[
+"12 variațiuni",
+"24 de variațiuni",
+"33 de variațiuni",
+"50 de variațiuni"
+],
+2,
+"Pe un vals de Anton Diabelli."
+],
+[
+"Liszt condensează ciclul sonatic într-o singură mișcare în:",
+[
+"Sonata în si minor",
+"Rapsodiile ungare",
+"Studiile transcendentale",
+"Anii de pelerinaj"
+],
+0,
+"Cele patru mișcări devin secțiuni ale unei forme de sonată."
+],
+[
+"Cine a dat formei de sonată denumirea și descrierea sistematică?",
+[
+"Haydn",
+"A. B. Marx și Czerny",
+"Rameau",
+"C. P. E. Bach"
+],
+1,
+"Teoreticienii secolului al XIX-lea."
+]
+]
+},
+"f4": {
+"fc": [
+[
+"Ce criterii definesc un gen muzical?",
+"Mijloacele de interpretare, destinația și funcția, conținutul și caracterul, dimensiunea, tradiția istorică."
+],
+[
+"Care sunt tipurile de lied după relația cu textul?",
+"Strofic, strofic variat și compus continuu."
+],
+[
+"Ce este muzica de cameră?",
+"Muzică pentru ansamblu mic, cu un interpret pe partidă (duo, trio, cvartet, cvintet etc.)."
+],
+[
+"Din ce este alcătuit trio-ul cu pian?",
+"Pian, vioară și violoncel."
+],
+[
+"Ce este simfonia concertantă?",
+"Lucrare pentru mai mulți soliști și orchestră."
+],
+[
+"Ce este requiemul?",
+"Missa pentru morți, cu texte specifice (Introitus, Dies irae, Lacrimosa)."
+],
+[
+"Diferența dintre oratoriu și operă?",
+"Oratoriul nu are punere în scenă și este de obicei pe subiect religios; opera este pusă în scenă."
+],
+[
+"Ce este grand opéra?",
+"Opera franceză monumentală din secolul XIX, în cinci acte, cu balet (Meyerbeer)."
+],
+[
+"Ce este teatrul instrumental?",
+"Gen contemporan în care gesturile interpreților devin parte a lucrării (Kagel, Marbe)."
+],
+[
+"Ce este vocaliza?",
+"Piesă vocală fără text, pe vocale; exemplu: Vocaliza de Rahmaninov, cântată des la violoncel."
+],
+[
+"Care sunt dansurile de bază ale suitei baroce?",
+"Allemande, courante, sarabande, gigue (+ galanterii între sarabandă și gigă)."
+],
+[
+"Ce este triosonata?",
+"Gen cameral baroc: două voci superioare și bas continuu (cântată de patru interpreți)."
+],
+[
+"Diferența concertino – ripieno?",
+"În concerto grosso: concertino = grupul de soliști; ripieno (tutti) = orchestra."
+],
+[
+"Ce este recitativul secco?",
+"Recitativ acompaniat doar de basul continuu (clavecin și violoncel)."
+],
+[
+"Ce este madrigalismul?",
+"Ilustrarea muzicală a cuvintelor în madrigal (ex.: „cer” pe sunete acute)."
+],
+[
+"Ce este leitmotivul?",
+"Motiv asociat unui personaj, obiect sau idei, care revine și se transformă (Wagner)."
+],
+[
+"Ce cvintet de Schubert folosește două violoncele?",
+"Cvintetul de coarde în Do major D. 956."
+]
+],
+"qz": [
+[
+"Care dintre următoarele este o formă, nu un gen?",
+[
+"Cantata",
+"Rondoul",
+"Oratoriul",
+"Opera"
+],
+1,
+"Rondoul este o formă."
+],
+[
+"Un Requiem german de Brahms folosește texte:",
+[
+"Liturgice latine",
+"Biblice în germană",
+"De Schiller",
+"De Goethe"
+],
+1,
+"Nu este un recviem liturgic."
+],
+[
+"Oratoriul Patimile și Învierea Domnului aparține lui:",
+[
+"Paul Constantinescu",
+"Sigismund Toduță",
+"Mihail Jora",
+"Gheorghe Dumitrescu"
+],
+0,
+"Oratoriu bizantin (1946)."
+],
+[
+"Cvartetul de coarde este alcătuit din:",
+[
+"Patru viori",
+"Două viori, violă, violoncel",
+"Vioară, violă, violoncel, contrabas",
+"Vioară, violoncel, pian, violă"
+],
+1,
+"Formația clasică a genului."
+],
+[
+"Uvertura de concert Hebridele aparține lui:",
+[
+"Weber",
+"Mendelssohn",
+"Berlioz",
+"Brahms"
+],
+1,
+"Felix Mendelssohn."
+],
+[
+"Bel canto-ul italian este asociat cu:",
+[
+"Wagner și Weber",
+"Rossini, Bellini, Donizetti",
+"Mascagni și Leoncavallo",
+"Gluck și Piccinni"
+],
+1,
+"Opera romantică italiană din prima jumătate a secolului XIX."
+],
+[
+"Carmina Burana este:",
+[
+"O operă",
+"O cantată scenică",
+"Un oratoriu religios",
+"O simfonie"
+],
+1,
+"Carl Orff, 1937."
+],
+[
+"Opera Hamlet a compozitorului român:",
+[
+"Pascal Bentoiu",
+"Anatol Vieru",
+"Tiberiu Olah",
+"Aurel Stroe"
+],
+0,
+"Pascal Bentoiu."
+],
+[
+"Prima operă păstrată integral și considerată prima capodoperă a genului este:",
+[
+"Dafne (Peri)",
+"Orfeo (Monteverdi)",
+"Euridice (Caccini)",
+"Dido și Aeneas"
+],
+1,
+"Mantova, 1607."
+],
+[
+"Requiemul lui Brahms se deosebește prin:",
+[
+"Lipsa corului",
+"Textele biblice germane",
+"Instrumentația de cameră",
+"Absența orchestrei"
+],
+1,
+"Un Requiem german, pe texte alese de compozitor."
+],
+[
+"Uvertura franceză (Lully) are succesiunea:",
+[
+"Repede–lent–repede",
+"Lent (punctat) – repede (fugat)",
+"Lent–lent–repede",
+"O singură secțiune"
+],
+1,
+"Uvertura italiană este repede–lent–repede."
+],
+[
+"Primul teatru public de operă s-a deschis în 1637 la:",
+[
+"Florența",
+"Mantova",
+"Veneția",
+"Roma"
+],
+2,
+"Teatrul San Cassiano."
+],
+[
+"Rapsodiile române nr. 1 și 2 de Enescu aparțin genului:",
+[
+"Poem simfonic",
+"Rapsodie orchestrală",
+"Suită",
+"Uvertură de concert"
+],
+1,
+"Modelul genului în muzica românească."
+],
+[
+"Cine a creat genul poemului simfonic?",
+[
+"Berlioz",
+"Liszt",
+"Smetana",
+"R. Strauss"
+],
+1,
+"13 poeme simfonice."
+]
+]
+}
+}

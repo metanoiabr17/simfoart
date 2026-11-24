@@ -1,0 +1,157 @@
+## Evaluarea: definiție și rol
+
+**Evaluarea** este procesul prin care se **măsoară** și se **apreciază** rezultatele învățării, în raport cu obiectivele (competențele) stabilite, pentru a lua **decizii** privind continuarea procesului de învățământ. Ea cuprinde trei operații:
+
+1. **Măsurarea**: obținerea de informații despre rezultatele elevului (prin probe, observare, înregistrări);
+2. **Aprecierea**: interpretarea acestor informații prin raportare la criterii și formularea unei judecăți de valoare (calificativ, notă, apreciere verbală);
+3. **Decizia**: măsurile luate pe baza rezultatelor (continuarea, ameliorarea, schimbarea strategiei).
+
+Știința care studiază evaluarea și examinarea se numește **docimologie** (vezi V. Pavelcu, _Principii de docimologie_, bibliografia programei).
+
+### Funcțiile evaluării
+
+- **diagnostică**: stabilește nivelul elevului, punctele tari și slabe;
+- **prognostică**: anticipează performanțele viitoare și orientează (de exemplu, recomandarea pentru concursuri sau pentru o carieră muzicală);
+- **de reglare (feedback)**: oferă profesorului informații pentru ajustarea predării și elevului pentru ajustarea învățării;
+- **motivațională**: stimulează elevul, îi arată progresul;
+- **de selecție și certificare**: examene, admiteri, concursuri;
+- **socială**: informează familia și școala.
+
+### Rolul evaluării în lecția de educație muzicală specializată
+
+La instrument, evaluarea are un caracter **continuu** și **integrat** în lecție: în fiecare moment, profesorul ascultă, apreciază și corectează. În același timp, există momente formale de evaluare: audiții de clasă, examene semestriale și anuale, examene de admitere, concursuri. Evaluarea la instrument este preponderent **practică** (elevul cântă), dar și **orală** (elevul explică ce cântă: stilul, forma, opțiunile interpretative).
+
+Evaluarea la instrument are și o dimensiune **subiectivă**: aprecierea unei interpretări depinde parțial de gustul evaluatorului. Pentru a o face cât mai obiectivă, se folosesc **criterii clare**, **grile de evaluare**, **comisii** de mai mulți profesori și **înregistrări**.
+
+## Tipurile (strategiile) de evaluare
+
+După **momentul** aplicării și funcția îndeplinită, se disting (I. T. Radu, _Evaluarea procesului de învățământ_, bibliografia programei):
+
+### Evaluarea inițială
+
+Se realizează la **începutul** unui an școlar, al unui ciclu sau al unei unități de învățare, pentru a stabili **nivelul de pornire** al elevului. La instrument: elevul cântă o gamă, un studiu și o piesă din repertoriul anterior, citește la prima vedere; profesorul observă poziția, intonația, sunetul, ritmul, citirea. Pe baza ei se planifică repertoriul (vezi lecția III.5).
+
+### Evaluarea continuă (formativă)
+
+Se realizează **pe parcursul** procesului de învățare, la fiecare lecție, și are rolul principal de **reglare**: profesorul observă rapid ce merge și ce nu și intervine imediat. Este evaluarea dominantă la instrument. Ea include aprecierea verbală, notarea curentă, observarea sistematică, autoevaluarea.
+
+O formă modernă este **evaluarea formatoare**, în care elevul este învățat să se evalueze singur, pentru a deveni autonom.
+
+### Evaluarea sumativă (cumulativă)
+
+Se realizează la **sfârșitul** unei perioade (unitate de învățare, semestru, an, ciclu) și verifică rezultatele globale. La instrument: **examenele semestriale și anuale** (în fața unei comisii), **audițiile** de final, examenele de admitere, bacalaureatul sau atestatul, concursurile.
+
+## Metode și instrumente de evaluare
+
+### Metode tradiționale
+
+- **Probele practice**: cântarea unui program (game, studii, lucrări). Este metoda principală la instrument.
+- **Probele orale**: întrebări despre lucrare (compozitor, stil, formă, termeni), despre tehnică.
+- **Probele scrise**: mai rar la instrument (de exemplu analiza scrisă a unei lucrări, un test despre repertoriu).
+
+### Metode complementare (alternative)
+
+Promovate în pedagogia actuală (A. Stoica, _Evaluarea curentă și examenele_, bibliografia programei):
+
+- **observarea sistematică** a activității și comportamentului elevului, pe baza unei **fișe de observare** sau a unei **liste de control** (de exemplu: poziția corectă, priza arcușului, drumul drept al arcușului);
+- **portofoliul**: o colecție de lucrări și dovezi ale progresului elevului pe o perioadă lungă (înregistrări audio-video lunare ale aceleiași lucrări, fișa de repertoriu, jurnalul de studiu, diplome, programe de concert, fișe de audiție);
+- **autoevaluarea**: elevul își apreciază singur interpretarea, pe baza unor criterii (eventual cu ajutorul înregistrării); formează spiritul critic și autonomia;
+- **interevaluarea** (evaluarea între colegi): la audițiile de clasă, elevii își apreciază reciproc interpretarea, după criterii date;
+- **proiectul**: de exemplu, pregătirea unui mic recital tematic, cu prezentarea lucrărilor;
+- **investigația**: elevul caută informații despre o lucrare sau un compozitor;
+- **înregistrarea audio-video** ca instrument de evaluare și de autoevaluare.
+
+### Instrumente de evaluare
+
+- **Grila (fișa) de evaluare** cu **criterii** și **descriptori de performanță**. Criteriile tipice pentru o probă de violoncel:
+- **intonația** (acuratețea înălțimii sunetelor);
+- **ritmul și pulsația** (respectarea valorilor, stabilitatea tempoului);
+- **calitatea sunetului** (frumusețea, egalitatea, proiecția);
+- **tehnica arcușului** (lovituri, schimbări, distribuție);
+- **tehnica mâinii stângi** (schimbări de poziție, vibrato, agilitate);
+- **respectarea textului** (note, nuanțe, articulații);
+- **stilul și frazarea** (înțelegerea epocii, frazarea, agogica);
+- **memoria** (dacă se cere cântarea din memorie);
+- **prezența scenică** (siguranță, comunicare, ținută).
+- **Descriptorii de performanță** precizează, pentru fiecare criteriu, ce înseamnă nivelul foarte bine, bine, suficient (de exemplu, intonație: „foarte bine – intonație sigură în toate registrele, inclusiv în pasajele rapide și în schimbările de poziție”).
+- **Fișa de progres** a elevului (repertoriul parcurs, rezultatele la examene, observații).
+- **Lista de control** (bifarea elementelor prezente sau absente).
+- **Scala de apreciere** (de la 1 la 5 pentru fiecare criteriu).
+
+**Exemplu de grilă de examen semestrial** (cu ponderi): intonație 20%, sunet 15%, tehnica arcușului 15%, tehnica mâinii stângi 15%, ritm 10%, stil și frazare 15%, prezență scenică 10%. Nota finală este media ponderată, discutată în comisie.
+
+## Calitățile instrumentelor de evaluare
+
+Un instrument de evaluare bun este:
+
+- **valid** (măsoară ceea ce trebuie să măsoare: o probă de tehnica arcușului nu trebuie să fie de fapt un test de memorie);
+- **fidel** (dă rezultate constante la aplicări repetate și cu evaluatori diferiți);
+- **obiectiv** (reduce influența subiectivă a evaluatorului);
+- **aplicabil** (ușor de folosit în condițiile reale).
+
+### Erori frecvente de evaluare
+
+Docimologia descrie erori ale evaluatorilor, care trebuie cunoscute și evitate: **efectul de halo** (o impresie generală bună sau rea influențează nota), **efectul de contrast** (un elev pare mai slab după unul foarte bun), **efectul de ordine**, **eroarea de generozitate sau de severitate**, **ecuația personală** a evaluatorului, **efectul Pygmalion** (așteptările profesorului influențează rezultatul elevului).
+
+## Demonstrarea eficienței evaluării
+
+Evaluarea este eficientă atunci când **produce schimbări**: informațiile obținute duc la ameliorarea învățării. Programa cere demonstrarea acestei eficiențe, de preferință printr-un exemplu din practica personală:
+
+1. **Ce s-a evaluat** și cu ce metodă/instrument;
+2. **Ce a arătat evaluarea** (de exemplu: grila de examen arată note mici la intonație în pozițiile înalte);
+3. **Ce decizie s-a luat** (de exemplu: introducerea zilnică a gamelor în octave, a unui studiu specific, folosirea acordorului și a înregistrării în studiul individual);
+4. **Rezultatul** la următoarea evaluare (intonația s-a îmbunătățit, nota a crescut, elevul a câștigat încredere).
+
+**Exemplu cu portofoliul**: un elev de clasa a VI-a își înregistrează lunar aceeași piesă, de-a lungul unui semestru. La sfârșitul semestrului, ascultă înregistrările în ordine, împreună cu profesorul și părinții. Progresul devine evident (sunet, intonație, frazare), elevul își descrie singur ce s-a îmbunătățit și ce mai are de lucrat. Rezultatul: motivație crescută și formarea capacității de autoevaluare.
+
+## Reprezentanți și contribuțiile lor
+
+### Gilbert de Landsheere (1921–2001)
+
+1. Este un docimolog belgian, autor al _Evaluării continue a elevilor și examenelor_ (bibliografia programei).
+2. Fundamentează evaluarea continuă, formativă.
+3. Analizează erorile de notare și mijloacele de a le reduce.
+4. Contribuie la definirea obiectivelor educaționale în relație cu evaluarea.
+5. Influențează docimologia românească.
+
+### Ioan T. Radu
+
+1. Scrie _Evaluarea procesului de învățământ_ (bibliografia programei).
+2. Sistematizează tipurile de evaluare: inițială, continuă, sumativă.
+3. Definește funcțiile evaluării.
+4. Tratează integrarea evaluării în procesul de predare–învățare.
+5. Este o referință a teoriei evaluării în România.
+
+### Adrian Stoica
+
+1. Coordonează _Evaluarea curentă și examenele. Ghid pentru profesori_ (bibliografia programei).
+2. Promovează **metodele complementare** de evaluare: portofoliul, proiectul, investigația, autoevaluarea.
+3. Tratează elaborarea itemilor și a descriptorilor de performanță.
+4. Contribuie la reforma evaluării naționale în România.
+5. Oferă instrumente practice pentru profesori.
+
+### Vasile Pavelcu (1900–1991)
+
+1. Scrie _Principii de docimologie_ (bibliografia programei).
+2. Fundamentează docimologia în România.
+3. Analizează subiectivitatea notării și factorii care o influențează.
+4. Propune mijloace de creștere a obiectivității.
+5. Leagă evaluarea de psihologia elevului.
+
+### Michael Scriven și Benjamin Bloom
+
+1. Scriven introduce distincția dintre **evaluarea formativă** și **evaluarea sumativă** (1967).
+2. Bloom dezvoltă ideea evaluării formative în cadrul **învățării depline**.
+3. Bloom leagă evaluarea de taxonomia obiectivelor.
+4. Amândoi arată că evaluarea servește învățării, nu doar clasificării.
+5. Conceptele lor stau la baza evaluării moderne.
+
+> **De reținut**
+>
+> - Evaluarea: măsurare – apreciere – decizie; docimologia studiază evaluarea.
+> - Funcții: diagnostică, prognostică, de reglare, motivațională, de selecție și certificare, socială.
+> - Tipuri: inițială, continuă (formativă; formatoare), sumativă.
+> - Metode tradiționale: probe practice, orale, scrise. Metode complementare: observarea sistematică, portofoliul, autoevaluarea, interevaluarea, proiectul, investigația, înregistrarea.
+> - Instrumente: grila cu criterii și descriptori, fișa de progres, lista de control, scala de apreciere; criterii la violoncel: intonație, ritm, sunet, arcuș, mâna stângă, text, stil, memorie, prezență scenică.
+> - Calități: validitate, fidelitate, obiectivitate, aplicabilitate. Erori: halo, contrast, ordine, generozitate/severitate, ecuație personală, Pygmalion.
+> - Eficiența: evaluare → decizie → ameliorare → rezultat.

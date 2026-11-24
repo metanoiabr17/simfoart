@@ -1,0 +1,194 @@
+## Barocul: termen și limite
+
+Cuvântul „baroc” provine probabil din portughezul _barroco_, care desemna o perlă cu formă neregulată. La început a avut un sens peiorativ: criticii secolului al XVIII-lea numeau „baroc” ceea ce li se părea bizar, încărcat, lipsit de măsură. Abia în secolul al XX-lea termenul a devenit o denumire neutră pentru arta europeană dintre aproximativ **1600 și 1750**.
+
+În muzică, limitele sunt clare. Începutul este marcat de apariția **operei** și a **monodiei acompaniate** în jurul anului 1600 (_Euridice_ de Jacopo Peri, 1600; culegerea _Le nuove musiche_ de Giulio Caccini, 1602). Sfârșitul este fixat convențional în **1750**, anul morții lui Johann Sebastian Bach. De obicei perioada se împarte în trei etape: barocul timpuriu (aprox. 1600–1650, Italia), barocul mijlociu (aprox. 1650–1700, răspândirea în toată Europa) și barocul târziu (aprox. 1700–1750, Vivaldi, Rameau, Händel, Bach).
+
+## Contextul istoric
+
+Barocul este epoca **monarhiilor absolute** (Ludovic al XIV-lea la Versailles), a **Contrareformei** catolice, care folosește arta ca mijloc de convingere, și a bisericii protestante germane, cu o bogată tradiție muzicală. Muzica se face la curți, în biserici și, de la 1637, în **teatre de operă publice** (primul la Veneția). Apar și primele **academii** și societăți muzicale.
+
+Este și epoca revoluției științifice (Galilei, Kepler, Newton, Descartes). Spiritul rațional se reflectă în teoria muzicală: armonia este gândită sistematic, iar muzica este explicată ca reprezentare ordonată a afectelor.
+
+## Trăsăturile stilului baroc
+
+### Monodia acompaniată și basul continuu
+
+La Florența, un grup de nobili, poeți și muzicieni, numit **Camerata florentină** (în jurul contelui Giovanni de' Bardi; printre membri, Vincenzo Galilei, Giulio Caccini și Jacopo Peri), discută la sfârșitul secolului al XVI-lea despre muzica Antichității. Ei consideră că polifonia complicată face textul de neînțeles și că tragedia antică era cântată de o singură voce. Rezultatul este **monodia acompaniată**: o singură voce care cântă expresiv textul, susținută de un acompaniament simplu de acorduri.
+
+Acompaniamentul se notează sub forma **basului continuu** (_basso continuo_): o linie de bas care se cântă fără întrerupere pe toată durata piesei, însoțită de cifre (cifraj) care indică acordurile. Basul era cântat de un instrument melodic grav (**violoncel**, viola da gamba, fagot, contrabas) împreună cu un instrument cu claviatură sau de ciupit (clavecin, orgă, lăută, teorbă), care „realiza” armoniile improvizând după cifraj. Basul continuu este atât de caracteristic încât epoca a mai fost numită „epoca basului continuu”.
+
+Pentru violoncelist, aceasta înseamnă că instrumentul s-a format ca **instrument de bas**: timp de mai bine de un secol, rolul lui principal a fost susținerea armonică a ansamblului. Abia treptat devine și instrument solist.
+
+### Sistemul tonal major–minor
+
+Cele opt moduri bisericești se reduc treptat la **două moduri**, major și minor, și apare **tonalitatea**: organizarea sunetelor în jurul unui centru (tonica), cu funcții armonice bine definite (tonică, subdominantă, dominantă). Cadența perfectă devine semnul de încheiere al frazei. Jean-Philippe Rameau va teoretiza acest sistem în _Tratatul de armonie_ (1722).
+
+### Principiul contrastului
+
+Muzica barocă este construită pe **contraste**: voce solistă și ansamblu, solo și tutti, piano și forte, lent și repede. Stilul care opune grupuri sonore diferite se numește **stile concertato** (de la verbul italian _concertare_, a pune în competiție, a se întrece). Nuanțele se schimbă în trepte, nu prin crescendo gradat: se vorbește despre **dinamica terasată**.
+
+### Teoria afectelor
+
+Teoreticienii epocii (de exemplu Johann Mattheson) considerau că muzica trebuie să exprime și să trezească **afecte** (sentimente) precise: bucurie, tristețe, mânie, dragoste. O piesă sau o secțiune exprimă de obicei un singur afect, menținut constant, spre deosebire de muzica clasică, unde contrastele apar în interiorul aceleiași mișcări. Există un întreg „vocabular” de figuri muzicale asociate cuvintelor și afectelor, preluat din retorică.
+
+### Ornamentica și improvizația
+
+Interpretul baroc nu cântă exact ce e scris: adaugă **ornamente** (triluri, mordente, apogiaturi), ornamentează reluările și, la basul continuu, improvizează armonia. Partitura este doar un schelet.
+
+### Acordajul temperat
+
+Pentru a putea cânta în toate tonalitățile pe instrumente cu claviatură, s-au căutat sisteme de acordaj care să împartă diferențele dintre intervalele acustice pure. Sistemele **bine temperate** (cum sunt cele propuse de Andreas Werckmeister la sfârșitul secolului al XVII-lea) permit cântarea în toate tonalitățile, fiecare păstrând o culoare ușor diferită. **Temperamentul egal**, care împarte octava în 12 semitonuri absolut egale, se va generaliza mai târziu. Indiferent de varianta exactă folosită, acordajul temperat face posibilă modularea liberă și scrierea în toate cele 24 de tonalități, ceea ce Bach demonstrează în _Clavecinul bine temperat_.
+
+## Genurile muzicale baroce
+
+### Genurile vocal-dramatice și vocal-instrumentale
+
+**Opera** se naște la Florența (Peri, _Euridice_, 1600) și găsește prima capodoperă în _Orfeo_ de **Claudio Monteverdi** (Mantova, 1607). Monteverdi scrie apoi, pentru teatrele publice venețiene, _Întoarcerea lui Ulise în patrie_ și _Încoronarea Poppeei_ (1643). Opera se răspândește în toată Europa: în Franța, **Jean-Baptiste Lully** creează _tragédie lyrique_, cu balete și coruri, și uvertura franceză (lent, punctat – repede, fugat); în Anglia, **Henry Purcell** scrie _Dido și Aeneas_; la Napoli, **Alessandro Scarlatti** fixează tipul operei seria și uvertura italiană (repede – lent – repede).
+
+**Oratoriul** este o lucrare dramatică pe subiect religios, cântată fără decoruri și costume, cu un narator (_testo_ sau _historicus_), soliști, cor și orchestră. Primul mare autor este **Giacomo Carissimi** (_Jephte_). Va atinge apogeul cu Händel.
+
+**Cantata** este o compoziție vocal-instrumentală de dimensiuni mai mici, profană sau religioasă, alcătuită din recitative și arii. În biserica luterană, cantata religioasă devine parte a slujbei de duminică; Bach a scris aproximativ trei sute de cantate, dintre care s-au păstrat circa două sute.
+
+**Pasiunea** povestește patimile lui Iisus după unul dintre evangheliști, cu recitative pentru evanghelist, arii de meditație și corale cântate de comunitate.
+
+### Genurile instrumentale
+
+În Baroc, muzica instrumentală devine pentru prima dată la fel de importantă ca cea vocală. Genurile principale sunt:
+
+- **Sonata**, pentru unul sau mai multe instrumente și basul continuu. Se disting **sonata da chiesa** (de biserică), de obicei în patru mișcări: lent – repede – lent – repede, și **sonata da camera** (de cameră), alcătuită din dansuri. Formația cea mai răspândită este **sonata în trio**: două instrumente melodice (de exemplu două viori) și basul continuu. Maestrul sonatei este **Arcangelo Corelli** (1653–1713).
+- **Concerto grosso**: un grup mic de soliști (**concertino**, la Corelli două viori și un violoncel) alternează cu întreaga orchestră (**ripieno** sau **tutti**). Modelul îl dau cele 12 concerte op. 6 ale lui Corelli.
+- **Concertul solistic**: un singur instrument solist și orchestra. Îl dezvoltă Giuseppe Torelli și mai ales **Antonio Vivaldi**.
+- **Suita**: succesiune de dansuri în aceeași tonalitate. Nucleul este format din **allemande** (moderată, binară), **courante** (vioaie, ternară), **sarabande** (lentă, ternară, cu accent pe timpul al doilea) și **gigue** (rapidă, de obicei fugată). Între sarabandă și gigă se pot introduce dansuri opționale (menuet, gavotă, bourrée, passepied), numite **galanterii**. Suita poate începe cu un preludiu sau o uvertură.
+- **Fuga**, **preludiul**, **toccata** și **fantezia**, mai ales pentru orgă și clavecin.
+- **Variațiunile pe bas ostinato**: **passacaglia** și **ciaccona**.
+
+## Reprezentanți
+
+### Antonio Vivaldi (1678–1741)
+
+Născut la Veneția, Vivaldi a fost hirotonit preot, fiind poreclit, după culoarea părului, „preotul roșu” (_il prete rosso_). Cea mai mare parte a carierei a lucrat ca profesor de vioară și compozitor la **Ospedale della Pietà**, un orfelinat pentru fete al cărui ansamblu muzical era celebru în toată Europa. A murit la Viena, în sărăcie, iar muzica lui a fost redescoperită abia în secolul al XX-lea.
+
+A scris aproximativ **500 de concerte**, peste 40 de opere, muzică religioasă (_Gloria_) și sonate. Contribuția sa decisivă este fixarea **concertului solistic în trei mișcări**: repede – lent – repede. Mișcările rapide sunt construite pe principiul **ritornelului**: o temă orchestrală (ritornelul) revine, în diferite tonalități, între episoadele virtuoase ale solistului. Mișcarea lentă este o cantilenă expresivă, asemănătoare unei arii.
+
+Culegeri importante: _L'estro armonico_ op. 3 (1711), care l-a impresionat pe Bach (acesta a transcris mai multe concerte pentru clavecin și orgă), și _Il cimento dell'armonia e dell'inventione_ op. 8 (1725), care cuprinde **Anotimpurile**, patru concerte pentru vioară însoțite de sonete descriptive: muzică programatică avant la lettre.
+
+Pentru violoncel, Vivaldi a scris aproximativ **27 de concerte** și mai multe sonate cu bas continuu, care fac parte din repertoriul de bază al elevilor.
+
+### Jean-Philippe Rameau (1683–1764)
+
+Organist și teoretician, Rameau devine celebru mai întâi prin **Tratatul de armonie** (_Traité de l'harmonie_, 1722). Aici formulează ideea **basului fundamental**: acordurile se definesc prin sunetul lor fundamental, nu prin sunetul din bas, iar răsturnările unui acord sunt același acord. Este baza armoniei funcționale studiate și astăzi.
+
+Abia la cincizeci de ani se impune ca autor de operă, cu _Hippolyte et Aricie_ (1733) și opera-balet _Les Indes galantes_ (1735). Continuă tradiția lui Lully, dar cu o armonie mai bogată și o orchestrație mai colorată. A scris și piese pentru clavecin, cu titluri descriptive. Admiratorii lui Lully l-au atacat la început pentru „complicațiile” lui, iar mai târziu adepții operei italiene (în „Cearta bufonilor”, vezi lecția următoare) l-au considerat simbolul vechiului stil francez.
+
+### Georg Friedrich Händel (1685–1759)
+
+Născut la Halle, în același an cu Bach, Händel are o carieră cosmopolită: Hamburg, apoi Italia (unde învață stilul operei și al cantatei italiene), Hanovra și, din 1712, **Londra**, unde rămâne până la moarte și devine supus britanic.
+
+La Londra scrie în primul rând **opere italiene** (opera seria), printre care _Rinaldo_ (1711) și _Giulio Cesare_ (1724), conducând chiar propria companie de operă. Când gustul publicului englez se schimbă, se orientează spre **oratoriu** în limba engleză: _Saul_, _Israel în Egipt_, _Iuda Macabeul_ și mai ales **_Mesia_** (prima audiție la Dublin, 1742), cu celebrul cor _Aleluia_. Oratoriul händelian are un rol important acordat corului, scris monumental.
+
+Muzica instrumentală cuprinde _Water Music_ (1717), _Muzica pentru focurile de artificii regale_ (1749), concerte grosso op. 6, concerte pentru orgă și sonate. Spre deosebire de Bach, Händel a fost celebru și apreciat în timpul vieții.
+
+### Johann Sebastian Bach (1685–1750)
+
+#### Viața
+
+Bach face parte dintr-o familie de muzicieni din Turingia. Se naște la Eisenach și rămâne orfan la zece ani. Cariera sa se desfășoară în întregime în Germania, în posturi de organist, muzician de curte și cantor, iar etapele ei explică repertoriul:
+
+1. **Arnstadt și Mühlhausen** (1703–1708): organist; primele lucrări pentru orgă și cantate.
+2. **Weimar** (1708–1717): organist și concertmaistru la curtea ducală. Perioada marilor lucrări pentru **orgă** (preludii și fugi, toccate, preludii pe coral).
+3. **Köthen** (1717–1723): capelmaistru la curtea unui principe calvinist, unde muzica religioasă elaborată nu era necesară. Este perioada **muzicii instrumentale**: _Concertele brandenburgice_ (dedicate în 1721), cele 6 **Suite pentru violoncel solo**, Sonatele și partitele pentru vioară solo, primul volum din _Clavecinul bine temperat_ (1722), suitele franceze și engleze.
+4. **Leipzig** (1723–1750): cantor la școala și biserica Sfântul Toma (_Thomaskantor_) și director muzical al orașului. Scrie cicluri de **cantate** pentru fiecare duminică, _Pasiunea după Ioan_ (1724), _Pasiunea după Matei_ (1727), _Oratoriul de Crăciun_, **Missa în si minor**, al doilea volum din _Clavecinul bine temperat_ (1742), _Variațiunile Goldberg_, _Ofranda muzicală_ (1747) și _Arta fugii_, rămasă neterminată.
+
+După moarte, muzica lui Bach a fost considerată demodată, dar a fost studiată de compozitori (Mozart, Beethoven). Reintrarea ei în viața muzicală începe simbolic în 1829, când **Felix Mendelssohn** dirijează la Berlin _Pasiunea după Matei_.
+
+#### Scriitura polifonică
+
+Bach este cel mai mare maestru al **polifoniei** din istoria muzicii. Spre deosebire de polifonia vocală renascentistă, polifonia lui Bach este **tonală**: vocile independente se îmbină într-o armonie funcțională clară. El duce la desăvârșire **fuga**, **canonul**, **invențiunea** și preludiul pe coral. _Arta fugii_ este un ciclu de fugi și canoane construite pe același subiect, care arată toate posibilitățile tehnicii contrapunctice.
+
+#### Genurile reprezentative
+
+- **Pentru orgă**: preludii (toccate, fantezii) și fugi, Toccata și fuga în re minor, Passacaglia în do minor, preludii pe coral (_Orgelbüchlein_).
+- **Pentru clavecin**: _Clavecinul bine temperat_ (două volume, fiecare cu 24 de preludii și fugi în toate tonalitățile majore și minore, ordonate cromatic), invențiunile la două voci și sinfoniile la trei voci, suitele franceze și engleze, partitele, _Concertul italian_, _Variațiunile Goldberg_.
+- **Pentru instrumente solo**: 3 sonate și 3 partite pentru vioară solo (BWV 1001–1006, cu celebra Ciaccona din Partita în re minor), **6 suite pentru violoncel solo** (BWV 1007–1012), partita pentru flaut solo.
+- **Concerte și muzică orchestrală**: cele 6 _Concerte brandenburgice_ (BWV 1046–1051), concerte pentru vioară, pentru clavecin, 4 suite (uverturi) orchestrale.
+- **Vocal-instrumentale**: cantate religioase și profane (_Cantata cafelei_), pasiuni, oratorii, motete, Missa în si minor, _Magnificat_.
+
+#### Importanța sistemului temperat
+
+_Clavecinul bine temperat_ (_Das wohltemperierte Klavier_) nu este doar o colecție de piese pedagogice. Prin parcurgerea tuturor celor 24 de tonalități, Bach arată că acordajul temperat permite folosirea întregului sistem tonal, cu modulații în orice direcție. Ciclul a devenit „Vechiul Testament” al pianiștilor (Hans von Bülow numea _Noul Testament_ cele 32 de sonate ale lui Beethoven).
+
+> **Suitele pentru violoncel solo de Bach**
+>
+> Cele șase suite (BWV 1007–1012), scrise probabil la Köthen, nu ni s-au păstrat în manuscrisul lui Bach, ci în copii, dintre care cea mai cunoscută aparține soției sale, Anna Magdalena. Fiecare suită începe cu un **preludiu**, urmat de **allemande, courante, sarabande**, o pereche de **galanterii** (menuete în Suitele I și II, bourrée-uri în III și IV, gavote în V și VI) și **gigue**. Suita a V-a cere acordarea coardei La pe Sol (scordatura), iar Suita a VI-a a fost scrisă pentru un instrument cu cinci coarde. Suitele au fost aproape uitate până când **Pablo Casals** le-a impus în repertoriul de concert la începutul secolului XX; înregistrarea lui integrală datează din anii 1936–1939.
+
+## Reprezentanți și contribuțiile lor
+
+### Claudio Monteverdi (1567–1643)
+
+1. Scrie **_Orfeo_** (Mantova, 1607), prima capodoperă a operei.
+2. Folosește o orchestră bogată și diferențiată pe timbre pentru a caracteriza situațiile dramatice.
+3. Creează _stile concitato_ (stilul agitat), cu note repetate rapid pentru exprimarea mâniei și a luptei.
+4. Scrie pentru teatrele publice din Veneția _Încoronarea Poppeei_ (1643), operă cu personaje istorice reale.
+5. Realizează trecerea de la madrigalul polifonic la monodia acompaniată și la stilul concertant.
+6. Ca maestru de capelă la San Marco, scrie muzică religioasă în ambele stiluri (_Vespro della Beata Vergine_, 1610).
+
+### Jean-Baptiste Lully (1632–1687) și Henry Purcell (1659–1695)
+
+1. Lully, compozitorul lui Ludovic al XIV-lea, creează **tragédie lyrique**, opera franceză cu cor și balet.
+2. Lully fixează **uvertura franceză**: secțiune lentă cu ritm punctat, urmată de una rapidă, fugată.
+3. Lully impune disciplina orchestrei de coarde a curții (_Les Vingt-quatre Violons du Roi_).
+4. Purcell scrie **_Dido și Aeneas_**, prima mare operă engleză, cu celebrul lamento pe bas ostinato.
+5. Purcell cultivă muzica de scenă, odele și fanteziile pentru consort de viole.
+
+### Arcangelo Corelli (1653–1713)
+
+1. Fixează **sonata da chiesa** și **sonata da camera** în culegerile sale.
+2. Creează modelul **sonatei în trio**.
+3. Stabilește forma **concerto grosso** (12 concerte op. 6), cu concertino format din două viori și violoncel.
+4. Contribuie la consolidarea tonalității și a progresiilor armonice (secvențe).
+5. Ca violonist și pedagog la Roma, formează școala italiană de vioară.
+6. Sonatele sale pentru vioară op. 5 (inclusiv variațiunile _La Folia_) devin modele de studiu în toată Europa.
+
+### Antonio Vivaldi (1678–1741)
+
+1. Fixează **concertul solistic** în trei mișcări: repede – lent – repede.
+2. Folosește **principiul ritornelului** în mișcările rapide.
+3. Scrie aproximativ 500 de concerte pentru o mare varietate de instrumente, inclusiv circa 27 pentru violoncel.
+4. Creează muzică programatică: _Anotimpurile_ (op. 8, 1725), însoțite de sonete.
+5. Lărgește tehnica violonistică: registre înalte, arpegii rapide, efecte descriptive.
+6. Influențează direct pe Bach, care îi transcrie concertele din _L'estro armonico_.
+
+### Jean-Philippe Rameau (1683–1764)
+
+1. Scrie **_Tratatul de armonie_** (1722), fundamentul teoriei armonice moderne.
+2. Formulează teoria **basului fundamental** și a răsturnării acordurilor.
+3. Continuă și înnoiește tragedia lirică franceză (_Hippolyte et Aricie_, 1733).
+4. Creează opera-balet _Les Indes galantes_ (1735).
+5. Folosește o orchestrație colorată și o armonie îndrăzneață pentru epocă.
+6. Scrie piese pentru clavecin cu titluri descriptive, continuând tradiția lui Couperin.
+
+### Georg Friedrich Händel (1685–1759)
+
+1. Este cel mai important autor de **operă seria** italiană la Londra (_Rinaldo_, _Giulio Cesare_).
+2. Creează **oratoriul englez**, cu un rol monumental al corului (_Mesia_, 1742).
+3. Scrie muzică orchestrală pentru ceremonii în aer liber (_Water Music_, _Muzica pentru focurile de artificii regale_).
+4. Contribuie la concerto grosso (op. 6) și creează concertul pentru orgă.
+5. Îmbină stilurile german, italian, francez și englez.
+6. Este unul dintre primii compozitori care își organizează singur stagiuni de operă și concerte publice.
+
+### Johann Sebastian Bach (1685–1750)
+
+1. Realizează **sinteza stilurilor** baroce: polifonia germană, concertul italian, suita franceză.
+2. Duce **fuga** și întreaga polifonie tonală la desăvârșire (_Arta fugii_, _Ofranda muzicală_).
+3. Demonstrează posibilitățile **acordajului temperat** în _Clavecinul bine temperat_ (2 × 24 de preludii și fugi).
+4. Creează monumentele muzicii religioase luterane: cantatele, _Pasiunea după Ioan_, _Pasiunea după Matei_, Missa în si minor.
+5. Scrie lucrări fundamentale pentru instrumente solo: sonatele și partitele pentru vioară, **suitele pentru violoncel**.
+6. Lasă lucrări pedagogice (invențiuni, _Orgelbüchlein_, _Caietul Annei Magdalena_) studiate și astăzi.
+
+> **De reținut**
+>
+> - Barocul: aprox. 1600–1750, de la primele opere (Peri, Monteverdi) la moartea lui Bach.
+> - Trăsături: monodia acompaniată și basul continuu (Camerata florentină), sistemul tonal major–minor, contrastul (stile concertato, dinamica terasată), teoria afectelor, ornamentica, acordajul temperat.
+> - Genuri vocale: opera, oratoriul, cantata, pasiunea. Genuri instrumentale: sonata (da chiesa, da camera, în trio), concerto grosso, concertul solistic, suita, fuga, toccata, passacaglia, ciaccona.
+> - Vivaldi: concertul solistic în trei mișcări, principiul ritornelului, _Anotimpurile_ (op. 8). Rameau: _Tratatul de armonie_ (1722), basul fundamental. Händel: opera seria la Londra, oratoriul (_Mesia_, 1742). Bach: sinteza barocului, polifonia tonală, _Clavecinul bine temperat_, pasiunile, Missa în si minor, suitele pentru violoncel.
