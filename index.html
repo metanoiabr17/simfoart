@@ -319,6 +319,14 @@
 
   /* ---------- PARTNERSHIP ---------- */
   .partner{background:var(--cream);}
+  .partners-list{margin-bottom:88px;padding-bottom:72px;border-bottom:1px solid var(--line);}
+  .partners-grid{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px;border-top:1px solid var(--line);}
+  .partners-grid li{padding:22px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:6px;}
+  .partners-grid .p-name{font-family:var(--serif);font-size:20px;line-height:1.3;color:var(--ink);}
+  .partners-grid .p-city{font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--red-deep);}
+  @media (max-width:900px){.partners-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;}}
+  @media (max-width:560px){.partners-grid{grid-template-columns:1fr;}.partners-list{margin-bottom:64px;padding-bottom:56px;}}
+
   .partner-grid{display:flex;gap:64px;}
   .partner-grid > *{flex:1;min-width:0;}
   .partner-copy p{font-size:16.5px;color:var(--ink-soft);margin-bottom:18px;}
@@ -1046,6 +1054,29 @@
 
 <section class="partner" id="parteneri">
   <div class="wrap">
+
+    <div class="partners-list" aria-labelledby="partenerii-nostri">
+      <div class="section-head">
+        <h2 id="partenerii-nostri">Partenerii noștri</h2>
+        <p>Instituții, ansambluri și organizații alături de care construim muzică și proiecte.</p>
+      </div>
+      <ul class="partners-grid" aria-label="Lista partenerilor">
+        <li><span class="p-name">Asociația ACAS</span><span class="p-city">Timișoara</span></li>
+        <li><span class="p-name">NuMa Urban Cafe</span><span class="p-city">Brăila</span></li>
+        <li><span class="p-name">Biserica Metanoia</span><span class="p-city">Brăila</span></li>
+        <li><span class="p-name">GCC EU Marea Trimitere</span></li>
+        <li><span class="p-name">Filarmonica „Lyra – George Cavadia”</span><span class="p-city">Brăila</span></li>
+        <li><span class="p-name">Liceul de Arte „Dimitrie Cuclin”</span><span class="p-city">Galați</span></li>
+        <li><span class="p-name">Liceul de Arte „Hariclea Darclée”</span><span class="p-city">Brăila</span></li>
+        <li><span class="p-name">Teatrul Național de Operă și Operetă „Nae Leonard”</span><span class="p-city">Galați</span></li>
+        <li><span class="p-name">AMCR – Asociația Medicilor Creștini din România</span></li>
+        <li><span class="p-name">Farmaciile Myosotis</span></li>
+        <li><span class="p-name">Euforia Quartet</span></li>
+        <li><span class="p-name">Polifonic Quartet</span></li>
+        <li><span class="p-name">Palace by Orient</span><span class="p-city">Brăila</span></li>
+        <li><span class="p-name">Unique Arena</span><span class="p-city">Galați</span></li>
+      </ul>
+    </div>
     <div class="partner-grid">
       <div class="partner-copy">
         <div class="section-head" style="margin-bottom:24px;">
