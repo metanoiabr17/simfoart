@@ -320,12 +320,23 @@
   /* ---------- PARTNERSHIP ---------- */
   .partner{background:var(--cream);}
   .partners-list{margin-bottom:88px;padding-bottom:72px;border-bottom:1px solid var(--line);}
-  .partners-grid{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px;border-top:1px solid var(--line);}
-  .partners-grid li{padding:22px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:6px;}
-  .partners-grid .p-name{font-family:var(--serif);font-size:20px;line-height:1.3;color:var(--ink);}
-  .partners-grid .p-city{font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--red-deep);}
-  @media (max-width:900px){.partners-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;}}
-  @media (max-width:560px){.partners-grid{grid-template-columns:1fr;}.partners-list{margin-bottom:64px;padding-bottom:56px;}}
+  .partners-band{position:relative;width:100vw;margin-left:calc(50% - 50vw);background:var(--ink);padding:26px 0;overflow:hidden;}
+  .partners-band::before,.partners-band::after{content:"";position:absolute;top:0;bottom:0;width:120px;z-index:2;pointer-events:none;}
+  .partners-band::before{left:0;background:linear-gradient(90deg,var(--ink),rgba(21,18,15,0));}
+  .partners-band::after{right:0;background:linear-gradient(270deg,var(--ink),rgba(21,18,15,0));}
+  .marquee{overflow:hidden;}
+  .marquee + .marquee{margin-top:18px;}
+  .marquee-track{display:flex;width:max-content;animation:marquee 48s linear infinite;}
+  .marquee-rev .marquee-track{animation-direction:reverse;animation-duration:56s;}
+  .partners-band:hover .marquee-track{animation-play-state:paused;}
+  .marquee ul{list-style:none;display:flex;align-items:baseline;flex-shrink:0;}
+  .marquee li{display:flex;align-items:baseline;gap:12px;white-space:nowrap;padding:0 34px;position:relative;}
+  .marquee li::after{content:"";position:absolute;right:-4px;top:50%;width:7px;height:7px;background:var(--red);transform:translateY(-50%) rotate(45deg);}
+  .marquee .p-name{font-family:var(--serif);font-size:26px;color:var(--cream);}
+  .marquee .p-city{font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#C9A877;}
+  @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media (max-width:560px){.marquee .p-name{font-size:21px;}.marquee li{padding:0 26px;}.partners-band::before,.partners-band::after{width:48px;}.partners-list{margin-bottom:64px;padding-bottom:56px;}}
+  @media (prefers-reduced-motion:reduce){.marquee-track{animation:none;width:auto;}.marquee ul[aria-hidden]{display:none;}.marquee ul{flex-wrap:wrap;justify-content:center;row-gap:12px;}}
 
   .partner-grid{display:flex;gap:64px;}
   .partner-grid > *{flex:1;min-width:0;}
@@ -1060,22 +1071,20 @@
         <h2 id="partenerii-nostri">Partenerii noștri</h2>
         <p>Instituții, ansambluri și organizații alături de care construim muzică și proiecte.</p>
       </div>
-      <ul class="partners-grid" aria-label="Lista partenerilor">
-        <li><span class="p-name">Asociația ACAS</span><span class="p-city">Timișoara</span></li>
-        <li><span class="p-name">NuMa Urban Cafe</span><span class="p-city">Brăila</span></li>
-        <li><span class="p-name">Biserica Metanoia</span><span class="p-city">Brăila</span></li>
-        <li><span class="p-name">GCC EU Marea Trimitere</span></li>
-        <li><span class="p-name">Filarmonica „Lyra – George Cavadia”</span><span class="p-city">Brăila</span></li>
-        <li><span class="p-name">Liceul de Arte „Dimitrie Cuclin”</span><span class="p-city">Galați</span></li>
-        <li><span class="p-name">Liceul de Arte „Hariclea Darclée”</span><span class="p-city">Brăila</span></li>
-        <li><span class="p-name">Teatrul Național de Operă și Operetă „Nae Leonard”</span><span class="p-city">Galați</span></li>
-        <li><span class="p-name">AMCR – Asociația Medicilor Creștini din România</span></li>
-        <li><span class="p-name">Farmaciile Myosotis</span></li>
-        <li><span class="p-name">Euforia Quartet</span></li>
-        <li><span class="p-name">Polifonic Quartet</span></li>
-        <li><span class="p-name">Palace by Orient</span><span class="p-city">Brăila</span></li>
-        <li><span class="p-name">Unique Arena</span><span class="p-city">Galați</span></li>
-      </ul>
+      <div class="partners-band">
+      <div class="marquee">
+        <div class="marquee-track">
+          <ul aria-label="Lista partenerilor (1)"><li><span class="p-name">Asociația ACAS</span><span class="p-city">Timișoara</span></li><li><span class="p-name">NuMa Urban Cafe</span><span class="p-city">Brăila</span></li><li><span class="p-name">Biserica Metanoia</span><span class="p-city">Brăila</span></li><li><span class="p-name">GCC EU Marea Trimitere</span></li><li><span class="p-name">Filarmonica „Lyra – George Cavadia”</span><span class="p-city">Brăila</span></li><li><span class="p-name">Liceul de Arte „Dimitrie Cuclin”</span><span class="p-city">Galați</span></li><li><span class="p-name">Liceul de Arte „Hariclea Darclée”</span><span class="p-city">Brăila</span></li></ul>
+          <ul aria-hidden="true"><li><span class="p-name">Asociația ACAS</span><span class="p-city">Timișoara</span></li><li><span class="p-name">NuMa Urban Cafe</span><span class="p-city">Brăila</span></li><li><span class="p-name">Biserica Metanoia</span><span class="p-city">Brăila</span></li><li><span class="p-name">GCC EU Marea Trimitere</span></li><li><span class="p-name">Filarmonica „Lyra – George Cavadia”</span><span class="p-city">Brăila</span></li><li><span class="p-name">Liceul de Arte „Dimitrie Cuclin”</span><span class="p-city">Galați</span></li><li><span class="p-name">Liceul de Arte „Hariclea Darclée”</span><span class="p-city">Brăila</span></li></ul>
+        </div>
+      </div>
+      <div class="marquee marquee-rev">
+        <div class="marquee-track">
+          <ul aria-label="Lista partenerilor (2)"><li><span class="p-name">Teatrul Național de Operă și Operetă „Nae Leonard”</span><span class="p-city">Galați</span></li><li><span class="p-name">AMCR – Asociația Medicilor Creștini din România</span></li><li><span class="p-name">Farmaciile Myosotis</span></li><li><span class="p-name">Euforia Quartet</span></li><li><span class="p-name">Polifonic Quartet</span></li><li><span class="p-name">Palace by Orient</span><span class="p-city">Brăila</span></li><li><span class="p-name">Unique Arena</span><span class="p-city">Galați</span></li></ul>
+          <ul aria-hidden="true"><li><span class="p-name">Teatrul Național de Operă și Operetă „Nae Leonard”</span><span class="p-city">Galați</span></li><li><span class="p-name">AMCR – Asociația Medicilor Creștini din România</span></li><li><span class="p-name">Farmaciile Myosotis</span></li><li><span class="p-name">Euforia Quartet</span></li><li><span class="p-name">Polifonic Quartet</span></li><li><span class="p-name">Palace by Orient</span><span class="p-city">Brăila</span></li><li><span class="p-name">Unique Arena</span><span class="p-city">Galați</span></li></ul>
+        </div>
+      </div>
+      </div>
     </div>
     <div class="partner-grid">
       <div class="partner-copy">
